@@ -26,7 +26,9 @@ Cronograma de recuperação: segunda, quarta e sexta até 01/01. Visual novo, 4 
 
 ## O que falta
 
-- Reels de 27/11, 02/12 e 30/12: a Amanda coloca a música e devolve.
+- Reels de 02/12, 07/12 e 30/12: versões com música da agência já salvas em artes/ (*_com-musica.mp4).
+- Reel de 27/11 (Seu Zé Pilintra): o cliente postou direto no Instagram, com a música lá. Não há versão com música aqui.
+- Programação: tudo programado na Meta até 30/12. Faltam 01/01, 05/01 e 07/01 (a Meta não deixa programar tão longe); programar a partir de 08/12.
 - Foto do Jean e a do perfil: Jean pediu para manter como está.
 
 ## 26/11 · Quinta · Louvação de novembro · sábado, 28/11
@@ -55,6 +57,7 @@ E se alguém aí perto está precisando de um encontro assim, manda esse post pr
 **Nota:** Saiu de 19/11 para 20/11 (novo cronograma). Louvação no último sábado, 28/11.
 
 ## 27/11 · Sexta · Louvação: é amanhã (Louvação ao Seu Zé Pilintra)
+**Publicado:** postado pelo cliente direto no Instagram, com a música adicionada lá.
 **Formato:** reels · **Arquivos:** 2026-11-27_sex.jpg, 2026-11-27_sex_reel.mp4
 **Foto:** Seu Zé Pilintra (imagem gerada por IA)
 **Objetivo:** Lembrete do evento + revelação do tema
