@@ -39,3 +39,11 @@ Giuliano vai fechar com ela, reunião marcada pra semana que vem, mas ela só co
 ## 6. Acesso ao e-mail de alertas
 
 A Amanda perdeu o acesso ao e-mail onde recebia alertas de cadastro novo do site (tinha visto 2 notificações recentes, não confirmado se vieram de campanha). Pedir pro Giuliano liberar o acesso de novo.
+
+## 7. Acesso ao Analytics (pendência da reunião de 25/11)
+
+Ainda sem confirmação se o Giuliano liberou o acesso de Administradora da Amanda na conta nova do Analytics. Cobrar de novo.
+
+## 8. Visita presencial amanhã (04/12)
+
+Confirmado com a Mari: a Amanda vai ao espaço novo da Eleva amanhã à tarde (saindo por volta das 14h, chegando antes das 15h) para tirar fotos e gravar os vídeos da estratégia de conteúdo para redes sociais.
