@@ -47,3 +47,7 @@ Ainda sem confirmação se o Giuliano liberou o acesso de Administradora da Aman
 ## 8. Visita presencial amanhã (04/12)
 
 Confirmado com a Mari: a Amanda vai ao espaço novo da Eleva amanhã à tarde (saindo por volta das 14h, chegando antes das 15h) para tirar fotos e gravar os vídeos da estratégia de conteúdo para redes sociais.
+
+## 9. Corte do Elevacast — aprovação de padrão
+
+Ainda hoje a Amanda vai mandar pro Giuliano um corte já editado, para aprovação, e assim poder padronizar a edição dos demais cortes. A ideia é publicar parte dos cortes ainda em dezembro, intercalando com os cortes da última edição do Elevacast, e o restante em janeiro.
