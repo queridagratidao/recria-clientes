@@ -1,5 +1,5 @@
 # Cadastros no Portal — Conferência de Atribuição por Canal
-**RECRIA Marketing, 04/12/2026**
+**Agência Recria - Marketing, 04/12/2026**
 
 ---
 

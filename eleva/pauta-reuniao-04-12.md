@@ -1,5 +1,5 @@
 # Pauta — Reunião Eleva, 04/12/2026 (presencial, após fotos e vídeos no espaço novo)
-**RECRIA Marketing**
+**Agência Recria - Marketing, 04/12/2026**
 
 **Nota**: a reunião de 03/12 não aconteceu (o Giuliano teve imprevistos pessoais). Alguns pontos já foram resolvidos por WhatsApp nesse meio-tempo; a pauta abaixo está atualizada com o status de cada um.
 
