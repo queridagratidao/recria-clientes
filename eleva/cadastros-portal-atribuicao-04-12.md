@@ -1,0 +1,31 @@
+# Cadastros no Portal — Conferência de Atribuição por Canal
+**RECRIA Marketing, 04/12/2026**
+
+---
+
+## Cadastros confirmados por e-mail (alertas da Área Comum)
+
+| Data | Organização / Responsável | Canal (Área Comum) | Perfil |
+|---|---|---|---|
+| 18/11 | RP Síndicos | Meta | Síndico profissional |
+| 20/11 | Yuri Campos | Meta | Síndico profissional |
+| 28/11 | Roberto | Orgânico | Síndico morador |
+| 30/11 | Yuri Campos - Síndico Profissional | Orgânico | Síndico profissional |
+| 02/12 | Síndica | Outro (WhatsApp) | Síndico profissional |
+| 02/12 | RL Síndico Profissionalk | Outro (WhatsApp) | Síndico profissional |
+| 02/12 | Connnecta | Outro (WhatsApp) | Síndico profissional |
+| 04/12 | Suelen Finatto Biomédica | Google | Síndico morador |
+
+## O que não está batendo
+
+- **Meta**: 2 cadastros vieram com canal "Meta" (18/11 e 20/11), mas as campanhas da Meta estão atribuindo só 2 conversões no total do período — precisa verificar se são exatamente esses 2, ou se existem outros cadastros vindos da Meta que não geraram alerta por e-mail (ver ponto abaixo).
+- **Orgânico**: 2 cadastros (28/11 e 30/11) vieram de quem seguiu o Instagram pelos anúncios e depois acessou pelo link da bio — uma via de conversão que vale reforçar.
+- **WhatsApp**: 3 cadastros em 02/12, mesmo dia do disparo Nextags.
+- **Google**: 1 cadastro com canal "Google" (04/12), mas é preciso confirmar quantas conversões o Google Ads está realmente atribuindo nesse mesmo período, pra ver se bate.
+- **Alerta por e-mail incompleto**: só chegou alerta pro e-mail da Eleva Marketing para parte dos cadastros. É provável que outros cadastros tenham ido direto pro portal sem gerar o alerta — o pedido de aviso por e-mail, feito na semana passada, pode não estar cobrindo todos os canais/eventos.
+
+## Pedido para o Claude do Giuliano
+
+1. Conferir se o alerta por e-mail está configurado para disparar em **todo** cadastro novo, de qualquer canal, ou só para alguns.
+2. Levantar, direto no banco/Airtable do portal, a lista completa de cadastros do período (18/11 em diante) com canal de origem, e comparar com o que a Meta e o Google estão atribuindo como conversão.
+3. Identificar onde está a falha de rastreamento nos canais pagos (Meta e Google), já que o número de cadastros reais parece maior do que o que as plataformas de anúncio estão contando.
