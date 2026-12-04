@@ -31,3 +31,4 @@
 1. Conferir se o alerta por e-mail está configurado para disparar em **todo** cadastro novo, de qualquer canal, ou só para alguns.
 2. Levantar, direto no banco/Airtable do portal, a lista completa de cadastros do período (18/11 em diante) com canal de origem, e comparar com o que a Meta e o Google estão atribuindo como conversão.
 3. Identificar onde está a falha de rastreamento nos canais pagos (Meta e Google), já que o número de cadastros reais parece maior do que o que as plataformas de anúncio estão contando.
+4. Mandar a lista completa de **todos** os cadastros já existentes no portal desde o início, com o canal de origem mapeado para cada um (Meta, Google, orgânico, disparo WhatsApp, etc). Isso inclui conferir se o disparo Nextags de hoje (02/12, 1035 contatos) já gerou algum efeito adicional, além dos que já identificamos. Com essa lista completa, dá pra confrontar tudo e ajustar a atribuição por canal direito.
