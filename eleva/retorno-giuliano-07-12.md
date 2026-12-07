@@ -9,7 +9,7 @@ Identificado o problema: a tag "Clique - Começar teste grátis" (GTM-TPTQTWJK) 
 
 Corrigido direto no Tag Manager (conta Eleva, login `eleva.gs@gmail.com`):
 
-- Condição ajustada para: Click URL contém `portal.elevags.com.br`, e não contém `privacidade`, e não contém `termos` (pra não contar clique nos links de Política de Privacidade e Termos de Uso).
+- Condição ajustada para: Click URL contém `portal.elevags.com.br`, e não contém `privacidade`, e não contém `termos` (para não contar clique nos links de Política de Privacidade e Termos de Uso).
 - Publicado como Versão 3, em 07/12/2026 às 18h03.
 - Teste feito logo em seguida: clique no botão em aba anônima abriu `portal.elevags.com.br/entrar` normalmente.
 
@@ -27,23 +27,23 @@ Sobre o alerta de spam: não foi bloqueio nem suspensão da conta, só um aviso.
 
 Os custos cobrados foram conferidos e estão corretos para o volume de mensagens enviadas.
 
-**Sobre o próximo disparo (09/12)**: com base no que vimos, a sugestão é não mandar pra toda a base de uma vez. Dividir em 3 períodos no mesmo dia, por exemplo 200 de manhã, 200 à tarde e 200 à noite, já excluindo quem já se cadastrou (lista do item 4). Isso reduz o risco de várias denúncias de spam no mesmo período. Giu, tem alguma outra sugestão de divisão?
+**Sobre o próximo disparo (09/12)**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez. Dividir em 3 períodos no mesmo dia, por exemplo 200 de manhã, 200 à tarde e 200 à noite, já excluindo quem já se cadastrou (lista do item 4). Isso reduz o risco de várias denúncias de spam no mesmo período. Giu, tem alguma outra sugestão de divisão?
 
 ## 5. Nova mensagem — convite para a comunidade no WhatsApp
 
-Amanda vai cadastrar amanhã de manhã, pra aprovação da Meta, a mensagem de convite pra comunidade gratuita no WhatsApp. Segue a sugestão de texto (curto, direto) e a arte quadrada pra aprovação:
+Amanda vai cadastrar amanhã de manhã, para aprovação da Meta, a mensagem de convite para comunidade gratuita no WhatsApp. Segue a sugestão de texto (curto, direto) e a arte quadrada para aprovação:
 
 > Olá, {{1}}
 >
 > Aqui é da Eleva. 👋
 >
-> Passando pra te convidar pra participar da nossa comunidade no WhatsApp para síndicos, fundamentada no conhecimento do nosso fundador, Giuliano Spolavori, que tem mais de 35 anos de experiência no mercado condominial e já administrou mais de 2.200 condomínios.
+> Passando para te convidar para participar da nossa comunidade no WhatsApp para síndicos, fundamentada no conhecimento do nosso fundador, Giuliano Spolavori, que tem mais de 35 anos de experiência no mercado condominial e já administrou mais de 2.200 condomínios.
 >
 > Toque no botão para entrar na comunidade.
 
 ![Convite comunidade WhatsApp](convite-comunidade-whatsapp-template-09-12.png)
 
-Giu, o que acha? Aprovando, a Amanda sobe amanhã de manhã como modelo de mensagem na Meta, para análise e aprovação. Assim que a Meta aprovar, o modelo já fica disponível pra entrar na lista de disparo.
+Giu, o que acha? Aprovando, a Amanda sobe amanhã de manhã como modelo de mensagem na Meta, para análise e aprovação. Assim que a Meta aprovar, o modelo já fica disponível para entrar na lista de disparo.
 
 ## 4. Contatos já cadastrados no portal (evitar reenvio)
 
