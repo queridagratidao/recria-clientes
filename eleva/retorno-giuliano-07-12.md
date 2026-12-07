@@ -15,7 +15,7 @@ Corrigido direto no Tag Manager (conta Eleva, login `eleva.gs@gmail.com`):
 
 ## 2. Logo quadrado da Eleva no Google Ads
 
-Sobre o pedido de subir um logo quadrado da Eleva, caso o nome da empresa seja aprovado no Google Ads: a conta já veio configurada de uma agência anterior, a Amanda não subiu o logo atual (que é a letra "á" de Área Comum). Se o seu Claude tiver acesso via extensão à conta do Google Ads, pode ser mais rápido ele mesmo fazer essa troca direto por lá, já que ele consegue acessar e ajustar.
+Sobre o pedido de subir um logo quadrado da Eleva, caso o nome da empresa seja aprovado no Google Ads: a conta já veio configurada de uma agência anterior, a Amanda não subiu o logo atual (que é a letra "á" de Área Comum). Fica a pergunta: vocês querem que a gente faça essa troca, ou prefere que o seu Claude faça direto por lá, já que ele tem acesso via extensão à conta do Google Ads?
 
 ## 3. Disparo Nextags — cliques e alerta de spam
 
