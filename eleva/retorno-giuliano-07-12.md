@@ -55,3 +55,5 @@ Cruzando os alertas de cadastro recebidos por e-mail com a base de contatos do N
 | RL Síndico Profissionalk | Outro (WhatsApp) | 02/12 |
 | Connnecta | Outro (WhatsApp) | 02/12 |
 | Evidence Gestão de Condomínios | Outro (WhatsApp) | 03/12 |
+
+**Observação**: RP Síndicos e Yuri Campos aparecem com canal "Meta", mas os dois também estavam na base de contatos do disparo Nextags. Ou seja, é possível que tenham sido impactados pelos dois canais, o anúncio da Meta e a mensagem de WhatsApp, antes de decidirem se cadastrar no portal. Isso mostra que cada pessoa pode ter uma jornada diferente até o cadastro: parte vai entrar com mais facilidade pelo disparo de WhatsApp, parte pelo anúncio da Meta, parte pelo Google, e em alguns casos pode ser a combinação de mais de um canal que gera a conversão.
