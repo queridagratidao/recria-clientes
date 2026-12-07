@@ -27,6 +27,22 @@ Sobre o alerta de spam: não foi bloqueio nem suspensão da conta, só um aviso.
 
 Os custos cobrados foram conferidos e estão corretos para o volume de mensagens enviadas.
 
+**Sobre o próximo disparo (09/12)**: com base no que vimos, a sugestão é não mandar pra toda a base de uma vez. Dividir em 3 períodos no mesmo dia, por exemplo 200 de manhã, 200 à tarde e 200 à noite, já excluindo quem já se cadastrou (lista do item 4). Isso reduz o risco de várias denúncias de spam no mesmo período. Giuliano, tem alguma outra sugestão de divisão?
+
+## 5. Nova mensagem — convite para a comunidade no WhatsApp
+
+Amanda vai cadastrar amanhã de manhã, pra aprovação da Meta, a mensagem de convite pra comunidade gratuita no WhatsApp. Segue a sugestão de texto (curto, direto) e a arte quadrada pra aprovação:
+
+> Olá, {{nome}}! Aqui é a Eleva.
+>
+> Passando pra te convidar pra participar da nossa comunidade gratuita no WhatsApp, voltada pra síndicos, com conteúdos exclusivos pra te ajudar a crescer na sua gestão e facilitar o seu dia a dia.
+>
+> Participar é gratuito e fácil, basta clicar no botão abaixo.
+
+![Convite comunidade WhatsApp](convite-comunidade-whatsapp-template-09-12.png)
+
+Giuliano, o que acha? Aprovando, a Amanda já sobe na Meta amanhã de manhã e entra na lista de disparo.
+
 ## 4. Contatos já cadastrados no portal (evitar reenvio)
 
 Cruzando os alertas de cadastro recebidos por e-mail com a base de contatos do Nextags, os seguintes já se cadastraram no portal e podem ser excluídos de próximos disparos de convite:
