@@ -80,7 +80,11 @@ Amanda vai cadastrar amanhã de manhã, para aprovação da Meta, a mensagem de 
 
 ![Convite comunidade WhatsApp](convite-comunidade-whatsapp-template-09-12.png)
 
-Giu, o que acha? Aprovando, a Amanda sobe amanhã de manhã como modelo de mensagem na Meta, para análise e aprovação. Assim que a Meta aprovar, o modelo já fica disponível para entrar na lista de disparo.
+Quando a pessoa tocar no botão, ela vai ser redirecionada direto para o link de convite da comunidade no WhatsApp.
+
+**Pergunta**: qual nome oficial você quer usar para a comunidade? Precisamos disso para ajustar o nome certinho na mensagem e na arte antes de subir para aprovação.
+
+Giu, o que acha? Aprovando (e já confirmando o nome da comunidade), a Amanda sobe amanhã de manhã como modelo de mensagem na Meta, para análise e aprovação. Assim que a Meta aprovar, o modelo já fica disponível para entrar na lista de disparo.
 
 ## 4. Contatos já cadastrados no portal (evitar reenvio)
 
