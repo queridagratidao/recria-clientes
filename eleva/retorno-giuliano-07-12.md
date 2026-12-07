@@ -42,6 +42,24 @@ Já descontando da base de 1035 os 6 contatos que já se cadastraram e estão na
 | Sexta (11/12) | 9h | 200 |
 | Sexta (11/12) | 18h30 | 128 |
 
+**Mensagem que as pessoas vão receber** (já aprovada pela Meta, mesma do planejamento do Giu):
+
+![Mensagem do disparo wa01](assets/wa01-mensagem-disparo.png)
+
+> Olá, {{1}}
+>
+> Aqui é da Eleva. 👋
+>
+> Você sabe quantas obrigações legais o seu condomínio tem?
+>
+> O Código Civil (art. 1.348) entrega ao síndico a conservação das partes comuns e o seguro do prédio. Se algo falha por omissão, o síndico pode responder civil e até criminalmente.
+>
+> No Área Comum, as obrigações do seu prédio já vêm prontas, e o portal avisa antes de cada prazo.
+>
+> Teste 30 dias grátis. 🎁
+>
+> Saiba mais
+
 Na sexta, o envio da noite é adiantado para 18h30 (em vez de 19h), já que mais tarde o pessoal desliga do trabalho e não costuma prestar atenção em mensagem.
 
 Isso reduz ainda mais o volume por período, diminuindo o risco de denúncias em sequência.
