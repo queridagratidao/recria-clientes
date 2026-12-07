@@ -29,7 +29,11 @@ Sobre o alerta de spam: não foi bloqueio nem suspensão da conta, só um aviso.
 
 Os custos cobrados foram conferidos e estão corretos para o volume de mensagens enviadas.
 
-**Sobre o próximo disparo (09/12)**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez. Dividir em 3 períodos no mesmo dia, por exemplo 200 de manhã, 200 à tarde e 200 à noite, já excluindo quem já se cadastrou (lista do item 4). Isso reduz o risco de várias denúncias de spam no mesmo período. Giu, tem alguma outra sugestão de divisão?
+**Sobre o próximo disparo (09/12)**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez. Dividir em 3 períodos no mesmo dia, por exemplo 200 de manhã, 200 à tarde e 200 à noite, já excluindo quem já se cadastrou (lista do item 4). Isso reduz o risco de várias denúncias de spam no mesmo período.
+
+**Outra opção**: em vez de concentrar tudo em um único dia, dá para espalhar o mesmo disparo ao longo da semana, em bases menores por vez. Por exemplo: 600 na quarta, mais 435 na quinta (fechando os 1035 contatos), ou dividindo em 3 dias (quarta, quinta e sexta), com os disparos em manhã, tarde e noite. Isso reduz ainda mais o volume por período, diminuindo o risco de denúncias em sequência.
+
+Giu, o que acha dessas sugestões? Tem alguma outra divisão que prefere?
 
 ## 5. Nova mensagem — convite para a comunidade no WhatsApp
 
