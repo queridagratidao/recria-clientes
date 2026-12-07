@@ -27,7 +27,7 @@ Sobre o alerta de spam: não foi bloqueio nem suspensão da conta, só um aviso.
 
 Os custos cobrados foram conferidos e estão corretos para o volume de mensagens enviadas.
 
-**Sobre o próximo disparo (09/12)**: com base no que vimos, a sugestão é não mandar pra toda a base de uma vez. Dividir em 3 períodos no mesmo dia, por exemplo 200 de manhã, 200 à tarde e 200 à noite, já excluindo quem já se cadastrou (lista do item 4). Isso reduz o risco de várias denúncias de spam no mesmo período. Giuliano, tem alguma outra sugestão de divisão?
+**Sobre o próximo disparo (09/12)**: com base no que vimos, a sugestão é não mandar pra toda a base de uma vez. Dividir em 3 períodos no mesmo dia, por exemplo 200 de manhã, 200 à tarde e 200 à noite, já excluindo quem já se cadastrou (lista do item 4). Isso reduz o risco de várias denúncias de spam no mesmo período. Giu, tem alguma outra sugestão de divisão?
 
 ## 5. Nova mensagem — convite para a comunidade no WhatsApp
 
@@ -41,7 +41,7 @@ Amanda vai cadastrar amanhã de manhã, pra aprovação da Meta, a mensagem de c
 
 ![Convite comunidade WhatsApp](convite-comunidade-whatsapp-template-09-12.png)
 
-Giuliano, o que acha? Aprovando, a Amanda já sobe na Meta amanhã de manhã e entra na lista de disparo.
+Giu, o que acha? Aprovando, a Amanda sobe amanhã de manhã como modelo de mensagem na Meta, para análise e aprovação. Assim que a Meta aprovar, o modelo já fica disponível pra entrar na lista de disparo.
 
 ## 4. Contatos já cadastrados no portal (evitar reenvio)
 
