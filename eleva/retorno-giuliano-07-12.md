@@ -35,9 +35,9 @@ Amanda vai cadastrar amanhã de manhã, pra aprovação da Meta, a mensagem de c
 
 > Olá, {{nome}}! Aqui é a Eleva.
 >
-> Passando pra te convidar pra participar da nossa comunidade gratuita no WhatsApp, voltada pra síndicos, com conteúdos exclusivos, dicas práticas pro seu dia a dia e pra sua gestão, que vão facilitar a sua gestão como síndico.
+> Passando pra te convidar pra participar da nossa comunidade no WhatsApp para síndicos, fundamentada no conhecimento do nosso fundador, Juliano Spolavori, que tem mais de 35 anos de experiência no mercado condominial e já fez a gestão de mais de 2.000 condomínios.
 >
-> Participar é gratuito e fácil, toque no botão para participar.
+> Toque no botão para entrar na comunidade.
 
 ![Convite comunidade WhatsApp](convite-comunidade-whatsapp-template-09-12.png)
 
