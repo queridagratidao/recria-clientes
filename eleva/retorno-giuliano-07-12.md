@@ -48,6 +48,22 @@ Já descontando da base de 1035 os 6 contatos que já se cadastraram e estão na
 
 *Esse print é só um mockup de exemplo. No disparo real, no lugar do ícone de bot que aparece ali em cima, vai aparecer o logo da Eleva certinho, ajustado.*
 
+Como o texto do card na imagem acima fica pequeno, segue transcrito abaixo:
+
+> **RESPONSABILIDADE DO SÍNDICO**
+>
+> **Quem responde é o síndico.**
+>
+> Conheça as partes comuns e o seu prédio pelo código civil.
+>
+> **Código Civil - art. 1.348** · compete ao síndico
+> - Conservar as partes comuns
+> - Fazer o seguro do prédio
+> - Prestar contas à assembleia
+> - Omissão: pode responder civil e criminalmente
+>
+> 13 dias grátis, sem cartão de crédito
+
 > Olá, {{1}}
 >
 > Aqui é da Eleva. 👋
