@@ -44,7 +44,7 @@ Já descontando da base de 1035 os 6 contatos que já se cadastraram e estão na
 
 **Mensagem que as pessoas vão receber** (já aprovada pela Meta, mesma do planejamento do Giu):
 
-![Mensagem do disparo wa01](assets/wa01-mensagem-disparo.png)
+![Mensagem do disparo wa01](assets/wa01-mensagem-disparo-mockup.png)
 
 > Olá, {{1}}
 >
