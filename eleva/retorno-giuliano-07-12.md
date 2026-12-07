@@ -46,6 +46,8 @@ Já descontando da base de 1035 os 6 contatos que já se cadastraram e estão na
 
 ![Mensagem do disparo wa01](assets/wa01-mensagem-disparo-mockup.png)
 
+*Esse print é só um mockup de exemplo. No disparo real, no lugar do ícone de bot que aparece ali em cima, vai aparecer o logo da Eleva certinho, ajustado.*
+
 > Olá, {{1}}
 >
 > Aqui é da Eleva. 👋
