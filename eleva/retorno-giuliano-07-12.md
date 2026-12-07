@@ -56,7 +56,7 @@ Amanda vai cadastrar amanhã de manhã, para aprovação da Meta, a mensagem de 
 >
 > Aqui é da Eleva. 👋
 >
-> Passando para te convidar para participar da comunidade Eleva no WhatsApp para síndicos, criada pelo nosso fundador, Giuliano Spolavori.
+> Passando para te convidar para participar da nossa comunidade no WhatsApp para síndicos, criada pelo nosso fundador, Giuliano Spolavori.
 >
 > Toque no botão para entrar na comunidade. É totalmente gratuito.
 
