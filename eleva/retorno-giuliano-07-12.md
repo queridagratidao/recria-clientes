@@ -64,7 +64,7 @@ Como o texto do card na imagem acima fica pequeno, segue transcrito abaixo:
 >
 > 13 dias grátis, sem cartão de crédito
 
-> Olá, {{1}}
+> Olá, Nome
 >
 > Aqui é da Eleva. 👋
 >
