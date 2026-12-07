@@ -31,7 +31,7 @@ Os custos cobrados foram conferidos e estão corretos para o volume de mensagens
 
 **Sobre o próximo disparo**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez, e sim em grupos de no máximo 200-300 contatos por envio, já excluindo quem já se cadastrou (lista do item 4).
 
-Já descontando da base de 1035 os 6 contatos que já se cadastraram e estão na lista do Nextags (item 4, independente do canal que apareceu no alerta), restam **1029 contatos** para esse disparo. Proposta de distribuição ao longo da semana:
+Já descontando da base de 1035 os 6 contatos que já se cadastraram e estão na lista do Nextags (item 4, independente do canal que apareceu no alerta), restam **1029 contatos** para esse disparo. A mensagem enviada é a mesma que já estava programada para o dia 09/12, só muda a divisão de quem recebe em cada período. Proposta de distribuição ao longo da semana:
 
 | Dia | Período | Quantidade |
 |---|---|---|
