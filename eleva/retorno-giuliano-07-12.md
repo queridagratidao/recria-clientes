@@ -39,7 +39,3 @@ Cruzando os alertas de cadastro recebidos por e-mail com a base de contatos do N
 | RL Síndico Profissionalk | Outro (WhatsApp) | 02/12 |
 | Connnecta | Outro (WhatsApp) | 02/12 |
 | Evidence Gestão de Condomínios | Outro (WhatsApp) | 03/12 |
-
-## 5. Falha de atribuição — Meta e Google
-
-Encontrados cadastros reais no portal com canal de origem que não bate exatamente com o que as plataformas de anúncio contam como conversão. Documento detalhado já enviado separadamente (`cadastros-portal-atribuicao-04-12`) para repassar ao seu Claude investigar.
