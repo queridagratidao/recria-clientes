@@ -35,15 +35,14 @@ Os custos cobrados foram conferidos e estão corretos para o volume de mensagens
 
 Amanda vai cadastrar amanhã de manhã, para aprovação da Meta, a mensagem de convite para comunidade gratuita no WhatsApp. Segue a sugestão de texto (curto, direto) e a arte quadrada para aprovação:
 
-> Olá, {{1}}
+> Olá, Nome,
 >
 > Aqui é da Eleva. 👋
 >
-> Passando para te convidar para participar da comunidade da Eleva no WhatsApp para síndicos.
+> Passando para te convidar para participar da comunidade Eleva no WhatsApp para síndicos, criada pelo nosso fundador, Giuliano Spolavori:
 >
-> Criada pelo nosso fundador, Giuliano Spolavori:
-> - Mais de 35 anos de experiência no mercado condominial
-> - Mais de 2.200 condomínios administrados
+> + 35 anos de experiência no mercado condominial
+> + 2.200 condomínios administrados
 >
 > Toque no botão para entrar na comunidade, totalmente gratuito.
 
