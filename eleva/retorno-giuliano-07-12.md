@@ -102,3 +102,9 @@ Cruzando os alertas de cadastro recebidos por e-mail com a base de contatos do N
 **Observação**: RP Síndicos e Yuri Campos aparecem com canal "Meta", mas os dois também estavam na base de contatos do disparo Nextags. Ou seja, é possível que tenham sido impactados pelos dois canais, o anúncio da Meta e a mensagem de WhatsApp, antes de decidirem se cadastrar no portal. Isso mostra que cada pessoa pode ter uma jornada diferente até o cadastro: parte vai entrar com mais facilidade pelo disparo de WhatsApp, parte pelo anúncio da Meta, parte pelo Google, e em alguns casos pode ser a combinação de mais de um canal que gera a conversão.
 
 Por estarem na lista de contatos do Nextags, os 6 (e não só os 4 do canal WhatsApp) devem ser excluídos do próximo disparo, independente de qual canal apareceu no alerta de cadastro.
+
+## 6. Convite da reunião de quarta-feira — falta a Geórgia
+
+Vi o convite que você enviou para a reunião de quarta-feira, mas reparei que está só com a Amanda, você, a Mari e o Beto. Falta adicionar a Geórgia. Segue o e-mail dela para incluir:
+
+`georgiamatsumagahvge@gmail.com`
