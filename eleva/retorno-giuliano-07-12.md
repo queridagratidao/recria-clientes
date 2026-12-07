@@ -35,7 +35,7 @@ Amanda vai cadastrar amanhã de manhã, pra aprovação da Meta, a mensagem de c
 
 > Olá, {{nome}}! Aqui é a Eleva.
 >
-> Passando pra te convidar pra participar da nossa comunidade no WhatsApp para síndicos, fundamentada no conhecimento do nosso fundador, Giuliano Spolavori, que tem mais de 35 anos de experiência no mercado condominial e já fez a gestão de mais de 2.000 condomínios.
+> Passando pra te convidar pra participar da nossa comunidade no WhatsApp para síndicos, fundamentada no conhecimento do nosso fundador, Giuliano Spolavori, que tem mais de 35 anos de experiência no mercado condominial e já administrou mais de 2.200 condomínios.
 >
 > Toque no botão para entrar na comunidade.
 
