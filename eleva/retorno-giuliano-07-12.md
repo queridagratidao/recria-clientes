@@ -25,6 +25,8 @@ Sobre o alerta de spam: não foi bloqueio nem suspensão da conta, só um aviso.
 
 **Encaminhamento**: dividir os próximos disparos em grupos menores (até 300-500 pessoas por vez), em vez de toda a base de uma vez, reduzindo o risco de um novo alerta.
 
+**Observação**: por questão de sigilo (LGPD), a Meta não informa quem denunciou nem quantas pessoas denunciaram o número. Então não temos como saber, dos 1000 e pouco contatos do disparo, quantos de fato denunciaram, só sabemos que teve gente que não gostou de ter recebido a mensagem.
+
 Os custos cobrados foram conferidos e estão corretos para o volume de mensagens enviadas.
 
 **Sobre o próximo disparo (09/12)**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez. Dividir em 3 períodos no mesmo dia, por exemplo 200 de manhã, 200 à tarde e 200 à noite, já excluindo quem já se cadastrou (lista do item 4). Isso reduz o risco de várias denúncias de spam no mesmo período. Giu, tem alguma outra sugestão de divisão?
