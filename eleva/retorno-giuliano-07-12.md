@@ -33,16 +33,16 @@ Os custos cobrados foram conferidos e estão corretos para o volume de mensagens
 
 Já descontando da base de 1035 os 6 contatos que já se cadastraram e estão na lista do Nextags (item 4, independente do canal que apareceu no alerta), restam **1029 contatos** para esse disparo. A mensagem enviada é a mesma que já estava programada para o dia 09/12, só muda a divisão de quem recebe em cada período. Proposta de distribuição ao longo da semana:
 
-| Dia | Período | Quantidade |
+| Dia | Horário | Quantidade |
 |---|---|---|
-| Quarta (09/12) | Manhã | 172 |
-| Quarta (09/12) | Noite | 200 |
-| Quinta (10/12) | Manhã | 200 |
-| Quinta (10/12) | Noite | 129 |
-| Sexta (11/12) | Manhã (bem cedo) | 200 |
-| Sexta (11/12) | Noite (bem cedo) | 128 |
+| Quarta (09/12) | 9h | 172 |
+| Quarta (09/12) | 19h | 200 |
+| Quinta (10/12) | 9h | 129 |
+| Quinta (10/12) | 19h | 200 |
+| Sexta (11/12) | 9h | 200 |
+| Sexta (11/12) | 18h30 | 128 |
 
-Na sexta, priorizar o envio bem cedo, tanto de manhã quanto à noite, já que ao final da tarde/noite mais tarde o pessoal desliga do trabalho e não costuma prestar atenção em mensagem.
+Na sexta, o envio da noite é adiantado para 18h30 (em vez de 19h), já que mais tarde o pessoal desliga do trabalho e não costuma prestar atenção em mensagem.
 
 Isso reduz ainda mais o volume por período, diminuindo o risco de denúncias em sequência.
 
