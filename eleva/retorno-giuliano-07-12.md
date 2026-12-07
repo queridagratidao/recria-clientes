@@ -31,20 +31,20 @@ Os custos cobrados foram conferidos e estão corretos para o volume de mensagens
 
 **Sobre o próximo disparo (09/12)**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez. Dividir em 3 períodos no mesmo dia, por exemplo 200 de manhã, 200 à tarde e 200 à noite, já excluindo quem já se cadastrou (lista do item 4). Isso reduz o risco de várias denúncias de spam no mesmo período.
 
-**Outra opção**: em vez de concentrar tudo em um único dia, dá para espalhar o mesmo disparo ao longo da semana, em bases menores por vez.
+**Outra opção**: em vez de concentrar tudo em um único dia, dá para espalhar o mesmo disparo ao longo da semana, em bases menores por vez. Já descontando da base de 1035 os 4 contatos que vieram pelo canal WhatsApp e já se cadastraram (item 4), restam **1031 contatos** para esse disparo.
 
 | Dia | Período | Quantidade |
 |---|---|---|
 | Quarta (10/12) | Manhã | 600 |
-| Quinta (11/12) | Manhã | 435 |
+| Quinta (11/12) | Manhã | 431 |
 
 ou, dividindo em 3 dias:
 
 | Dia | Período | Quantidade |
 |---|---|---|
-| Quarta (10/12) | Manhã, tarde e noite | ~345 |
-| Quinta (11/12) | Manhã, tarde e noite | ~345 |
-| Sexta (12/12) | Manhã, tarde e noite | ~345 |
+| Quarta (10/12) | Manhã, tarde e noite | ~344 |
+| Quinta (11/12) | Manhã, tarde e noite | ~344 |
+| Sexta (12/12) | Manhã, tarde e noite | ~343 |
 
 Isso reduz ainda mais o volume por período, diminuindo o risco de denúncias em sequência.
 
