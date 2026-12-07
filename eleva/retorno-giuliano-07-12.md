@@ -31,18 +31,18 @@ Os custos cobrados foram conferidos e estão corretos para o volume de mensagens
 
 **Sobre o próximo disparo**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez, e sim em grupos de no máximo 200-300 contatos por envio, já excluindo quem já se cadastrou (lista do item 4).
 
-Já descontando da base de 1035 os 4 contatos que vieram pelo canal WhatsApp e já se cadastraram (item 4), restam **1031 contatos** para esse disparo. Proposta de distribuição ao longo da semana:
+Já descontando da base de 1035 os 6 contatos que já se cadastraram e estão na lista do Nextags (item 4, independente do canal que apareceu no alerta), restam **1029 contatos** para esse disparo. Proposta de distribuição ao longo da semana:
 
 | Dia | Período | Quantidade |
 |---|---|---|
-| Quarta (09/12) | Manhã | 200 |
-| Quarta (09/12) | Tarde | 200 |
-| Quarta (09/12) | Noite | 172 |
+| Quarta (09/12) | Manhã | 172 |
+| Quarta (09/12) | Noite | 200 |
 | Quinta (10/12) | Manhã | 200 |
-| Quinta (10/12) | Tarde | 200 |
-| Sexta (11/12) | Manhã (bem cedo) | 59 |
+| Quinta (10/12) | Noite | 129 |
+| Sexta (11/12) | Manhã (bem cedo) | 200 |
+| Sexta (11/12) | Noite (bem cedo) | 128 |
 
-Na sexta, priorizar o envio pela manhã bem cedo (ou, no máximo, início da noite), já que ao final da tarde o pessoal desliga do trabalho e não costuma prestar atenção em mensagem.
+Na sexta, priorizar o envio bem cedo, tanto de manhã quanto à noite, já que ao final da tarde/noite mais tarde o pessoal desliga do trabalho e não costuma prestar atenção em mensagem.
 
 Isso reduz ainda mais o volume por período, diminuindo o risco de denúncias em sequência.
 
@@ -78,3 +78,5 @@ Cruzando os alertas de cadastro recebidos por e-mail com a base de contatos do N
 | Evidence Gestão de Condomínios | Outro (WhatsApp) | 03/12 |
 
 **Observação**: RP Síndicos e Yuri Campos aparecem com canal "Meta", mas os dois também estavam na base de contatos do disparo Nextags. Ou seja, é possível que tenham sido impactados pelos dois canais, o anúncio da Meta e a mensagem de WhatsApp, antes de decidirem se cadastrar no portal. Isso mostra que cada pessoa pode ter uma jornada diferente até o cadastro: parte vai entrar com mais facilidade pelo disparo de WhatsApp, parte pelo anúncio da Meta, parte pelo Google, e em alguns casos pode ser a combinação de mais de um canal que gera a conversão.
+
+Por estarem na lista de contatos do Nextags, os 6 (e não só os 4 do canal WhatsApp) devem ser excluídos do próximo disparo, independente de qual canal apareceu no alerta de cadastro.
