@@ -31,7 +31,22 @@ Os custos cobrados foram conferidos e estão corretos para o volume de mensagens
 
 **Sobre o próximo disparo (09/12)**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez. Dividir em 3 períodos no mesmo dia, por exemplo 200 de manhã, 200 à tarde e 200 à noite, já excluindo quem já se cadastrou (lista do item 4). Isso reduz o risco de várias denúncias de spam no mesmo período.
 
-**Outra opção**: em vez de concentrar tudo em um único dia, dá para espalhar o mesmo disparo ao longo da semana, em bases menores por vez. Por exemplo: 600 na quarta, mais 435 na quinta (fechando os 1035 contatos), ou dividindo em 3 dias (quarta, quinta e sexta), com os disparos em manhã, tarde e noite. Isso reduz ainda mais o volume por período, diminuindo o risco de denúncias em sequência.
+**Outra opção**: em vez de concentrar tudo em um único dia, dá para espalhar o mesmo disparo ao longo da semana, em bases menores por vez.
+
+| Dia | Período | Quantidade |
+|---|---|---|
+| Quarta (10/12) | Manhã | 600 |
+| Quinta (11/12) | Manhã | 435 |
+
+ou, dividindo em 3 dias:
+
+| Dia | Período | Quantidade |
+|---|---|---|
+| Quarta (10/12) | Manhã, tarde e noite | ~345 |
+| Quinta (11/12) | Manhã, tarde e noite | ~345 |
+| Sexta (12/12) | Manhã, tarde e noite | ~345 |
+
+Isso reduz ainda mais o volume por período, diminuindo o risco de denúncias em sequência.
 
 Giu, o que acha dessas sugestões? Tem alguma outra divisão que prefere?
 
@@ -43,12 +58,9 @@ Amanda vai cadastrar amanhã de manhã, para aprovação da Meta, a mensagem de 
 >
 > Aqui é da Eleva. 👋
 >
-> Passando para te convidar para participar da comunidade Eleva no WhatsApp para síndicos, criada pelo nosso fundador, Giuliano Spolavori:
+> Passando para te convidar para participar da comunidade Eleva no WhatsApp para síndicos, criada pelo nosso fundador, Giuliano Spolavori.
 >
-> + 35 anos de experiência no mercado condominial
-> + 2.200 condomínios administrados
->
-> Toque no botão para entrar na comunidade, totalmente gratuito.
+> Toque no botão para entrar na comunidade. É totalmente gratuito.
 
 ![Convite comunidade WhatsApp](convite-comunidade-whatsapp-template-09-12.png)
 
