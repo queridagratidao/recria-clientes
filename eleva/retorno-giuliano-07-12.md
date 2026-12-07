@@ -44,27 +44,9 @@ Já descontando da base de 1035 os 6 contatos que já se cadastraram e estão na
 
 **Mensagem que as pessoas vão receber** (já aprovada pela Meta, mesma do planejamento do Giu):
 
-![Mensagem do disparo wa01](assets/wa01-mensagem-disparo-mockup.png)
+![Card do disparo wa01](assets/wa01-card-original.png)
 
-*Esse print é só um mockup de exemplo. No disparo real, no lugar do ícone de bot que aparece ali em cima, vai aparecer o logo da Eleva certinho, ajustado.*
-
-Como o texto do card na imagem acima fica pequeno, segue transcrito abaixo:
-
-> **RESPONSABILIDADE DO SÍNDICO**
->
-> **Quem responde é o síndico.**
->
-> Conheça as partes comuns e o seu prédio pelo código civil.
->
-> **Código Civil - art. 1.348** · compete ao síndico
-> - Conservar as partes comuns
-> - Fazer o seguro do prédio
-> - Prestar contas à assembleia
-> - Omissão: pode responder civil e criminalmente
->
-> 13 dias grátis, sem cartão de crédito
-
-> Olá, Nome
+> Olá, {{first_name}}
 >
 > Aqui é da Eleva. 👋
 >
@@ -74,9 +56,9 @@ Como o texto do card na imagem acima fica pequeno, segue transcrito abaixo:
 >
 > No Área Comum, as obrigações do seu prédio já vêm prontas, e o portal avisa antes de cada prazo.
 >
-> Teste 30 dias grátis. 🎁
+> Teste 30 dias grátis. 👇
 >
-> Saiba mais
+> Saiba mais (o botão leva direto para o Área Comum)
 
 Na sexta, o envio da noite é adiantado para 18h30 (em vez de 19h), já que mais tarde o pessoal desliga do trabalho e não costuma prestar atenção em mensagem.
 
