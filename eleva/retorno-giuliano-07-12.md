@@ -105,6 +105,10 @@ Por estarem na lista de contatos do Nextags, os 6 (e não só os 4 do canal What
 
 ## 6. Convite da reunião de quarta-feira — falta a Geórgia
 
-Vi o convite que você enviou para a reunião de quarta-feira, mas reparei que está só com a Amanda, você, a Mari e o Beto. Falta adicionar a Geórgia. Segue o e-mail dela para incluir:
+Vi o convite que você enviou para a reunião de quarta, mas reparei que só está com o meu e-mail, o seu (Giu), a Mari e o Beto. Falta adicionar a Geórgia, que, pelo que eu entendi, o objetivo é a Mari e o Beto já conhecerem ela e terem agenda de treinamento e tudo mais, certo? Então precisa adicionar ela ali na agenda.
+
+E você já chegou a combinar com ela, Giu, também sobre essa reunião essa semana?
+
+Segue o e-mail dela para incluir:
 
 `georgiamatsumagahvge@gmail.com`
