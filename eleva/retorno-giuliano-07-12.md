@@ -27,11 +27,13 @@ Sobre o alerta de spam: não foi bloqueio nem suspensão da conta, só um aviso.
 
 **Observação**: por questão de sigilo (LGPD), a Meta não informa quem denunciou nem quantas pessoas denunciaram o número. Então não temos como saber, dos 1000 e pouco contatos do disparo, quantos de fato denunciaram, só sabemos que teve gente que não gostou de ter recebido a mensagem.
 
-**Atualização sobre a cobrança duplicada**: entrei em contato com o suporte da Nextags e fui a fundo nisso. O que descobri: teve sim duplicidade de envio, algumas das 1035 pessoas receberam a mesma mensagem mais de uma vez, e foi por isso que a cobrança veio maior (6 lançamentos de R$85,38 no cartão, 4x em 02/12 e 2x em 03/12, total R$512,28).
+**Atualização sobre a cobrança duplicada**: até o dia 02/12, eu tinha recebido no meu e-mail a cópia das cobranças do WhatsApp Business, e os valores batiam certinho com os disparos feitos. Quando você comentou que também recebeu cobrança referente ao dia 03/12, fui confrontar o suporte da Nextags e descobri que teve duplicidade de disparo: alguns dos 1035 contatos receberam a mensagem duplicada. Foi por isso que teve esse custo a mais no dia 03/12.
 
-Entrei em contato com o suporte na terça de manhã, logo que percebi a duplicidade de pagamento. Eles confirmaram que teve envio duplicado de algumas mensagens, só que, pelo que eu configurei, não disparei duas vezes, e a Nextags também diz que o erro não foi da ferramenta deles. Então ficou um "empurra-empurra": eu não disparei duplicado, e eles dizem que a plataforma não falhou. Mas o fato é que algumas pessoas receberam a mensagem 2 vezes, e isso gerou a cobrança a mais. Nunca tinha acontecido isso com a Nextags antes.
+A Meta cobrou corretamente pelo volume de mensagens que de fato saíram, mas a Nextags alega que o erro não foi da plataforma deles, e eu também não fiz esse disparo duplicado. Fica, então, em aberto de quem foi a falha, mas o fato da duplicidade é real.
 
-Estou cobrando deles qual foi o gatilho real e se existe alguma proteção para isso não se repetir. Também já perguntei se, caso não resolvam, faz sentido pausar e migrar para outra plataforma. Assim que tiver retorno deles, te aviso.
+Nunca tinha ocorrido esse erro de duplicidade de envio com a Nextags antes. Agora, duas decisões ficam em aberto: (1) se seguimos usando essa plataforma ou migramos para outra, e (2) que garantia temos de que isso não vai se repetir no futuro. Estou aguardando o retorno do suporte sobre se existe algum protocolo ou trava que evite esse erro de novo. A princípio, sem essa garantia, o risco é de o erro se repetir.
+
+Assim que tiver o retorno deles, te aviso.
 
 **Sobre o próximo disparo**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez, e sim em grupos de no máximo 200-300 contatos por envio, já excluindo quem já se cadastrou (lista do item 4).
 
