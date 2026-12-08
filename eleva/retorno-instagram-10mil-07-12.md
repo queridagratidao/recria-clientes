@@ -73,7 +73,7 @@ Se ele topar fazer isso, o crescimento vai ser mais rápido do que a própria pr
 
 ## Referências de quem já fez essa estratégia
 
-Para ele ignorar os nichos que não têm nada a ver com o dele, mas usar como referência de estratégia (cresceram sem gastar nada em tráfego pago, batendo 1 milhão de seguidores só com conteúdo, e só depois disso passaram a investir em tráfego pago, para converter esse público em venda de curso, live, sala de aula virtual etc.):
+Giu, ignore o nicho dessas contas, não é o teu nicho, mas use como referência estratégica de quem criou muito conteúdo e cresceu de maneira orgânica primeiro, e só depois de alcançar 1 milhão de seguidores começou a pagar anúncio (para converter esse público em venda de curso, live, sala de aula virtual etc.). É referência de estratégia de conteúdo:
 
 - [@eusouroberth](https://www.instagram.com/eusouroberth/)
 - [@rafaelgratta](https://www.instagram.com/rafaelgratta/)
