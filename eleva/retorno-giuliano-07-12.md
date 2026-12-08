@@ -78,6 +78,8 @@ O episódio 9 já está no ar no YouTube. Hoje, 08/12, começamos a colocar os c
 
 O **cronograma com todos os cortes** já vai ser passado em outro documento, para o Giu compartilhar com o time dele, incluindo o Instagram de cada convidado para que todos possam repostar nas redes sociais. Segue **em documento separado** (`cronograma-cortes-elevacast`): ordem, data de publicação, nome do arquivo, quem fala e os @ do Instagram para marcar ao repostar nos stories, para os 33 cortes programados de 08/12/2026 a 01/02/2027.
 
+<div style="page-break-before: always;"></div>
+
 ## 4. Reunião de hoje — não vou conseguir
 
 Vi que você marcou uma reunião para hoje, na terça-feira, mas não tenho agenda para hoje. Normalmente eu separo para reunião com você, Giu, nas quartas de tarde, que é a nossa agenda normal. Hoje eu não consigo, não tenho agenda. Nessa semana eu vou conseguir na quarta de tarde, a partir da 13h30, que seria o período anterior à agenda que você já tinha marcado às 16h, se você conseguir. Me fala se você vai conseguir remanejar a agenda, senão a gente vê outro horário em outro dia.
