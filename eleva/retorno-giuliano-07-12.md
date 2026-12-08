@@ -5,6 +5,8 @@
 
 ## 1. Correção do acionador CliqueTesteGratis (Tag Manager)
 
+**Conferido pelo Giu**: o evento voltou a sair para a Meta. Nada mais a fazer aqui.
+
 Identificado o problema: a tag "Clique - Começar teste grátis" (GTM-TPTQTWJK) só disparava quando o link clicado continha `portal.elevags.com.br/entrar`. Os botões do site passaram a apontar só para `portal.elevags.com.br` (sem `/entrar`), então a tag parou de disparar desde 03/12.
 
 Corrigido direto no Tag Manager (conta Eleva, login `eleva.gs@gmail.com`):
@@ -15,7 +17,7 @@ Corrigido direto no Tag Manager (conta Eleva, login `eleva.gs@gmail.com`):
 
 ## 2. Logo quadrado da Eleva no Google Ads
 
-Sobre o pedido de subir um logo quadrado da Eleva, caso o nome da empresa seja aprovado no Google Ads: a conta já veio configurada de uma agência anterior, a Amanda não subiu o logo atual (que é a letra "á" de Área Comum). Fica a pergunta: vocês querem que a gente faça essa troca, ou prefere que o seu Claude faça direto por lá, já que ele tem acesso via extensão à conta do Google Ads?
+**Resolvido**: a troca fica com o Claude do Giu, direto na conta da Eleva, quando o nome "Eleva" for aprovado. Não precisamos fazer nada aqui.
 
 ## 3. Disparo Nextags — cliques e alerta de spam
 
@@ -34,6 +36,8 @@ A Meta cobrou corretamente pelo volume de mensagens que de fato saíram, mas a N
 Nunca tinha ocorrido esse erro de duplicidade de envio com a Nextags antes. Agora, duas decisões ficam em aberto: (1) se seguimos usando essa plataforma ou migramos para outra, e (2) que garantia temos de que isso não vai se repetir no futuro. Estou aguardando o retorno do suporte sobre se existe algum protocolo ou trava que evite esse erro de novo. A princípio, sem essa garantia, o risco é de o erro se repetir.
 
 Já usei essa ferramenta antes com outras empresas, e nunca tinha ocorrido esse problema de duplicidade. Então fica em aberto a decisão de trocarmos ou não de ferramenta. Giu, o que você prefere: damos uma segunda chance ou já migramos? Estou aguardando o retorno do suporte para saber se eles têm um plano B que garanta que isso não volte a ocorrer, mas eles ainda não me responderam sobre esse ponto.
+
+**Aprovado pelo Giu**: o cronograma de 1.029 contatos em 6 envios, de quarta a sexta, já sem os 6 cadastrados. Com uma condição dele: **antes de cada envio, conferir a classificação de qualidade do número no Gerenciador do WhatsApp**. Se estiver amarela ou vermelha, parar os envios seguintes e avisar o Giu.
 
 **Sobre o próximo disparo**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez, e sim em grupos de no máximo 200-300 contatos por envio, já excluindo quem já se cadastrou (lista do item 4).
 
@@ -74,9 +78,9 @@ Giu, o que acha dessas sugestões? Tem alguma outra divisão que prefere?
 
 ## 5. Nova mensagem — convite para a comunidade no WhatsApp
 
-Amanda vai cadastrar amanhã de manhã, para aprovação da Meta, a mensagem de convite para comunidade gratuita no WhatsApp. Segue a sugestão de texto (curto, direto) e a arte quadrada para aprovação:
+**Aprovado pelo Giu**, com o nome oficial definido: **Eleva · Comunidade de Síndicos**. Mensagem e arte já ajustadas:
 
-> Olá, Nome,
+> Olá, {{first_name}}
 >
 > Aqui é da Eleva. 👋
 >
@@ -88,13 +92,11 @@ Amanda vai cadastrar amanhã de manhã, para aprovação da Meta, a mensagem de 
 
 Quando a pessoa tocar no botão, ela vai ser redirecionada direto para o link de convite da comunidade no WhatsApp.
 
-**Pergunta**: qual nome oficial você quer usar para a comunidade? Precisamos disso para ajustar o nome certinho na mensagem e na arte antes de subir para aprovação.
-
-Giu, o que acha? Aprovando (e já confirmando o nome da comunidade), a Amanda sobe amanhã de manhã como modelo de mensagem na Meta, para análise e aprovação. Assim que a Meta aprovar, o modelo já fica disponível para entrar na lista de disparo.
+Amanda já sobe amanhã de manhã como modelo de mensagem na Meta, para análise e aprovação. Assim que a Meta aprovar, o modelo já fica disponível para entrar na lista de disparo.
 
 ## 4. Contatos já cadastrados no portal (evitar reenvio)
 
-Cruzando os alertas de cadastro recebidos por e-mail com a base de contatos do Nextags, os seguintes já se cadastraram no portal e podem ser excluídos de próximos disparos de convite:
+**De acordo pelo Giu**, com a exclusão dos 6. Cruzando os alertas de cadastro recebidos por e-mail com a base de contatos do Nextags, os seguintes já se cadastraram no portal e foram excluídos do próximo disparo de convite:
 
 | Organização / Responsável | Canal | Data do cadastro |
 |---|---|---|
@@ -111,10 +113,4 @@ Por estarem na lista de contatos do Nextags, os 6 (e não só os 4 do canal What
 
 ## 6. Convite da reunião de quarta-feira — falta a Geórgia
 
-Vi o convite que você enviou para a reunião de quarta, mas reparei que só está com o meu e-mail, o seu (Giu), a Mari e o Beto. Falta adicionar a Geórgia, que, pelo que eu entendi, o objetivo é a Mari e o Beto já conhecerem ela e terem agenda de treinamento e tudo mais, certo? Então precisa adicionar ela ali na agenda.
-
-E você já chegou a combinar com ela, Giu, também sobre essa reunião essa semana?
-
-Segue o e-mail dela para incluir:
-
-`georgiamatsumagahvge@gmail.com`
+**Resolvido**: o convite da Geórgia fica com o Giu.
