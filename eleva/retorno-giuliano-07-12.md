@@ -72,9 +72,9 @@ Amanda já sobe amanhã de manhã como modelo de mensagem na Meta, para análise
 
 ## 3. Elevacast — episódio 9 no ar e cronograma de cortes
 
-O episódio 9 já foi ao ar e já está nos stories. A partir de amanhã, começo a liberar, intercalando com cortes do episódio 9, alguns cortes do episódio 10 já editados do jeito que o Giu aprovou, alternando quem aparece (Giu, Mari, a moça da Crédito Real, outro participante), até chegar janeiro, quando passamos a usar só os cortes do episódio 10. Em fevereiro, entra o episódio 11 (ainda precisamos resolver a questão do YouTube para programar certinho o episódio 10 em janeiro e o 11 em fevereiro).
+O episódio 9 já está no ar no YouTube. Hoje, 08/12, começamos a colocar os cortes do episódio 10, com o primeiro corte já saindo ao ar hoje. Os convidados do episódio 10 são: Giu, Mari, Cíntia (da Crédito Real) e Alex (da Procond).
 
-O Giu pediu um **cronograma com todos os cortes** da primeira etapa, para repassar para o time dele saber qual corte aproveitar e marcar em cada dia. Segue **em documento separado** (`cronograma-cortes-elevacast`): ordem, data de publicação, nome do arquivo, quem fala e os @ do Instagram para marcar ao repostar nos stories, para os 33 cortes programados de 08/12/2026 a 01/02/2027.
+O **cronograma com todos os cortes** já vai ser passado em outro documento, para o Giu compartilhar com o time dele, incluindo o Instagram de cada convidado para que todos possam repostar nas redes sociais. Segue **em documento separado** (`cronograma-cortes-elevacast`): ordem, data de publicação, nome do arquivo, quem fala e os @ do Instagram para marcar ao repostar nos stories, para os 33 cortes programados de 08/12/2026 a 01/02/2027.
 
 ## 4. Reunião de hoje — não vou conseguir
 
