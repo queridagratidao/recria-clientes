@@ -33,7 +33,7 @@ A Meta cobrou corretamente pelo volume de mensagens que de fato saíram, mas a N
 
 Nunca tinha ocorrido esse erro de duplicidade de envio com a Nextags antes. Agora, duas decisões ficam em aberto: (1) se seguimos usando essa plataforma ou migramos para outra, e (2) que garantia temos de que isso não vai se repetir no futuro. Estou aguardando o retorno do suporte sobre se existe algum protocolo ou trava que evite esse erro de novo. A princípio, sem essa garantia, o risco é de o erro se repetir.
 
-Assim que tiver o retorno deles, te aviso.
+Já usei essa ferramenta antes com outras empresas, e nunca tinha ocorrido esse problema de duplicidade. Então fica em aberto a decisão de trocarmos ou não de ferramenta. Giu, o que você prefere: damos uma segunda chance ou já migramos? Estou aguardando o retorno do suporte para saber se eles têm um plano B que garanta que isso não volte a ocorrer, mas eles ainda não me responderam sobre esse ponto.
 
 **Sobre o próximo disparo**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez, e sim em grupos de no máximo 200-300 contatos por envio, já excluindo quem já se cadastrou (lista do item 4).
 
