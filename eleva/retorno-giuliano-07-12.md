@@ -78,4 +78,4 @@ O **cronograma com todos os cortes** já vai ser passado em outro documento, par
 
 ## 4. Reunião de hoje — não vou conseguir
 
-Vi que você marcou uma reunião para hoje, mas não tenho agenda livre, minha semana está bem corrida. Consigo na quarta-feira à tarde, entre 13h30 e o horário anterior à reunião que você já tinha marcado para quarta às 16h. Terça eu não consigo.
+Vi que você marcou uma reunião para hoje, mas não tenho agenda para hoje. Normalmente eu separo para reunião com você nas quartas de tarde, que é a agenda que já tenho reservada para a Eleva. Hoje eu não consigo, e terça-feira também não tenho agenda. Consigo na quarta-feira de tarde, a partir da 13h30, até o horário anterior à reunião que você já tinha marcado para quarta às 16h.
