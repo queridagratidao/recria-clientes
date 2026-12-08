@@ -27,7 +27,9 @@ Hoje toda a verba de anúncio está destinada ao Área Comum. Queremos destinar 
 
 **Caminho 1 — Dinheiro.** Colocar mais verba para fomentar os conteúdos. É o que está dando resultado mais rápido hoje, em exemplos de outros nichos (ver abaixo).
 
-**Caminho 2 — Conteúdo**, se não quiser colocar mais dinheiro. É **3 vezes por dia**, conteúdo de manhã, de tarde e de noite. Hoje já estamos criando conteúdo de segunda a sábado, e mesmo assim não está sendo suficiente. Talvez precise ser mais conteúdos por dia ainda.
+**Caminho 2 — Conteúdo**, se não quiser colocar mais dinheiro. O caminho é realmente postar mais conteúdo, algo como **3 vezes por dia**, conteúdo de manhã, de tarde e de noite. Hoje já estamos criando conteúdo de segunda a sábado, e mesmo assim não está sendo suficiente.
+
+Realmente muito conteúdo é o que alguns perfis estão fazendo e que cresceram bastante: alguns que cresceram muito estão postando até **9 vezes por dia**, e conseguiram crescer de maneira orgânica, sem tráfego pago. São 9 vídeos por dia, falados, sem ser corte de podcast, ele olhando para a câmera e falando.
 
 Live, vídeo dele falando para a câmera, bastidores. Reels trazem gente nova para o perfil; carrossel aprofunda quem já está lá.
 
