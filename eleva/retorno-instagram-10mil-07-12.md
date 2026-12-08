@@ -3,7 +3,9 @@
 
 ---
 
-Retorno ao documento que o Giu trouxe (`Eleva-Instagram-10-mil-Seguidores-v1-07dez.pdf`). Concordo com boa parte do diagnóstico, mas quero trazer um ponto que considero central antes de entrarmos nos detalhes: **para o ritmo que ele quer, é dinheiro ou é conteúdo, um dos dois**. E hoje toda a verba de anúncio está destinada ao Área Comum, não a crescer seguidor.
+Retorno ao documento que o Giu trouxe (`Eleva-Instagram-10-mil-Seguidores-v1-07dez.pdf`). Concordo com boa parte do diagnóstico, mas quero trazer um ponto que considero central antes de entrarmos nos detalhes: **para o ritmo que ele quer, é dinheiro ou é conteúdo, um dos dois**.
+
+Atualmente rodamos anúncio para o Área Comum, mas faz pouco tempo, desde novembro. Antes disso, ficamos vários meses rodando mais focado para o feed, para trazer seguidor, e deu uma aumentada sim, ganhamos alguns seguidores com isso.
 
 ## O teste com Trial Reels já é possível
 
@@ -15,13 +17,19 @@ Já é uma opção testar o Trial Reels, já que um dos cortes do podcast alcan�
 
 ## Os dois caminhos
 
-**Caminho 1 — Dinheiro.** É o que está dando resultado mais rápido hoje, em exemplos de outros nichos (ver abaixo). Mas para o volume que o Giu quer, com pouca verba, fica difícil.
+**Caminho 1 — Dinheiro.** Colocar mais verba para fomentar os conteúdos. É o que está dando resultado mais rápido hoje, em exemplos de outros nichos (ver abaixo).
 
-**Caminho 2 — Conteúdo.** É criar muito conteúdo mesmo, não só cortes do podcast. Live, vídeo dele falando para a câmera, bastidores. O que está fazendo as contas crescerem rápido gastando o mínimo em redes sociais é postar 3 vezes ou mais por semana. Reels trazem gente nova para o perfil; carrossel aprofunda quem já está lá.
+**Caminho 2 — Conteúdo**, se não quiser colocar mais dinheiro. E aqui preciso corrigir um ponto: não é postar 3 vezes por semana, é **3 vezes por dia**, conteúdo de manhã, de tarde e de noite. Hoje já estamos criando conteúdo de segunda a sábado, e mesmo assim não está sendo suficiente. Talvez precise ser mais conteúdos por dia ainda.
+
+Live, vídeo dele falando para a câmera, bastidores. Reels trazem gente nova para o perfil; carrossel aprofunda quem já está lá.
 
 Ou se investe mais tempo criando conteúdo para trazer o máximo de pessoas para o perfil, ou se põe mais dinheiro. Não tem um meio-termo fácil.
 
 ## Rotina de gravação — o que precisa entrar na agenda do Giu
+
+Só corte de podcast não é suficiente, e também é caro de produzir. O que falta é o vídeo do Giu gravando em casa, na varanda, andando, ele falando, dando a opinião dele. As pessoas querem ver e ouvir ele, não só corte editado.
+
+Ele precisa aprender a abrir o celular e falar direto para a câmera, gravando vídeos menos elaborados. Com a era da IA, as pessoas estão gostando de vídeo mais amador, cru, com no máximo uma legenda e poucas edições. O público está valorizando coisas mais simples, mais manuais, menos produzidas.
 
 Para o caminho de conteúdo funcionar, o Giu vai ter que:
 
