@@ -50,7 +50,7 @@ Na sexta, o envio da noite é adiantado para 18h30 (em vez de 19h), já que mais
 
 Giu, o que acha dessas sugestões? Tem alguma outra divisão que prefere?
 
-**Se aprovado pelo Giu**, com base nessa situação de duplicidade de envio, seguimos com o cronograma acima. **Se não aprovado**, a gente pausa por aqui e procura outra ferramenta.
+**Observação**: estou aguardando o Giu analisar a situação. Já que tivemos a duplicidade, seguimos ou não com o cronograma aprovado anteriormente? Seguimos ou não com a Nextags? Com base nisso, se aprovado, seguimos com o cronograma acima. Se não aprovado, a gente pausa por aqui e procura outra ferramenta.
 
 ## 2. Nova mensagem — convite para a comunidade no WhatsApp
 
@@ -78,4 +78,4 @@ O **cronograma com todos os cortes** já vai ser passado em outro documento, par
 
 ## 4. Reunião de hoje — não vou conseguir
 
-Vi que você marcou uma reunião para hoje, mas não tenho agenda para hoje. Normalmente eu separo para reunião com você nas quartas de tarde, que é a agenda que já tenho reservada para a Eleva. Hoje eu não consigo, e terça-feira também não tenho agenda. Consigo na quarta-feira de tarde, a partir da 13h30, até o horário anterior à reunião que você já tinha marcado para quarta às 16h.
+Vi que você marcou uma reunião para hoje, na terça-feira, mas não tenho agenda para hoje. Normalmente eu separo para reunião com você, Giu, nas quartas de tarde, que é a nossa agenda normal. Hoje eu não consigo, não tenho agenda. Nessa semana eu vou conseguir na quarta de tarde, a partir da 13h30, que seria o período anterior à agenda que você já tinha marcado às 16h, se você conseguir. Me fala se você vai conseguir remanejar a agenda, senão a gente vê outro horário em outro dia.
