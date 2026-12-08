@@ -39,3 +39,5 @@
 | 30 | 01/02/2027 | Corte 30 - Condominio nas escolas.mp4 | Cíntia | @giu.spol @eleva.gs @mari_fcruz @strategiasindicos @cintiamonguilhott @imoveiscreditoreal @procondsindicos |
 
 **Assim que cada corte for postado**: repostar nos stories e marcar os perfis da coluna "@ Instagram".
+
+**Observação**: cada corte está sendo programado em collab com todos os perfis marcados. Quando forem postados, os convidados precisam aceitar a collab nos perfis deles e também repostar nos stories.
