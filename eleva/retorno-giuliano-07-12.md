@@ -31,13 +31,9 @@ Sobre o alerta de spam: não foi bloqueio nem suspensão da conta, só um aviso.
 
 **Atualização sobre a cobrança duplicada**: até o dia 02/12, eu tinha recebido no meu e-mail a cópia das cobranças do WhatsApp Business, e os valores batiam certinho com os disparos feitos. Quando você comentou que também recebeu cobrança referente ao dia 03/12, fui confrontar o suporte da Nextags e descobri que teve duplicidade de disparo: alguns dos 1035 contatos receberam a mensagem duplicada. Foi por isso que teve esse custo a mais no dia 03/12.
 
-A Meta cobrou corretamente pelo volume de mensagens que de fato saíram, mas a Nextags alega que o erro não foi da plataforma deles, e eu também não fiz esse disparo duplicado. Fica, então, em aberto de quem foi a falha, mas o fato da duplicidade é real.
+A Meta cobrou corretamente pelo volume de mensagens que de fato saíram, mas a Nextags alega que o erro não foi da plataforma deles, e eu também não fiz esse disparo duplicado.
 
-Nunca tinha ocorrido esse erro de duplicidade de envio com a Nextags antes. Agora, duas decisões ficam em aberto: (1) se seguimos usando essa plataforma ou migramos para outra, e (2) que garantia temos de que isso não vai se repetir no futuro. Estou aguardando o retorno do suporte sobre se existe algum protocolo ou trava que evite esse erro de novo. A princípio, sem essa garantia, o risco é de o erro se repetir.
-
-Já usei essa ferramenta antes com outras empresas, e nunca tinha ocorrido esse problema de duplicidade. Então fica em aberto a decisão de trocarmos ou não de ferramenta. Giu, o que você prefere: damos uma segunda chance ou já migramos? Estou aguardando o retorno do suporte para saber se eles têm um plano B que garanta que isso não volte a ocorrer, mas eles ainda não me responderam sobre esse ponto.
-
-**Atualização do Giu**: ele vai confrontar de novo os valores (4 cobranças de R$85,38 no dia 02/12 e 2 no dia 03/12) com calma, mas a expectativa dele é que o valor fique na faixa de R$0,30 a R$0,40 por envio para o volume de ~1035 contatos, batendo com a estimativa que já tínhamos calculado.
+Nunca tinha ocorrido esse erro de duplicidade de envio com a Nextags quando usei ela anteriormente com outras empresas, Giu. Estou aguardando o retorno do suporte sobre o que fazer, se tem alguma garantia ou trava de segurança em relação a isso, mas ainda não me retornaram. Fica em aberto se seguimos com eles ou não, e fico no seu retorno para saber se programo ou não as próximas mensagens. Por enquanto não fiz nada ainda; com base no seu retorno eu sigo com a programação na Meta, da mensagem e das demais programações de disparo.
 
 **Aprovado pelo Giu**: o cronograma de 1.029 contatos em 6 envios, de quarta a sexta, já sem os 6 cadastrados. Com uma condição dele: **antes de cada envio, conferir a classificação de qualidade do número no Gerenciador do WhatsApp**. Se estiver amarela ou vermelha, parar os envios seguintes e avisar o Giu.
 
@@ -121,4 +117,8 @@ Por estarem na lista de contatos do Nextags, os 6 (e não só os 4 do canal What
 
 O episódio 9 já foi ao ar e já está nos stories. A partir de amanhã, começo a liberar, intercalando com cortes do episódio 9, alguns cortes do episódio 10 já editados do jeito que o Giu aprovou, alternando quem aparece (Giu, Mari, a moça da Crédito Real, outro participante), até chegar janeiro, quando passamos a usar só os cortes do episódio 10. Em fevereiro, entra o episódio 11 (ainda precisamos resolver a questão do YouTube para programar certinho o episódio 10 em janeiro e o 11 em fevereiro).
 
-O Giu pediu um **cronograma com todos os cortes** da primeira etapa, para repassar pro time dele saber qual corte aproveitar e marcar em cada dia. Segue em documento separado (`cronograma-cortes-elevacast`): 33 cortes programados de 08/12/2026 a 01/02/2027, intercalando Giuliano, Mariana, Alex e Cíntia, cada um já com a legenda pronta para publicação.
+O Giu pediu um **cronograma com todos os cortes** da primeira etapa, para repassar para o time dele saber qual corte aproveitar e marcar em cada dia. Segue em documento separado (`cronograma-cortes-elevacast`): ordem, data de publicação, nome do arquivo, quem fala e os @ do Instagram para marcar ao repostar nos stories, para os 33 cortes programados de 08/12/2026 a 01/02/2027.
+
+## 8. Reunião de hoje — não vou conseguir
+
+Vi que você marcou uma reunião para hoje, mas não tenho agenda livre, minha semana está bem corrida. Consigo na quarta-feira à tarde, entre 13h30 e o horário anterior à reunião que você já tinha marcado para quarta às 16h. Terça eu não consigo.
