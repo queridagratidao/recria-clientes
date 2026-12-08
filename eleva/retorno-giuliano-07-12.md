@@ -50,6 +50,8 @@ Na sexta, o envio da noite é adiantado para 18h30 (em vez de 19h), já que mais
 
 Giu, o que acha dessas sugestões? Tem alguma outra divisão que prefere?
 
+**Se aprovado pelo Giu**, com base nessa situação de duplicidade de envio, seguimos com o cronograma acima. **Se não aprovado**, a gente pausa por aqui e procura outra ferramenta.
+
 ## 2. Nova mensagem — convite para a comunidade no WhatsApp
 
 **Aprovado pelo Giu**, com o nome oficial definido: **Eleva · Comunidade de Síndicos**. Mensagem e arte já ajustadas:
