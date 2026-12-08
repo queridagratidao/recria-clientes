@@ -17,7 +17,11 @@ Já é uma opção testar o Trial Reels, já que um dos cortes do podcast alcan�
 
 ## Desempenho dos últimos 90 dias
 
-Nos últimos 90 dias, tivemos: aumento de 5% de seguidores, mais de 444 mil visualizações, 64 mil seguidores líquidos. O desempenho da página também aumentou, saindo da casa de 1.000 para 2.000 visitas, mais de 7 mil visualizações, com vários conteúdos engajados.
+Nos últimos 90 dias, tivemos: aumento de 5% de seguidores, mais de 444 mil visualizações. O desempenho da página também aumentou, saindo da casa de 1.000 para 2.000 visitas, impactando mais de 7 mil visualizações, com vários conteúdos engajados. Mas tivemos **apenas 64 seguidores novos nesses 90 dias**.
+
+Ou seja: tem muito alcance e visualização, mas pouca conversão de visitante em seguidor. Precisamos criar conteúdos mais atrativos, que façam quem chega no perfil querer ficar.
+
+Hoje toda a verba de anúncio está destinada ao Área Comum. Queremos destinar uma parte da verba para crescimento de seguidor, e uma das estratégias mais eficazes e baratas para isso é usar o **Trial Reels**, a ferramenta de teste do Instagram.
 
 ## Os dois caminhos
 
