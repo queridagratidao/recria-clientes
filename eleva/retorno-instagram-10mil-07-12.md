@@ -15,6 +15,10 @@ Já é uma opção testar o Trial Reels, já que um dos cortes do podcast alcan�
 
 **Insight do vídeo que viralizou organicamente**: o vídeo que alcançou as 2 mil contas começou a falar sobre um assunto do ramo (a guarita) e não terminou de contar, o que gerou curiosidade: gente comentando, marcando amigo, perguntando o desfecho, e algumas pessoas passaram a seguir o perfil por causa disso. O aprendizado: trazer assuntos que abrem uma lacuna, não entregar a informação completa no Reel, e direcionar a pessoa para a comunidade, para o YouTube ou outro canal pode ser o gancho de curiosidade que falta para fazer as pessoas acompanharem o perfil.
 
+## Desempenho dos últimos 90 dias
+
+Nos últimos 90 dias, tivemos: aumento de 5% de seguidores, mais de 444 mil visualizações, 64 mil seguidores líquidos. O desempenho da página também aumentou, saindo da casa de 1.000 para 2.000 visitas, mais de 7 mil visualizações, com vários conteúdos engajados.
+
 ## Os dois caminhos
 
 **Caminho 1 — Dinheiro.** Colocar mais verba para fomentar os conteúdos. É o que está dando resultado mais rápido hoje, em exemplos de outros nichos (ver abaixo).
