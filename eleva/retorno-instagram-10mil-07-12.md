@@ -47,11 +47,15 @@ Para o caminho de conteúdo funcionar, você vai ter que:
 - Gravar de **5 a 15 vídeos por dia** sobre temáticas diferentes, criando um banco de vídeos.
 - Subir esses vídeos para um Drive, de onde a Recria pega, edita minimamente (não vai dar tempo de editar muito, dado o volume) e programa a publicação.
 
-A rotina de publicação proposta:
+A rotina de publicação proposta (intercalando corte de podcast com você falando para a câmera):
 
-- Intercalar: um dia corte de podcast, um dia você falando para a câmera.
-- Publicar primeiro como **Trial Reel** (roda a semana inteira só para quem não te conhece) e, na sexta-feira, abrir para todo o seu perfil (seguidores).
-- Segunda-feira entra conteúdo novo no Trial Reel, sexta-feira libera para todo mundo, e assim por diante, girando toda semana.
+- **Numa segunda-feira**: entra conteúdo novo, só no Trial Reels, para o público frio (quem ainda não te segue).
+- **Na segunda-feira seguinte**: libera esse mesmo conteúdo (que já rodou uma semana no Trial Reels) para o seu público de seguidores, como se fosse novo para eles. E, no mesmo dia, entra um novo conteúdo no Trial Reels, para o público frio.
+- E assim por diante, toda segunda, alimentando essa engrenagem: uma leva de conteúdo "nova" sempre entrando no Trial Reels, e a leva da semana anterior sendo liberada para quem já é seguidor.
+
+Para isso funcionar, preciso que você esteja gravando conteúdo toda semana, sem falta. Senão eu não vou ter conteúdo para ir alimentando essa engrenagem.
+
+Se você topar, eu crio um cronograma de conteúdos com base na sua agenda: se você tem mais tempo livre na sexta, grava na sexta; se é na segunda, grava na segunda. O dia de gravação se ajusta à sua rotina, mas precisa ser toda semana.
 
 Vale aproveitar o Trial Reels enquanto a ferramenta está disponível, antes que o Instagram possa tirá-la do ar, porque entrega de graça para o máximo de gente que ainda não te conhece.
 
