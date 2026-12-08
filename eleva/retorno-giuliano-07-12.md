@@ -37,6 +37,8 @@ Nunca tinha ocorrido esse erro de duplicidade de envio com a Nextags antes. Agor
 
 Já usei essa ferramenta antes com outras empresas, e nunca tinha ocorrido esse problema de duplicidade. Então fica em aberto a decisão de trocarmos ou não de ferramenta. Giu, o que você prefere: damos uma segunda chance ou já migramos? Estou aguardando o retorno do suporte para saber se eles têm um plano B que garanta que isso não volte a ocorrer, mas eles ainda não me responderam sobre esse ponto.
 
+**Atualização do Giu**: ele vai confrontar de novo os valores (4 cobranças de R$85,38 no dia 02/12 e 2 no dia 03/12) com calma, mas a expectativa dele é que o valor fique na faixa de R$0,30 a R$0,40 por envio para o volume de ~1035 contatos, batendo com a estimativa que já tínhamos calculado.
+
 **Aprovado pelo Giu**: o cronograma de 1.029 contatos em 6 envios, de quarta a sexta, já sem os 6 cadastrados. Com uma condição dele: **antes de cada envio, conferir a classificação de qualidade do número no Gerenciador do WhatsApp**. Se estiver amarela ou vermelha, parar os envios seguintes e avisar o Giu.
 
 **Sobre o próximo disparo**: com base no que vimos, a sugestão é não mandar para toda a base de uma vez, e sim em grupos de no máximo 200-300 contatos por envio, já excluindo quem já se cadastrou (lista do item 4).
@@ -114,3 +116,9 @@ Por estarem na lista de contatos do Nextags, os 6 (e não só os 4 do canal What
 ## 6. Convite da reunião de quarta-feira — falta a Geórgia
 
 **Resolvido**: o convite da Geórgia fica com o Giu.
+
+## 7. Elevacast — episódio 9 no ar e cronograma de cortes
+
+O episódio 9 já foi ao ar e já está nos stories. A partir de amanhã, começo a liberar, intercalando com cortes do episódio 9, alguns cortes do episódio 10 já editados do jeito que o Giu aprovou, alternando quem aparece (Giu, Mari, a moça da Crédito Real, outro participante), até chegar janeiro, quando passamos a usar só os cortes do episódio 10. Em fevereiro, entra o episódio 11 (ainda precisamos resolver a questão do YouTube para programar certinho o episódio 10 em janeiro e o 11 em fevereiro).
+
+O Giu pediu um **cronograma com todos os cortes** da primeira etapa, para repassar pro time dele saber qual corte aproveitar e marcar em cada dia. Estou organizando essa lista (previsão inicial: 08, 10, 15 e 17/12, a confirmar) e assim que fechar, te mando separado.

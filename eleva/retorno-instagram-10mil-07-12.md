@@ -9,6 +9,10 @@ Retorno ao documento que o Giu trouxe (`Eleva-Instagram-10-mil-Seguidores-v1-07d
 
 Já é uma opção testar o Trial Reels, já que um dos cortes do podcast alcançou, de forma orgânica, cerca de 2 mil contas e trouxe seguidores novos para o perfil. Hoje estamos destinando verba apenas para impulsionar conteúdo que traz gente para o perfil do Área Comum e, por consequência, para as outras frentes da Eleva. Quem não compra nada, pelo menos segue. Mas isso não é a mesma coisa que uma estratégia de crescimento de seguidores.
 
+**Sobre a ferramenta Reels Test**: é nova (por isso não tínhamos comentado antes). Funciona assim: o Reels sobe só para quem não é seguidor da Eleva, sem precisar de hashtag ou marcação, já que o Instagram filtra pelo conteúdo da legenda e pelo que é falado no vídeo. Em 24 a 48 horas, ele mostra o vídeo para o máximo de pessoas que se interessam por aquele conteúdo. Depois, mostra os insights e dá a opção de liberar ou não para o público de seguidores. Já podemos começar a testar essa ferramenta.
+
+**Insight do vídeo que viralizou organicamente**: o vídeo que alcançou as 2 mil contas começou a falar sobre um assunto do ramo (a guarita) e não terminou de contar, o que gerou curiosidade: gente comentando, marcando amigo, perguntando o desfecho, e algumas pessoas passaram a seguir o perfil por causa disso. O aprendizado: trazer assuntos que abrem uma lacuna, não entregar a informação completa no Reel, e direcionar a pessoa para a comunidade, para o YouTube ou outro canal pode ser o gancho de curiosidade que falta para fazer as pessoas acompanharem o perfil.
+
 ## Os dois caminhos
 
 **Caminho 1 — Dinheiro.** É o que está dando resultado mais rápido hoje, em exemplos de outros nichos (ver abaixo). Mas para o volume que o Giu quer, com pouca verba, fica difícil.
@@ -66,3 +70,7 @@ Para ele ignorar os nichos que não têm nada a ver com o dele, mas usar como re
 - [@eusouroberth](https://www.instagram.com/eusouroberth/)
 - [@rafaelgratta](https://www.instagram.com/rafaelgratta/)
 - [@regis.dantas](https://www.instagram.com/regis.dantas/) — esse optou pelo meio-termo (conteúdo + tráfego pago). É de Porto Alegre, já atendemos ele em outra agência, e ele só reduziu o CAC quando passou a criar conteúdo de verdade. Não tem como fugir disso: além de corte de podcast, é sentar e gravar em vários ângulos, sozinho, caminhando.
+
+## Status
+
+O Giu vai ler o documento completo (10 páginas) com calma amanhã de manhã, antes de dar um retorno mais elaborado sobre os pontos acima.
