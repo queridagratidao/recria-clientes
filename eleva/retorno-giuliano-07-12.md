@@ -15,7 +15,7 @@ Sobre o alerta de spam: não foi bloqueio nem suspensão da conta, só um aviso.
 
 Nunca tinha ocorrido esse erro de duplicidade de envio com a Nextags quando usei ela anteriormente com outras empresas, Giu. Estou aguardando o retorno do suporte sobre o que fazer, se tem alguma garantia ou trava de segurança em relação a isso, mas ainda não me retornaram. Fica em aberto se seguimos com eles ou não, e fico no seu retorno para saber se programo ou não as próximas mensagens. Por enquanto não fiz nada ainda; com base no seu retorno eu sigo com a programação na Meta, da mensagem e das demais programações de disparo.
 
-**Aprovado pelo Giu**: o cronograma de 1.029 contatos em 6 envios, de quarta a sexta, já sem os 6 cadastrados. Com uma condição dele: **antes de cada envio, conferir a classificação de qualidade do número no Gerenciador do WhatsApp**. Se estiver amarela ou vermelha, parar os envios seguintes e avisar o Giu.
+Você já tinha aprovado antes o cronograma de 1.029 contatos em 6 envios, de quarta a sexta, já sem os 6 cadastrados, com uma condição: **antes de cada envio, conferir a classificação de qualidade do número no Gerenciador do WhatsApp**, e se estiver amarela ou vermelha, parar os envios seguintes e avisar você. Mas agora, com essa duplicidade, preciso que reavalie: seguimos com o cronograma de disparo pela Nextags, ou mudamos de ferramenta?
 
 Proposta de distribuição ao longo da semana:
 
@@ -50,7 +50,7 @@ Na sexta, o envio da noite é adiantado para 18h30 (em vez de 19h), já que mais
 
 Giu, o que acha dessas sugestões? Tem alguma outra divisão que prefere?
 
-**Observação**: estou aguardando o Giu analisar a situação. Já que tivemos a duplicidade, seguimos ou não com o cronograma aprovado anteriormente? Seguimos ou não com a Nextags? Com base nisso, se aprovado, seguimos com o cronograma acima. Se não aprovado, a gente pausa por aqui e procura outra ferramenta.
+Se aprovado, seguimos com o cronograma acima. Se não aprovado, a gente pausa por aqui e procura outra ferramenta.
 
 ## 2. Nova mensagem — convite para a comunidade no WhatsApp
 
