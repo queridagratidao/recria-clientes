@@ -76,7 +76,7 @@ Amanda já sobe amanhã de manhã como modelo de mensagem na Meta, para análise
 
 O episódio 9 já está no ar no YouTube. Hoje, 08/12, começamos a colocar os cortes do episódio 10, com o primeiro corte já saindo ao ar hoje. Os convidados do episódio 10 são: Giu, Mari, Cíntia (da Crédito Real) e Alex (da Procond).
 
-O **cronograma com todos os cortes** já vai ser passado em outro documento, para o Giu compartilhar com o time dele, incluindo o Instagram de cada convidado para que todos possam repostar nas redes sociais. Segue **em documento separado** (`cronograma-cortes-elevacast`): ordem, data de publicação, nome do arquivo, quem fala e os @ do Instagram para marcar ao repostar nos stories, para os 33 cortes programados de 08/12/2026 a 01/02/2027.
+Segue o cronograma com programação de postagem dos cortes em documento separado, para o Giu compartilhar com o time dele e com os convidados. Lá estão os @ do Instagram de cada convidado e a explicação de que todos precisam aceitar a collab e repostar nos stories com as marcações.
 
 <div style="page-break-before: always;"></div>
 
