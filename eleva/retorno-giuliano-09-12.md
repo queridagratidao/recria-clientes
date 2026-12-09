@@ -5,7 +5,7 @@
 
 ## 1. Disparo Nextags
 
-Nenhum envio saiu na terça, e também não saiu nada na quarta de manhã, que era o horário que tinha disparo programado. Esse envio ficou para a quarta à noite. Segue a nova distribuição:
+Giu, nenhum disparo sai agora quarta de manhã. O primeiro disparo vai sair quarta à noite, hoje. Ficou da seguinte maneira a distribuição:
 
 | Dia | Horário | Quantidade |
 |---|---|---|
@@ -15,6 +15,10 @@ Nenhum envio saiu na terça, e também não saiu nada na quarta de manhã, que e
 | Quinta (10/12) | 19h | 200 |
 | Sexta (11/12) | 9h | 200 |
 | Sexta (11/12) | 18h30 | 128 |
+
+Com base nos últimos disparos, o custo por mensagem fica em torno de R$ 0,32. Para esses 1.029 contatos, isso dá um valor estimado de cobrança da Meta de **R$ 329,28**.
+
+Vou seguir suas orientações com cuidado para não ter duplicidade novamente. O primeiro disparo é hoje à noite, e seguem as sugestões para os próximos na quinta e na sexta. Está tudo certo para você? Podemos seguir? Se sim, me confirma na nossa reunião para eu conseguir programar os disparos.
 
 **Dados totais do disparo com duplicidade** (base de 1.035 contatos):
 
@@ -31,7 +35,7 @@ Nenhum envio saiu na terça, e também não saiu nada na quarta de manhã, que e
 
 Com base nesse custo por mensagem (R$ 0,32) e nas 865 mensagens enviadas a mais por causa da duplicidade, o valor de **reembolso que estou pedindo à Nextags é de R$ 276,80**. Já pedi ao suporte o ponto do crédito/ressarcimento e estou aguardando retorno.
 
-**Giu, uma confirmação**: o custo da Meta por disparo fica na casa de 30 a 40 centavos por mensagem. Com 1000 disparos por semana, esse valor fica considerável somado aos anúncios da Meta e do Google. Você está de acordo em seguir com esse custo?
+Vale lembrar: com 1000 disparos por semana, esse custo fica considerável somado aos anúncios da Meta e do Google.
 
 ## 2. Meta Ads
 
