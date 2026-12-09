@@ -1,11 +1,20 @@
-# Retorno — Nextags, Meta e Google
+# Retorno - Nextags, Meta e Google
 **Agência Recria - Marketing, 09/12/2026**
 
 ---
 
 ## 1. Disparo Nextags
 
-Nenhum envio saiu na terça. A programação segue a partir de hoje (quarta): hoje de manhã não teve disparo, sai hoje à noite, e os demais seguem quinta e sexta.
+Nenhum envio saiu na terça, e também não saiu nada na quarta de manhã, que era o horário que tinha disparo programado. Esse envio ficou para a quarta à noite. Segue a nova distribuição:
+
+| Dia | Horário | Quantidade |
+|---|---|---|
+| Quarta (09/12) | 19h | 172 |
+| Quinta (10/12) | 9h | 200 |
+| Quinta (10/12) | 15h | 129 |
+| Quinta (10/12) | 19h | 200 |
+| Sexta (11/12) | 9h | 200 |
+| Sexta (11/12) | 18h30 | 128 |
 
 **Dados totais do disparo com duplicidade** (base de 1.035 contatos):
 
@@ -26,26 +35,26 @@ Com base nesse custo por mensagem (R$ 0,32) e nas 865 mensagens enviadas a mais 
 
 ## 2. Meta Ads
 
-Não mexi na campanha, só analisei. O **CPM está muito alto**, o que é um indício de que a própria Meta penaliza o anunciante quando falta variação de criativo — ou seja, vale testar variações.
+Não mexi na campanha, só analisei. O **CPM está muito alto**, o que é um indício de que a própria Meta penaliza o anunciante quando falta variação de criativo, ou seja, vale testar variações.
 
 O conjunto ativo (criado pelo seu Claude) tem 9 criativos (sistema, carrossel do produto, relatório e informativo, orçamentos e contratos, painel, ocorrências, informativo etc.), orçamento de R$ 25/dia. Alcance melhorou, frequência está em 1 (ok), mas impressões e cliques no link ainda estão baixos.
 
-Até agora, **Painel** e **Carrossel do produto** são os criativos com mais cliques; os outros praticamente não tiveram clique. O CTR está ok (acima de 1% em todos, o melhor acima de 3%), CPC variando de 22 centavos a R$ 1,22. O criativo do **Painel** é o único que teve visualização completa da página (viu o anúncio, clicou, viu a página), mesmo sem ainda converter no teste grátis — os outros criativos, no máximo, geram visualização do anúncio, sem chegar à página.
+Até agora, **Painel** e **Carrossel do produto** são os criativos com mais cliques; os outros praticamente não tiveram clique. O CTR está ok (acima de 1% em todos, o melhor acima de 3%), CPC variando de 22 centavos a R$ 1,22. O criativo do **Painel** é o único que teve visualização completa da página (viu o anúncio, clicou, viu a página), mesmo sem ainda converter no teste grátis. Os outros criativos, no máximo, geram visualização do anúncio, sem chegar à página.
 
 **Sugestão**: testar uma variação em vídeo do Painel, mostrando o sistema por dentro, para tentar reduzir esse CPM.
 
-**Confirmação que preciso**: a campanha está sendo otimizada para **cadastro no site** (clique no teste grátis), e não para lead, certo? Confirmando porque vi que o conjunto antigo da Recria foi pausado e o conjunto novo, feito pelo seu Claude, mantém esse padrão de otimização para cadastro. Segue print em anexo para seu Claude analisar e otimizar a campanha.
+**Confirmação que preciso**: a campanha está sendo otimizada para **cadastro no site** (clique no teste grátis), e não para lead, certo? Confirmando porque vi que o conjunto antigo da Recria foi pausado e o conjunto novo, feito pelo seu Claude, mantém esse padrão de otimização para cadastro.
 
 ## 3. Google Ads
 
 A campanha "Área Comum | Pesquisa | Brasil | Eleva v2" segue sendo a única ativa. Chamou atenção: o **custo por cadastro no Google está ficando maior que na Meta**.
 
-- **G1 · Síndico profissional**: 1 conversão no período, pela palavra "aplicativo para síndico" — faz sentido, já que é um SaaS.
+- **G1 · Síndico profissional**: 1 conversão no período, pela palavra "aplicativo para síndico". Faz sentido, já que é um SaaS.
 - **G2 · Administradoras e gestores**: 1 conversão no período (01/11 a 03/12), pela palavra "programa de gestão de condomínios". Essa palavra pode valer a pena testar também na Meta.
 - **G3a · Quem organiza as obrigações**: segue pausado (puxava toda a verba). Quando converteu, foi pelo termo "obrigações do síndico".
 - Do dia 3 ao dia 9/12, o grupo de síndico ganhou mais 2 conversões, pelas palavras "aplicativo para gestão de condomínio" (correspondência de frase) e "aplicativo para síndico". Vale apostar nessas palavras.
 
-## 4. Elevacast — pontos do cronograma
+## 4. Elevacast - pontos do cronograma
 
 - A Mislene (Alfa City) é do episódio 11, não aparece no cronograma do episódio 10 porque não faz parte dele. No episódio 10 são só Mari (Strategia Síndicos), Cíntia (Crédito Real) e Alex (Procond).
 - Corte 23 ("Não usem plataformas externas", Cíntia): segue a transcrição para avaliar.
@@ -54,7 +63,7 @@ A campanha "Área Comum | Pesquisa | Brasil | Eleva v2" segue sendo a única ati
 
 Minha leitura: a fala da Cíntia é sobre a política interna da Crédito Real (não colocar dado de cliente em plataforma externa à empresa dela), não é uma crítica a softwares de terceiros em geral. Não acho que contradiz o Área Comum, mas existe um risco de leitura rasa: alguém pode entender "não use plataforma externa" como uma crítica a usar qualquer sistema de terceiros, incluindo o Área Comum. Se quiser, dá para cortar antes da parte de "a gente viu o que aconteceu semana passada" para não trazer o tema de invasão/vazamento para perto da marca, mantendo só o ponto de segurança. Vou mandar esse corte para você avaliar também.
 
-## 5. Elevacast — acesso ao YouTube
+## 5. Elevacast - acesso ao YouTube
 
 Preciso do login e senha do YouTube para subir os episódios 10 e 11, que foram os últimos gravados.
 
