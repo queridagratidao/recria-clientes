@@ -3,7 +3,7 @@
 
 ---
 
-**Participantes**: Amanda, Giu e Geórgia (Beto não compareceu, pois teve que atender outras pessoas que chegaram para uma reunião anterior dele no escritório)
+**Participantes**: Amanda, Giuliano (Giu) e Geórgia (Beto não compareceu, pois teve que atender outras pessoas que chegaram para uma reunião anterior dele no escritório)
 
 **Assunto**: Atuação comercial da Geórgia
 
@@ -47,6 +47,7 @@ A Amanda está editando o vídeo, não precisa gravar um novo. O Giu só vai pre
 | Geórgia | Compartilhar horários e disponibilidade, para agendar os treinamentos de janeiro e fechar as agendas de todo mundo envolvido | Esta semana |
 | Beto, Giu e Geórgia | Treinamento comercial da Geórgia | Janeiro de 2027 |
 | Giu | Repassar lista de síndicos para a Geórgia, com recorte ainda a definir (talvez 50 contatos, inclusive fora do RS) | A definir |
+| Geórgia | Compartilhar 2 a 3 fotos profissionais dela para a Amanda fazer a edição com o fundo da Eleva | A definir |
 | Giu | Passar o plano de fundo novo da Eleva para a Amanda editar as fotos da Geórgia | A definir |
 | Giu | Providenciar o eSIM com DDD 51 para o WhatsApp Business da Geórgia | A definir |
 | Amanda | Avisar se o vídeo do Beto ficou bom ou se o Giu precisa regravar | Esta semana |

@@ -3,7 +3,7 @@
 
 ---
 
-**Participantes**: Amanda (Agência Recria, Marketing) e Giu (Eleva)
+**Participantes**: Amanda (Agência Recria, Marketing) e Giuliano (Giu) (Eleva)
 
 **Assunto**: Marcações de convidados, cortes do Elevacast, cronograma de marketing, Hub e processos internos
 
