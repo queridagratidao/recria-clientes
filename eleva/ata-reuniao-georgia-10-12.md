@@ -1,24 +1,31 @@
-# Ata - Reunião Eleva (Giu, Geórgia e Amanda), 10/12/2026
+# Ata de Reunião: Eleva
 **Agência Recria - Marketing, 10/12/2026**
 
 ---
 
-Reunião mais curta do que planejado, porque chegaram atrasados ao escritório. O treinamento com o Beto fica para janeiro, quando a Geórgia começa a atender oficialmente.
+**Participantes**: Beto, Amanda, Giu e Geórgia
 
-## Corretora de seguros
+**Assunto**: Atuação comercial da Geórgia
 
-- O síndico responde legalmente pelo condomínio, por isso é importante ter os seguros em dia.
-- O síndico ganha comissão ao oferecer a corretora de seguros da Eleva para o condomínio.
+Reunião mais curta do que planejado, porque pessoas de outra reunião que o Giu e o Beto tinham chegaram atrasadas ao escritório, o que impactou também nesta reunião.
 
-## Como vamos fazer a abordagem
+## Atuação comercial da Geórgia
 
-- Contato inicial, com a ideia de 2 a 3 contatos levando a pessoa para uma call de aprofundamento com o Giuliano.
-- Benefícios: expor com mais profundidade todos os benefícios na conversa.
+A Geórgia terá duas frentes de atuação. A primeira é a prospecção ativa de influenciadores que possam vender o ecossistema Eleva. Esses influenciadores receberão comissões sobre as vendas, que podem abranger todas as frentes.
 
-## Material
+A segunda é a prospecção a partir de uma lista de síndicos que a Eleva vai repassar a ela, para oferecer seguros. Depois, ela também vai trabalhar os leads gerados pelo tráfego pago.
 
-- Pegar fotos da Geórgia com o fundo da Eleva, e também o fundo da Eleva em separado, para fazer a edição dela colocar no WhatsApp Business.
+Esta reunião de apresentação da Geórgia teve como objetivo organizar sua atuação como comercial da Eleva. O treinamento comercial da Geórgia, com participação de Beto, Giu e Geórgia, ficará para janeiro. A Geórgia vai compartilhar os horários em que tem disponibilidade a partir de janeiro.
 
 ## Próximos passos
 
-Retomamos em janeiro: treinamento da Geórgia (incluindo com o Beto) e início do atendimento.
+| Responsável | Ação | Prazo |
+|---|---|---|
+| Giu | Repassar lista de síndicos para a Geórgia | A definir |
+| Beto | Gravar vídeos para a Corretora de Seguros | Conforme tópicos de 16/12 |
+| Geórgia | Compartilhar horários de disponibilidade para o treinamento | A definir (a partir de janeiro de 2027) |
+| Beto, Giu e Geórgia | Treinamento comercial da Geórgia | A definir (janeiro de 2027) |
+
+## Pontos de atenção
+
+- A data do treinamento comercial da Geórgia depende dos horários que ela informar a partir de janeiro.

@@ -1,26 +1,83 @@
-# Ata - Reunião Eleva (Giu e Amanda), 09/12/2026
-**Agência Recria - Marketing, 10/12/2026**
+# Ata de Reunião: Eleva
+**Agência Recria - Marketing, 09/12/2026 (com atualizações em 10/12/2026)**
 
 ---
 
-## Geórgia - início em janeiro
+**Participantes**: Amanda (Agência Recria, Marketing) e Giu (Eleva)
 
-Geórgia vai começar em janeiro. O treinamento dela acontece em janeiro, e depois ela começa a atender. Inicialmente, ela atua pela corretora de seguros, e o Giu quer avaliar depois se ela também atua na frente de influenciadores, ou seja, buscar pessoas com potencial para vender produtos e serviços da Eleva e ganhar comissão em cima disso. Essa segunda frente ainda precisa ser melhor desenvolvida.
+**Assunto**: Marcações de convidados, cortes do Elevacast, cronograma de marketing, Hub e processos internos
 
-## Abordagem da corretora de seguros
+## 1. Marcações de convidados nos cortes do Elevacast
 
-Precisamos desenhar uma forma da Geórgia trazer os benefícios de oferecer os serviços da corretora de seguros da Eleva para os condomínios. Normalmente vai ter votação do conselho ou da assembleia antes de fechar.
+Ficou definido que os convidados dos episódios 10 e 11 serão marcados nos cortes publicados no Instagram da Eleva. Foram adicionados às marcações Rita (RP Síndicos), Mislaine (Alfa City) e Marco (CleanX).
 
-Ao fechar com a corretora, o síndico ganha alguns benefícios, como comissão, mas a comissão não pode ser dita de forma explícita na abordagem. Precisamos ver como comunicar isso com outros benefícios, como acesso ao Área Comum e talvez ao Hub de Negócios.
+Os convidados serão repassados ao Giu, que os acionará sempre que um corte for programado. Cada convidado receberá um alerta para aceitar a marcação e repostar nos stories.
 
-A ideia é desenhar bem essa abordagem, em diversas possibilidades, para a Geórgia atuar. O modelo seria: 2 a 3 contatos, sempre levando a pessoa com desejo e curiosidade para uma reunião de aprofundamento com o Giuliano.
+As primeiras publicações são os cortes do episódio 10, com sequência até 1º de fevereiro, quando começam os cortes do episódio 11.
 
-## Material para a Geórgia
+## 2. Upload e edição de conteúdo
 
-- Geórgia vai passar 2 a 3 fotos profissionais dela para edição, colocando o plano de fundo da Eleva.
-- Pedi ao Giu para passar o plano de fundo novo da Eleva, para fazer essa edição.
-- Giu vai ver um eSIM com DDD 51 para ela, criando um número de WhatsApp Business separado e centralizado, comercial. Ela atende por ali e direciona para o responsável (Giuliano, talvez Beto, e no futuro a Mari).
+Foi compartilhado o link do atalho da Eleva (elevags) para a Amanda subir os episódios e cortes. A Amanda já está fazendo esse processo.
+
+O Giu pediu ajustes nas edições dos cortes. O novo texto da tag, que mostra a identificação da Área Comum, foi aprovado em 10/12 com fundo azul e menos texto.
+
+## 3. YouTube
+
+O Giu liberou o acesso ao canal do YouTube. A Amanda vai subir os vídeos e programar:
+
+- Episódio 10 completo: janeiro de 2027
+- Episódio 11 completo: fevereiro de 2027
+
+## 4. Cronograma de marketing
+
+O Giu solicitou à Amanda um cronograma de marketing que contemple comunicação orgânica institucional e paga, para as quatro frentes da Eleva: Ecossistema Eleva, Frente de Expansão Estratégica, Corretora de Seguros e Hub de Negócios, além do Software.
+
+Campanhas pagas de geração de leads para a Corretora de Seguros começam em janeiro. Até lá, o investimento pago fica restrito ao conteúdo da Área Comum. O escopo deve considerar topo e meio de funil.
+
+O cronograma de marketing, junto com as sugestões de tópicos e vídeos para o Giu e o Beto, será entregue em 16/12, na próxima reunião. Os tópicos incluem vídeos que o Giu gravará e vídeos que o Beto gravará voltados à Corretora de Seguros.
+
+## 5. Ajustes no Elevacast
+
+A Amanda vai ajustar as edições dos demais cortes, reprogramar os cortes no Instagram e subir o material na pasta do atalho. As datas dos cortes permanecem as mesmas previamente compartilhadas.
+
+## 6. Inauguração do escritório do Hub
+
+O Giu está alinhando com a equipe a inauguração do escritório do Hub da Eleva, prevista entre 20 e 21 de janeiro de 2027. Os horários e os detalhes, principalmente patrocinadores, ainda estão a definir. Assim que confirmados, o Giu avisará a Amanda, que criará a arte de divulgação.
+
+## 7. Nova identidade visual
+
+A Eleva tem um novo logo. O Giu já aplicou os ajustes nas redes sociais e no site.
+
+## 8. Campanhas de tráfego pago
+
+A Amanda enviou ao Giu um retorno sobre as campanhas do Meta Ads e do Google Ads, para que ele avalie com o Claude dele.
+
+## 9. Ritmo de produção de conteúdo
+
+Foi discutido um ritmo viável para o Giu gravar conteúdo semanalmente e subir o material no Drive, para que a Amanda edite e alimente as redes. Os vídeos gravados no Eleva Hub serão entregues editados até 16/12.
+
+A ideia é que o conteúdo orgânico reduza a dependência de tráfego pago.
+
+**Meta**: alcançar pelo menos 10 mil seguidores para a Eleva.
 
 ## Próximos passos
 
-Em janeiro, retomamos: treinamento da Geórgia, e depois ela começa a atender, inicialmente pela corretora de seguros e possivelmente pela frente de influenciadores. Conforme for, avaliamos se ela atua em outras frentes também.
+| Responsável | Ação | Prazo |
+|---|---|---|
+| Amanda | Subir episódios e cortes no atalho elevags | Em andamento |
+| Amanda | Ajustar edições dos demais cortes e reprogramar no Instagram | Datas já combinadas |
+| Amanda | Subir cortes na pasta do atalho | Em andamento |
+| Amanda | Programar episódio 10 e 11 completos no YouTube | Janeiro e fevereiro de 2027 |
+| Amanda | Entregar cronograma de marketing (orgânico e pago, quatro frentes) | 16/12 |
+| Amanda | Sugerir tópicos de vídeos para o Giu e o Beto | 16/12 |
+| Amanda | Entregar vídeos gravados no Eleva Hub editados | 16/12 |
+| Amanda | Criar arte de divulgação da inauguração do Hub | Após confirmação da data |
+| Giu | Repassar convidados e acionar marcações nos cortes programados | A cada corte |
+| Giu | Gravar conteúdo semanal e subir no Drive | Semanal |
+| Giu | Confirmar detalhes da inauguração do Hub (patrocinadores, horário) | A definir |
+| Giu | Avaliar retornos de Meta Ads e Google Ads com o Claude | A definir |
+
+## Pontos de atenção
+
+- Os horários da inauguração do Hub ainda estão a definir.
+- As datas dos cortes do Elevacast permanecem as mesmas previamente compartilhadas.
