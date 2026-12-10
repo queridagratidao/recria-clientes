@@ -13,17 +13,17 @@ Ficou definido que os convidados dos episódios 10 e 11 serão marcados em todos
 
 Lista completa de convidados que serão marcados para collab, para repostarem nas redes sociais deles quando os cortes forem ao ar:
 
-- @giu.spol @eleva.gs
-- @mari_fcruz
-- @strategiasindicos
-- @cintiamonguilhott
-- @imoveiscreditoreal
+- @giu.spol | @eleva.gs
+- @mari_fcruz | @strategiasindicos
+- @cintiamonguilhott | @imoveiscreditoreal
 - @procondsindicos
 - @ritaluciene | @rpsindicos
 - @mislenebitencourt | @alfacityadm
 - @cleanxdistribuidora | @marcoalago
 
 O Giu só precisa avisar uma vez que isso vai acontecer, para os convidados não serem pegos de surpresa. Depois desse aviso, ele não precisa acionar mais ninguém: esses perfis vão receber uma notificação automática do Instagram quando a Amanda programar os cortes, nos dias em que forem ao ar. Eles precisam aceitar a marcação de collab e também repostar nos stories deles.
+
+O primeiro corte foi ao ar no dia 08/12, e o segundo vai ao ar no dia 10/12, conforme o cronograma já enviado anteriormente ao Giuliano. O último corte do episódio 10 sai no início de fevereiro, quando começam os cortes do episódio 11, cujo cronograma será entregue posteriormente.
 
 As primeiras publicações são os cortes do episódio 10, com sequência até 1º de fevereiro, quando começam os cortes do episódio 11.
 
