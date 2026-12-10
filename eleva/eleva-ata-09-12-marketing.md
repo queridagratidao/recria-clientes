@@ -11,6 +11,18 @@
 
 Ficou definido que os convidados dos episódios 10 e 11 serão marcados nos cortes publicados no Instagram da Eleva. Foram adicionados às marcações Rita (RP Síndicos), Mislaine (Alfa City) e Marco (CleanX).
 
+Lista completa de convidados a marcar (episódios 10 e 11):
+
+- @giu.spol @eleva.gs
+- @mari_fcruz
+- @strategiasindicos
+- @cintiamonguilhott
+- @imoveiscreditoreal
+- @procondsindicos
+- @ritaluciene | @rpsindicos
+- @mislenebitencourt | @alfacityadm
+- @cleanxdistribuidora | @marcoalago
+
 Os convidados serão repassados ao Giu, que os acionará sempre que um corte for programado. Cada convidado receberá um alerta para aceitar a marcação e repostar nos stories.
 
 As primeiras publicações são os cortes do episódio 10, com sequência até 1º de fevereiro, quando começam os cortes do episódio 11.
