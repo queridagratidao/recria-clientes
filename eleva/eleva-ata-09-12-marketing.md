@@ -23,7 +23,7 @@ Lista completa de convidados que serão marcados para collab, para repostarem na
 - @mislenebitencourt | @alfacityadm
 - @cleanxdistribuidora | @marcoalago
 
-O Giu não precisa acionar ninguém: esses perfis vão receber uma notificação automática do Instagram quando a Amanda programar os cortes, nos dias em que forem ao ar. Eles precisam aceitar a marcação de collab e também repostar nos stories deles.
+O Giu só precisa avisar uma vez que isso vai acontecer, para os convidados não serem pegos de surpresa. Depois desse aviso, ele não precisa acionar mais ninguém: esses perfis vão receber uma notificação automática do Instagram quando a Amanda programar os cortes, nos dias em que forem ao ar. Eles precisam aceitar a marcação de collab e também repostar nos stories deles.
 
 As primeiras publicações são os cortes do episódio 10, com sequência até 1º de fevereiro, quando começam os cortes do episódio 11.
 
