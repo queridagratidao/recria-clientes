@@ -3,15 +3,15 @@
 
 ---
 
-**Participantes**: Amanda (Agência Recria, Marketing) e Giuliano (Giu) (Eleva)
+**Participantes**: Amanda (Agência Recria - Marketing) e Giuliano (Giu - Eleva)
 
 **Assunto**: Marcações de convidados, cortes do Elevacast, cronograma de marketing, Hub e processos internos
 
 ## 1. Marcações de convidados nos cortes do Elevacast
 
-Ficou definido que os convidados dos episódios 10 e 11 serão marcados nos cortes publicados no Instagram da Eleva. Foram adicionados às marcações Rita (RP Síndicos), Mislaine (Alfa City) e Marco (CleanX).
+Ficou definido que os convidados dos episódios 10 e 11 serão marcados em todos os cortes dos 2 episódios no Instagram da Eleva. Foram adicionados os que estavam faltando, como a Rita (RP Síndicos).
 
-Lista completa de convidados a marcar (episódios 10 e 11):
+Lista completa de convidados que serão marcados para collab, para repostarem nas redes sociais deles quando os cortes forem ao ar:
 
 - @giu.spol @eleva.gs
 - @mari_fcruz
@@ -23,7 +23,7 @@ Lista completa de convidados a marcar (episódios 10 e 11):
 - @mislenebitencourt | @alfacityadm
 - @cleanxdistribuidora | @marcoalago
 
-Os convidados serão repassados ao Giu, que os acionará sempre que um corte for programado. Cada convidado receberá um alerta para aceitar a marcação e repostar nos stories.
+O Giu não precisa acionar ninguém: esses perfis vão receber uma notificação automática do Instagram quando a Amanda programar os cortes, nos dias em que forem ao ar. Eles precisam aceitar a marcação de collab e também repostar nos stories deles.
 
 As primeiras publicações são os cortes do episódio 10, com sequência até 1º de fevereiro, quando começam os cortes do episódio 11.
 
