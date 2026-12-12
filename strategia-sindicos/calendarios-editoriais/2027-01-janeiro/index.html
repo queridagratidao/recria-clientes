@@ -1,0 +1,643 @@
+<title>Feed da Strategia · Janeiro</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;500;600;700;800;900&family=Oswald:wght@700&family=Sacramento&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Great+Vibes&display=block">
+<style>
+/* Layout: Instagram profile replica for December (header, highlights, 3-col grid) holding November's posts in Strategia's navy/orange feed style; tile opens the post with slides, copy, stories and video plan B. Second tab: strategic analysis. */
+:root{
+  --bg:#FFFFFF; --surface:#FFFFFF; --fg:#0C1014; --muted:#6B7280; --line:#DBDBDB; --chip:#EFEFF1;
+  --accent:#1847C7; --accent-soft:#EEF2FC; --warm:#E8521A; --warm-soft:#FDF0EA; --link:#00376B; --overlay:rgba(0,0,0,.74);
+  --ui:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --brand:"Overpass","Arial Black",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#000; --surface:#121212; --fg:#F5F5F5; --muted:#A8A8A8; --line:#262626; --chip:#262626;
+  --accent:#8EA8FF; --accent-soft:#151C33; --warm:#FF8A5B; --warm-soft:#2C1810; --link:#E0F1FF; --overlay:rgba(0,0,0,.86); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#000; --surface:#121212; --fg:#F5F5F5; --muted:#A8A8A8; --line:#262626; --chip:#262626;
+  --accent:#8EA8FF; --accent-soft:#151C33; --warm:#FF8A5B; --warm-soft:#2C1810; --link:#E0F1FF; --overlay:rgba(0,0,0,.86); color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font-family:var(--ui);font-size:14px;line-height:1.45;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 48px}
+.wrap{max-width:660px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+.note{background:var(--accent-soft);border-radius:12px;padding:12px 16px;font-size:13px;margin:0}
+.switch{display:flex;gap:6px;background:var(--chip);padding:4px;border-radius:10px}
+.switch button{flex:1;border:0;background:transparent;color:var(--muted);font:600 13px var(--ui);padding:9px;border-radius:8px;cursor:pointer}
+.switch button[aria-pressed="true"]{background:var(--surface);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.14)}
+.switch button:focus-visible,.tile:focus-visible,.nav:focus-visible,.close:focus-visible,.mode button:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+/* profile */
+.profile{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 26px;align-items:center}
+.ring{width:108px;height:108px;border-radius:50%;padding:3px;background:conic-gradient(from 210deg,#FEDA75,#FA7E1E,#D62976,#962FBF,#4F5BD5,#FEDA75)}
+.av{width:100%;height:100%;border-radius:50%;border:3px solid var(--bg);background:#0538A0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.av .lm{width:30%}
+.av small{font:800 10px var(--brand);color:#fff;letter-spacing:-.01em}
+.top{display:flex;align-items:center;gap:8px}
+.top h1{font:700 20px/1.2 var(--ui);margin:0}
+.name{font-size:14px;margin-top:2px}
+.stats{display:flex;gap:18px;margin-top:10px;flex-wrap:wrap;font-variant-numeric:tabular-nums}
+.stats b{font-weight:600}
+.bio{grid-column:1/-1;margin:0}
+.bio .lk{color:var(--link);font-weight:600}
+.btns{grid-column:1/-1;display:flex;gap:8px}
+.btns span{flex:1;text-align:center;background:var(--chip);font-weight:600;padding:9px;border-radius:10px}
+.btns span.f{background:#4A5DF9;color:#fff}
+.hl{display:flex;gap:16px;overflow-x:auto;padding:4px 2px}
+.hl div{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;flex:none}
+.hl i{width:62px;height:62px;border-radius:50%;border:3px solid var(--bg);box-shadow:0 0 0 1px var(--line);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:24px;background:var(--chip)}
+.tabs{display:flex;border-top:1px solid var(--line)}
+.tabs span{flex:1;display:flex;justify-content:center;padding:12px 0 4px;color:var(--muted)}
+.tabs span:first-child{color:var(--fg);border-top:1px solid var(--fg);margin-top:-1px}
+.tabs svg{width:22px;height:22px}
+/* grid */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
+.tile{position:relative;aspect-ratio:3/4;max-width:100%;border:0;padding:0;cursor:pointer;overflow:hidden;display:flex;align-items:center;justify-content:center;background:#0B1F5E;color:inherit;font:inherit}
+.tile .card{width:106.67%;flex:none}
+.tile .date{position:absolute;left:5px;bottom:5px;background:rgba(255,255,255,.95);color:#0C1014;font:700 10.5px var(--ui);padding:3px 6px;border-radius:4px;z-index:3}
+.tile .icon{position:absolute;right:6px;top:6px;width:17px;height:17px;color:#fff;filter:drop-shadow(0 1px 2px rgba(0,0,0,.5));z-index:3}
+.tile.sug::after{content:"";position:absolute;inset:4px;border:2px dashed #FFB08F;border-radius:4px;z-index:2;pointer-events:none}
+.tile .flag{position:absolute;left:6px;top:6px;background:#E8521A;color:#fff;font:800 8.5px/1 var(--ui);letter-spacing:.06em;padding:4px 5px;border-radius:3px;z-index:3;text-transform:uppercase}
+.tile .flag.n{background:#fff;color:#0B1F5E}
+.tile .pv{width:100%;height:100%;object-fit:cover;display:block}
+.art{display:block;width:100%;border-radius:8px}
+.vload{position:absolute;left:0;right:0;bottom:56px;margin:0;text-align:center;color:#fff;font:600 13px var(--ui);text-shadow:0 1px 4px rgba(0,0,0,.7);pointer-events:none}
+.vd{display:block;width:100%;aspect-ratio:9/16;border-radius:8px;background:#000}
+.tile.old{cursor:default}
+.tile.old .pv{filter:saturate(.75) brightness(.85)}
+.tile.old .date{background:rgba(0,0,0,.6);color:#fff;font-weight:600}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted);margin:0}
+/* lightbox */
+.lb{position:fixed;inset:0;background:var(--overlay);z-index:20;display:flex;align-items:center;justify-content:center;
+  padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.panel{background:var(--surface);border-radius:12px;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr) 420px;width:min(1080px,100%);max-height:100%}
+.media{position:relative;background:#0b0b0b;display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;padding:18px;gap:10px}
+.stage{width:min(100%,52vh);position:relative}
+.stage.reel{width:min(100%,40vh)}
+.vp{overflow:hidden;border-radius:8px}
+.track{display:flex;transition:transform .35s ease}
+.track>.card{flex:0 0 100%}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#0C1014;font-size:20px;cursor:pointer}
+.prev{left:-8px}.next{right:-8px}
+.pd{display:flex;justify-content:center;gap:5px;flex-wrap:wrap}
+.pd i{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.35)} .pd i.on{background:#fff}
+.mode{display:flex;gap:6px;background:rgba(255,255,255,.12);padding:4px;border-radius:999px}
+.mode button{border:0;background:transparent;color:#ddd;font:700 12px var(--ui);padding:7px 12px;border-radius:999px;cursor:pointer}
+.mode button[aria-pressed="true"]{background:#fff;color:#0B1F5E}
+.info{display:flex;flex-direction:column;min-width:0;max-height:88vh}
+.head{display:flex;align-items:center;gap:10px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.head .mini{width:32px;height:32px;border-radius:50%;background:#0538A0;display:flex;align-items:center;justify-content:center;flex:none}
+.head .mini .lm{width:46%}
+.head b{font-weight:600}
+.head small{display:block;color:var(--muted);font-size:12px}
+.close{margin-left:auto;border:0;background:var(--chip);color:var(--fg);width:32px;height:32px;border-radius:50%;font-size:16px;cursor:pointer;flex:none}
+.body{overflow-y:auto;padding:14px;display:flex;flex-direction:column;gap:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font:700 10.5px var(--ui);letter-spacing:.04em;text-transform:uppercase;padding:4px 8px;border-radius:4px;background:var(--chip);color:var(--fg)}
+.tag.w{background:var(--warm);color:#fff}
+.tag.a{background:var(--accent);color:#fff}
+.box{background:var(--accent-soft);border-radius:10px;padding:10px 12px;font-size:13.5px;white-space:pre-line}
+.box.w{background:var(--warm-soft)}
+.lab{display:block;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:4px;font-weight:700}
+.box.w .lab{color:var(--warm)}
+.cap{white-space:pre-line;margin:0}
+.st{display:flex;flex-direction:column;gap:6px;margin:0;padding:0;list-style:none}
+.st li{font-size:13px;padding-left:28px;position:relative}
+.st li::before{content:attr(data-n);position:absolute;left:0;top:0;font:700 11px var(--ui);color:var(--muted)}
+.scr{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:6px;font-size:13px}
+@media (max-width:780px){.panel{grid-template-columns:1fr;overflow-y:auto}.info{max-height:none}.stage{width:min(100%,46vh)}.stage.reel{width:min(100%,34vh)}}
+@media (max-width:420px){.ring{width:84px;height:84px}.profile{gap:12px 16px}.stats{gap:12px}}
+@media (prefers-reduced-motion:reduce){.track{transition:none}}
+/* analysis */
+.an{display:flex;flex-direction:column;gap:22px}
+.an h2{font:800 22px/1.15 var(--brand);margin:0;text-wrap:balance;letter-spacing:-.01em}
+.an h3{font:800 16px/1.2 var(--brand);margin:0 0 8px}
+.an p{margin:0;max-width:65ch}
+.an .eyebrow{font:700 11px var(--ui);letter-spacing:.12em;text-transform:uppercase;color:var(--warm);margin-bottom:6px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
+.pane{border:1px solid var(--line);border-radius:12px;padding:14px;min-width:0}
+.pane ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:7px}
+.pane.good h3{color:var(--accent)} .pane.bad h3{color:var(--warm)}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:12px}
+table{border-collapse:collapse;width:100%;font-size:13px;min-width:520px}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+td.d{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.pill{display:inline-block;font:700 10px var(--ui);padding:3px 7px;border-radius:999px;background:var(--chip);white-space:nowrap}
+.pill.q{background:var(--accent-soft);color:var(--accent)} .pill.s{background:var(--warm-soft);color:var(--warm)}
+.ideas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media (max-width:560px){.ideas{grid-template-columns:1fr}}
+.idea{background:var(--chip);border-radius:10px;padding:12px;min-width:0}
+.idea b{display:block;margin-bottom:3px}
+.idea span{font-size:12.5px;color:var(--muted)}
+.idea em{font-style:normal;font-size:10.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--warm);display:block;margin-bottom:4px}
+
+[hidden]{display:none!important}
+/* ===== Post cards: Strategia layout (fixed brand colors; they are the post images) ===== */
+.card{position:relative;container-type:inline-size;aspect-ratio:4/5;width:100%;max-width:100%;overflow:hidden;background:#0E1728;color:#fff;font-family:"Overpass",system-ui,sans-serif}
+.card.r916{aspect-ratio:9/16}
+.card p{margin:0}
+.card .dest{background:#EA2F06;color:#fff;padding:0 .18em .02em;border-radius:.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.card .logo{position:absolute;left:5.5cqw;bottom:5cqw;width:24cqw;height:auto;display:block;z-index:3}
+/* photo area */
+.card .pic{position:absolute;left:0;top:0;width:100%;height:72%;object-fit:cover;object-position:center 20%}
+.card.cel.band .pic{height:74%;object-position:center top}
+.card.cel.band .bluefade{top:44%;background:linear-gradient(180deg,rgba(9,26,78,0) 0%,rgba(9,26,78,.35) 22%,rgba(9,26,78,.7) 42%,rgba(9,26,78,.92) 60%,#091A4E 76%)}
+.card.low .tx{bottom:14cqw;gap:2cqw}
+.card.band.low .fade{top:66%}
+.card.tall.low .h,.card.tall.low .b{text-shadow:0 .3cqw 2.4cqw rgba(8,14,30,.55)}
+.card.tall.low .fade{top:58%;background:linear-gradient(180deg,rgba(14,23,40,0) 0%,rgba(14,23,40,.55) 25%,rgba(14,23,40,.9) 50%,#0E1728 75%)}
+.card.fit .pic{height:auto;aspect-ratio:1080/862;object-position:center top}
+.card.fit .fade{top:36%;background:linear-gradient(180deg,rgba(14,23,40,0) 0%,rgba(14,23,40,.45) 22%,rgba(14,23,40,.85) 36%,#0E1728 42%)}
+.card.fit .tx{bottom:14cqw}
+.card.fit .h,.card.fit .b{text-shadow:0 .3cqw 2.4cqw rgba(8,14,30,.55)}
+.card.band .pic{height:74%;object-position:center top}
+.card.band .fade{top:62%;background:linear-gradient(180deg,rgba(14,23,40,0) 0%,rgba(14,23,40,.85) 12%,#0E1728 20%)}
+.card.tall .pic{height:100%;object-position:center top}
+.card.tall .fade{top:50%;background:linear-gradient(180deg,rgba(14,23,40,0) 0%,rgba(14,23,40,.6) 30%,rgba(14,23,40,.9) 55%,#0E1728 80%)}
+.card .pic.full{height:auto;aspect-ratio:1080/700;object-position:center top}
+.card .pic.ph{background:radial-gradient(90% 70% at 70% 25%,#6E86B8 0%,#33497A 45%,#16234A 100%)}
+.card .pic.ph span{position:absolute;left:5cqw;top:5cqw;right:5cqw;font:600 3cqw/1.3 var(--ui);color:rgba(255,255,255,.9);background:rgba(0,0,0,.28);padding:1.4cqw 2.2cqw;border-radius:1.4cqw;display:inline-block;width:auto}
+.card .fade{position:absolute;left:0;right:0;top:38%;bottom:0;background:linear-gradient(180deg,rgba(14,23,40,0) 0%,rgba(14,23,40,.55) 30%,rgba(14,23,40,.92) 52%,#0E1728 66%)}
+.card .bluefade{position:absolute;left:0;right:0;top:30%;bottom:0;background:linear-gradient(180deg,rgba(11,31,94,0) 0%,rgba(10,30,90,.6) 35%,rgba(9,26,78,.94) 58%,#091A4E 72%)}
+.card .tx{position:absolute;left:5.5cqw;right:6cqw;bottom:17cqw;display:flex;flex-direction:column;gap:2.6cqw;z-index:2}
+.card .k{font:700 3cqw/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;color:#8FB0FF}
+.card .h{font-weight:800;font-size:6.4cqw;line-height:1.42;letter-spacing:-.005em;text-wrap:balance}
+.card .h.xl{font-size:8.6cqw}
+.card .b{font-weight:500;font-size:3.9cqw;line-height:1.36;color:#E6ECFA}
+.card .b.sm{font-size:3.25cqw;line-height:1.4}
+.card .arrow{position:absolute;right:5cqw;bottom:6cqw;font:700 6cqw/1 var(--ui);color:#fff;z-index:3}
+/* text-only cards: deep blue with soft blur glow */
+.card.t{background:
+  radial-gradient(60% 45% at 92% 8%,rgba(46,98,255,.55),transparent 70%),
+  radial-gradient(70% 50% at 0% 100%,rgba(23,70,200,.55),transparent 70%),
+  linear-gradient(165deg,#0B1F5E 0%,#0A1840 55%,#0E1728 100%)}
+.card.t .tx{top:12cqw;bottom:auto;gap:3cqw}
+.card .numb{display:flex;align-items:center;gap:3cqw}
+.card .numb i{font-style:normal;font:900 13cqw/1 "Overpass",sans-serif;color:#fff;position:relative;padding-left:3cqw}
+.card .numb i::before{content:"";position:absolute;left:0;top:8%;width:10.5cqw;height:10.5cqw;background:#2563EB;z-index:-1}
+.card .numb{position:relative;z-index:0}
+.card .alert{margin-top:1.4cqw;border-left:1cqw solid #EA2F06;padding:1.6cqw 0 1.6cqw 3cqw;background:rgba(255,255,255,.06)}
+.card .alert b{display:block;font:800 2.9cqw/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;color:#FF9A70;margin-bottom:1.4cqw}
+.card .alert p{font:600 3.5cqw/1.38 "Overpass",sans-serif;color:#fff}
+.card .ctaline{font-weight:800;font-size:4.2cqw;line-height:1.3}
+.card .ctaline span{background:#EA2F06;padding:0 .18em .02em;border-radius:.1em}
+/* reels cover (9:16) in the brand's video-cover style */
+.card.rv .pic{height:100%}
+.card.rv .fade{top:45%;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.55) 60%,rgba(0,0,0,.75))}
+.card.rv .stack{position:absolute;left:6%;right:6%;bottom:19%;display:flex;flex-direction:column;align-items:center;text-align:center;z-index:2}
+.card.rv .o{background:#EA2F06;font:700 9.5cqw/1.08 "Oswald",sans-serif;text-transform:uppercase;padding:1.2cqw 4cqw;transform:translateX(-4%)}
+.card.rv .n{background:#0B2459;font:700 9.5cqw/1.08 "Oswald",sans-serif;text-transform:uppercase;padding:1.2cqw 4cqw;transform:translateX(3%)}
+.card.rv .s{font:400 17cqw/.9 "Sacramento",cursive;color:#fff;text-shadow:0 0 2cqw rgba(255,255,255,.9),0 0 5cqw rgba(140,180,255,.6);margin-top:-3.5cqw}
+.card.rv .logo{top:17%;left:auto;right:3%;bottom:auto;width:28cqw}
+.card .play{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%);width:16cqw;height:16cqw;border-radius:50%;background:rgba(255,255,255,.18);border:.6cqw solid rgba(255,255,255,.85);z-index:2}
+.card .play::after{content:"";position:absolute;left:38%;top:28%;border-left:5.8cqw solid #fff;border-top:3.8cqw solid transparent;border-bottom:3.8cqw solid transparent}
+/* celebration (Natal / Ano Novo), elegant like the Dia do Síndico post */
+.card.cel .pic{height:100%;object-position:center top}
+.card.cel .bluefade{top:55%;background:linear-gradient(180deg,rgba(11,31,94,0) 0%,rgba(10,30,90,.65) 30%,rgba(9,26,78,.94) 60%,#091A4E 80%)}
+.card.cel .tx{bottom:15cqw;left:7cqw;right:7cqw;align-items:center;text-align:center;gap:1.6cqw}
+.card.cel .sm1{font:italic 500 8.5cqw/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.02em;color:#F4F1FF;margin-bottom:1cqw;position:relative;z-index:1}
+.card.cel .big{position:relative;font:400 25cqw/1 "Great Vibes","Pinyon Script",cursive;color:#fff;text-shadow:0 0 1.5cqw rgba(255,226,170,.75),0 0 5cqw rgba(255,200,120,.35);padding:0 4cqw;white-space:nowrap}
+.card.cel .big.long{font-size:20cqw}
+.card.cel .flo{width:62cqw;height:auto;display:block;margin-top:-3cqw;color:#F3D9A4;opacity:.9}
+.card.cel .spk{position:absolute;color:#FFE7B8;text-shadow:0 0 1.6cqw rgba(255,220,150,.9);font-size:4cqw;line-height:1}
+.card.cel .spk.s1{left:-1cqw;top:12%;font-size:5cqw}.card.cel .spk.s2{right:0;top:2%;font-size:3.4cqw}.card.cel .spk.s3{right:-2cqw;bottom:16%;font-size:4.4cqw}.card.cel .spk.s4{left:7cqw;bottom:6%;font-size:2.6cqw}
+.card.cel .b{text-align:center;max-width:72cqw;font-size:3.7cqw}
+
+
+
+.card.rv .o{transform:translateX(-3%);padding:1.2cqw 5cqw}
+.card.rv .n{transform:none;padding:1.2cqw 8cqw}
+.card.rv .s{margin-top:-1.5cqw;margin-left:0}
+.card.cel .logo{left:auto;right:5.5cqw}
+.tile .card{width:106.67%;flex:none}
+
+/* aprovação */
+.fb{border-top:1px solid var(--line);padding-top:12px;display:flex;flex-direction:column;gap:8px}
+.fbbtns{display:flex;gap:8px;flex-wrap:wrap}
+.fbbtn{flex:1;min-width:120px;border:0;border-radius:10px;padding:11px 14px;font:700 14px var(--ui);cursor:pointer}
+.fbbtn.ok{background:#1D7A46;color:#fff}
+.fbbtn.adj{background:var(--warm);color:#fff}
+.fbbtn.ghost{background:var(--chip);color:var(--fg)}
+.fbbtn:disabled{opacity:.6;cursor:wait}
+.fbbtn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.fb textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;font:14px/1.4 var(--ui);background:var(--surface);color:var(--fg);resize:vertical}
+.fbs{margin:0;font-weight:700;font-size:13.5px}
+.fbs.ok{color:#1D7A46}.fbs.adj{color:var(--warm)}.fbs.muted{color:var(--muted);font-weight:500}
+.fbn{margin:0;font-size:13.5px;white-space:pre-line;background:var(--warm-soft);border-radius:8px;padding:8px 10px}
+.tile .fbb{position:absolute;right:5px;bottom:5px;z-index:3;font:700 10px var(--ui);padding:3px 6px;border-radius:4px;color:#fff}
+.tile .fbb.ok{background:#1D7A46}.tile .fbb.adj{background:#EA2F06}
+
+/* Natal: texto à esquerda sobre a calçada, árvore livre */
+.card.nat .pic{height:100%;object-position:center top}
+.card.nat .natfade{position:absolute;left:0;right:0;top:56%;bottom:0;background:linear-gradient(180deg,rgba(8,16,40,0) 0%,rgba(8,16,40,.55) 35%,rgba(8,16,40,.85) 100%)}
+.card.nat .tx{left:6cqw;right:30cqw;bottom:5cqw;gap:1.2cqw;align-items:flex-start;text-align:left}
+.card.nat .ns{font:600 3.6cqw/1 "Cormorant Garamond",Georgia,serif;letter-spacing:.42em;text-transform:uppercase;color:#F3D9A4;margin-bottom:4.5cqw;position:relative;z-index:1}
+.card.nat .nb{font:400 22cqw/.9 "Great Vibes","Pinyon Script",cursive;color:#F7E3B5;text-shadow:0 0 1.2cqw rgba(255,214,140,.55),0 0 4cqw rgba(255,190,100,.3);margin:0 0 0 -1cqw}
+.card.nat .nl{display:block;width:22cqw;height:.35cqw;background:linear-gradient(90deg,#F3D9A4,rgba(243,217,164,0));margin:1.6cqw 0 1cqw}
+.card.nat .b{font-size:3.5cqw;max-width:60cqw;color:#F2F4FA}
+.card.nat .logo{left:auto;right:5.5cqw;bottom:6cqw}
+.card.rv:not(.r916) .pic{object-position:center 8%}
+.card.rv:not(.r916) .stack{bottom:7%}
+.card.rv:not(.r916) .stack .o,.card.rv:not(.r916) .stack .n{font-size:8.4cqw}
+.card.rv:not(.r916) .stack .s{font-size:15cqw}
+.card.rv.r916 .stack{bottom:24%}
+
+.card.nat .ns{padding:2.2cqw 6cqw 2.2cqw 5cqw;margin-left:-5cqw;background:radial-gradient(ellipse 60% 75% at 42% 50%,rgba(6,12,32,.62) 0%,rgba(6,12,32,.35) 55%,rgba(6,12,32,0) 100%);text-shadow:0 0 1.6cqw rgba(6,12,32,.8)}
+.card.rv .rvlogo{position:absolute;top:13%;right:4%;width:28cqw;z-index:3}
+.card.rv .rvlogo img{display:block;width:100%;height:auto}
+.card.rv:not(.r916) .rvlogo{top:10%;width:24cqw}
+.card.nat .ns{background:radial-gradient(ellipse 58% 70% at 42% 50%,rgba(0,0,0,.32) 0%,rgba(0,0,0,.14) 55%,rgba(0,0,0,0) 100%)!important;text-shadow:0 0 1cqw rgba(0,0,0,.85),0 .2cqw .6cqw rgba(0,0,0,.7)!important;border-radius:50%}
+.card.rv .rvtop{position:absolute;left:0;right:0;top:0;height:38%;z-index:2;background:linear-gradient(180deg,rgba(0,0,0,.38) 0%,rgba(0,0,0,.24) 45%,rgba(0,0,0,0) 100%);-webkit-backdrop-filter:blur(1.5px);backdrop-filter:blur(1.5px);-webkit-mask-image:linear-gradient(180deg,#000 55%,transparent);mask-image:linear-gradient(180deg,#000 55%,transparent)}
+.card.rv .rvlogo{display:flex;align-items:center;gap:1.8cqw;width:auto!important;right:5%!important}
+.card.rv .rvlogo img{width:8.5cqw!important;height:8.5cqw!important}
+.card.rv .rvlogo span{display:flex;flex-direction:column;line-height:1;color:#fff;text-shadow:0 .2cqw 1cqw rgba(0,0,0,.55)}
+.card.rv .rvlogo b{font:800 5.6cqw/1 "Overpass",sans-serif;letter-spacing:-.01em}
+.card.rv .rvlogo i{font:700 1.9cqw/1 "Overpass",sans-serif;font-style:normal;letter-spacing:.06em;margin-top:.7cqw}
+.card.rv:not(.r916) .rvlogo img{width:7cqw!important;height:7cqw!important}
+.card.rv:not(.r916) .rvlogo b{font-size:4.6cqw}
+.card.rv:not(.r916) .rvlogo i{font-size:1.6cqw}
+.card.nat .nb{font-size:17cqw!important;white-space:nowrap;margin:0!important}
+.card.nat .nb .nf{font-size:.82em}
+.card.rv .rvlogo2{position:absolute;top:13%;right:5%;width:34cqw;height:auto;z-index:3}
+.card.rv:not(.r916) .rvlogo2{top:10%;width:30cqw}
+
+/* layout idêntico em qualquer tela: sem auto-ajuste de fonte do celular */
+html{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
+.card,.card *{-webkit-text-size-adjust:none!important;text-size-adjust:none!important;max-height:none}
+.card .h,.card .b,.card .k,.card .ctaline,.card .alert p{text-wrap:wrap!important;overflow-wrap:normal;word-break:normal;hyphens:none}
+.card .dest{white-space:nowrap}
+.card .h.split .dest{white-space:normal}
+.tile .card{text-align:left}
+.tile .card.cel,.tile .card.rv .stack{text-align:center}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lm" viewBox="0 0 40 40"><path d="M10 18a10 10 0 0 1 20 0h-5a5 5 0 0 0-10 0z" fill="#E8521A"/><rect x="11" y="21" width="18" height="4" fill="#3E7BFF"/><rect x="9" y="27" width="22" height="4" fill="#3E7BFF"/><rect x="7" y="33" width="26" height="4" fill="#3E7BFF"/></symbol></svg>
+
+<div class="wrap">
+  <p class="note"><b>Janeiro da Strategia em formato de feed.</b> São 9 posts (8 estáticos e 1 vídeo curto), de 01/01 a 29/01, às quartas e sextas (o de 28/01 sai na quinta, por ser data comemorativa). Toque em cada post para ver a arte e a legenda. Abaixo de cada legenda, marque <b>Aprovado</b> ou <b>Ajuste</b> e descreva o que quer mudar. As fileiras de baixo mostram os posts de dezembro.</p>
+  <section class="profile" aria-label="Perfil">
+    <div class="ring"><div class="av"><svg class="lm"><use href="#lm"/></svg><small>strategia</small></div></div>
+    <div>
+      <div class="top"><h1>strategiasindicos</h1><span aria-hidden="true">···</span></div>
+      <div class="name">Strategia Síndicos Profissionais</div>
+      <div class="stats"><span><b id="np">156</b> posts</span><span><b>750</b> seguidores</span><span><b>259</b> seguindo</span></div>
+    </div>
+    <p class="bio">Gestão condominial com profissionalismo, empatia e transparência. Síndicos profissionais em Porto Alegre. Soluções… <span style="color:var(--muted)">mais</span><br><span class="lk">🔗 linktr.ee/strategia.sindicos</span></p>
+    <div class="btns" aria-hidden="true"><span class="f">Seguir</span><span>Enviar mensagem</span></div>
+  </section>
+  <div class="hl" aria-hidden="true">
+    <div><i>🏢</i>Eventos</div><div><i>🎓</i>Treinamentos</div><div><i>📊</i>Resultados</div><div><i>ℹ️</i>Quem somos</div><div><i>👆</i>Agendamentos</div><div><i>👥</i>Nosso time</div>
+  </div>
+  <div class="tabs" aria-hidden="true">
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18"/><path d="M9 3v18M15 3v18M3 9h18M3 15h18"/></svg></span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 9l5 3-5 3z"/></svg></span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h13l-3-3M20 17H7l3 3"/></svg></span>
+    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="12" cy="10" r="3"/><path d="M6 19c1.5-3 10.5-3 12 0"/></svg></span>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="legend"><span>❐ Carrossel</span><span>▶ Vídeo</span><span>Dezembro: posts do mês anterior</span></p>
+</div>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Post">
+  <div class="panel">
+    <div class="media" id="media"></div>
+    <div class="info">
+      <div class="head"><span class="mini"><svg class="lm"><use href="#lm"/></svg></span><div><b>strategiasindicos</b><small id="meta"></small></div><button class="close" id="close" aria-label="Fechar">✕</button></div>
+      <div class="body" id="info"></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const POSTS=[
+{date:'01/01',dow:'Sex',fmt:'Estático',trig:'',theme:'Feliz Ano Novo',
+ slides:[{t:'cel',img:'anonovo.jpg',band:true,sm1:'Feliz',big:'Ano Novo',b:'Que o novo ano traga mais tranquilidade, prosperidade, saúde e felicidade, além de boa convivência no seu condomínio.'}],
+ caption:`Um novo ano começa. E, com ele, novas oportunidades de cuidar bem do lugar onde a gente vive e trabalha.
+
+Que o novo ano traga mais tranquilidade, prosperidade, saúde e felicidade, além de boa convivência no seu condomínio.
+
+A equipe da Strategia agradece pela confiança e segue junto com você, com o mesmo cuidado em cada condomínio.
+
+Feliz Ano Novo! 🥂💙`,
+ note:'Post já aprovado no calendário de dezembro. Está aqui só para completar o feed de janeiro.'},
+
+{date:'06/01',dow:'Qua',fmt:'Estático',trig:'SÍNDICO',theme:'O seu condomínio está preparado para 2027?',
+ slides:[{t:'photo',img:'placa_strategia.jpg',tall:true,h:'O seu condomínio está\n*preparado para 2027?*',b:'Responda com sinceridade. Perguntas na legenda.'}],
+ caption:`Ano novo, gestão nova? Ou o mesmo jeito de sempre?
+
+Antes de o ano engrenar, vale parar e responder com sinceridade:
+
+→ Você sabe como está a previsão orçamentária do seu condomínio para este ano?
+
+→ Quais são as metas do condomínio para 2027? Existe algum plano de manutenção, obra ou melhoria?
+
+→ Tem algum laudo, alvará ou contrato vencendo nos próximos meses?
+
+→ As contas de 2026 foram apresentadas com clareza para todos os condôminos?
+
+→ Você sabe quanto tem hoje no fundo de reserva?
+
+Se você não soube responder a alguma dessas perguntas, ficou na dúvida ou não sente segurança na gestão atual, talvez seja a hora de conversar com quem faz da gestão condominial a sua profissão.
+
+A Strategia Síndicos atua há mais de 11 anos em Porto Alegre e região, em condomínios residenciais e comerciais.
+
+Comente SÍNDICO. Nossa equipe vai te atender pelo direct. Se preferir, acesse o link da bio.`},
+
+{date:'08/01',dow:'Sex',fmt:'Estático',trig:'',theme:'Parquinho seguro nas férias',
+ slides:[{t:'photo',img:'parquinho.jpg',tall:true,h:'Férias escolares:\n*o parquinho está seguro?*',b:'Confira o checklist na legenda.'}],
+ caption:`Férias escolares chegaram e o parquinho do condomínio vira o ponto de encontro das crianças. Antes da diversão, alguns cuidados são responsabilidade da gestão:
+
+→ Piso: precisa amortecer quedas, como piso emborrachado ou areia, e estar sem buracos ou partes soltas.
+
+→ Brinquedos firmes: sem balanço, sem peças quebradas, farpas ou ferrugem.
+
+→ Parafusos e correntes: bem presos, sem pontas expostas que possam machucar.
+
+→ Sombra e água: no calor, os brinquedos de metal e plástico esquentam e podem queimar a pele.
+
+→ Área isolada: parquinho longe da circulação de carros e da garagem.
+
+→ Placa com faixa etária e regras de uso, visível para todos.
+
+Os brinquedos de playground têm norma técnica própria no Brasil, a ABNT NBR 16071, que trata de segurança, instalação e manutenção. Uma vistoria periódica evita acidentes e muita dor de cabeça.
+
+E lembre: mesmo com tudo em ordem, criança no parquinho precisa estar acompanhada de um adulto responsável.
+
+Salve este post e compartilhe com os vizinhos. 💙`},
+
+{date:'13/01',dow:'Qua',fmt:'Estático',trig:'SÍNDICO',theme:'Ar-condicionado: antes de instalar, fale com o síndico',
+ slides:[{t:'photo',img:'arcondicionado.jpg',tall:true,h:'Vai instalar ar-condicionado?\n*Antes, fale com o síndico.*',b:'Explicação na legenda.'}],
+ caption:`Janeiro é um mês quente em muitas regiões do país, e muita gente decide finalmente instalar o ar-condicionado. 🥵
+
+Além de verificar a fiação elétrica do seu apartamento, você sabia que é importante falar com o síndico antes da instalação? Veja por quê:
+
+→ Rede elétrica do prédio: cada edificação tem uma capacidade de carga. Muitos aparelhos instalados sem planejamento podem sobrecarregar a entrada de energia do prédio e causar quedas e riscos.
+
+→ Fachada: o Código Civil proíbe alterar a forma e a cor da fachada (art. 1.336, III). Por isso, muitos condomínios definem em assembleia onde a condensadora pode ficar e qual padrão seguir.
+
+→ Dreno: a água do aparelho não pode pingar na sacada do vizinho, na calçada ou na fachada.
+
+→ Estrutura: furos em paredes, vigas e lajes precisam ser feitos com cuidado e por profissional.
+
+→ Ruído e vibração: a condensadora não pode incomodar os vizinhos.
+
+→ Horários de obra: a instalação deve respeitar o que diz o regimento interno.
+
+Conversar antes evita multa, retrabalho e conflito com os vizinhos.
+
+As regras podem variar conforme a convenção, o regimento interno e as decisões da assembleia de cada condomínio.
+
+Quer uma gestão que orienta antes do problema acontecer? Comente SÍNDICO. Nossa equipe vai te atender pelo direct. Se preferir, acesse o link da bio.`},
+
+{date:'15/01',dow:'Sex',fmt:'Estático',trig:'',theme:'Férias: garagem não é lugar de criança brincar',
+ slides:[{t:'photo',img:'garagem.jpg',tall:true,h:'Férias: garagem não é\n*lugar de criança brincar.*',b:'Leia a legenda.'}],
+ caption:`Nas férias, as crianças passam mais tempo no condomínio. E é ótimo que aproveitem! Mas no lugar certo.
+
+É para isso que existem as áreas de lazer: parquinho, quadra, salão de jogos. A garagem não é uma delas. Veja por quê:
+
+→ Carros manobrando e dando ré, com pouca visibilidade.
+
+→ Criança pequena muitas vezes não aparece no retrovisor nem na câmera de ré.
+
+→ Portão automático abrindo e fechando.
+
+→ Rampas e pilares, onde bicicleta e patinete ganham velocidade e escondem quem está vindo.
+
+A garagem é área comum, e a responsabilidade pelas crianças é dos pais ou responsáveis. Muitos regimentos internos proíbem brincadeiras ali justamente por segurança.
+
+Combine com os pequenos onde é o lugar de brincar. E, motorista, redobre a atenção nas manobras durante as férias.
+
+Compartilhe com os vizinhos. Segurança é responsabilidade de todos. 💙`},
+
+{date:'20/01',dow:'Qua',fmt:'Reels',reel:true,trig:'SÍNDICO',theme:'Pode ou não pode: trabalhar dentro de casa',
+ slides:[{t:'vid',src:'reel_20-01.mp4',poster:'reel_20-01_capa.jpg'}],
+ note:'Vídeo curto (12s) montado com os takes da Mari no escritório: gancho na tela e resposta completa na legenda. Falta só a música de fundo.',
+ caption:`Pode trabalhar em casa no condomínio? Depende de como.
+
+✅ Home office: pode.
+Trabalhar no computador, fazer reuniões online e atender clientes por telefone ou internet não muda o uso residencial do imóvel.
+
+❌ Atendimento presencial ao público: em regra, não pode.
+Quando o apartamento recebe fluxo de clientes, como consultório, salão de beleza, loja ou aulas com entrada e saída de pessoas, ele passa a funcionar como ponto comercial. O Código Civil determina que o condômino dê à sua unidade a mesma destinação da edificação (art. 1.336, IV). Em um condomínio residencial, isso significa uso residencial.
+
+Alguns cuidados para quem trabalha de casa:
+• Atenção ao barulho de reuniões e equipamentos.
+• Muitas encomendas? Combine com a portaria a forma de recebimento.
+• Áreas comuns, como salão e hall, não viram escritório.
+
+As regras podem variar conforme a convenção, o regimento interno e as decisões da assembleia de cada condomínio.
+
+Ficou com alguma dúvida? Deixe nos comentários. Se quiser conhecer a gestão da Strategia, comente SÍNDICO e receba as informações no seu direct.`},
+
+{date:'22/01',dow:'Sex',fmt:'Estático',trig:'SÍNDICO',theme:'Aluguel por temporada nas férias: no seu condomínio pode?',
+ slides:[{t:'photo',img:'team11.jpg',fit:true,fs:5.6,h:'Aluguel por temporada nas férias:\n*no seu condomínio pode?*',b:'Explicação na legenda.'}],
+ caption:`Férias é época de alugar o apartamento por temporada, inclusive por aplicativos como o Airbnb. Mas, no seu condomínio, pode?
+
+A resposta está na convenção do seu condomínio. Entenda:
+
+→ A regra é a mesma no Rio Grande do Sul e no resto do país. Ela vem do Código Civil e da Lei do Inquilinato, que considera locação por temporada aquela de até 90 dias.
+
+→ Desde 2021, o Superior Tribunal de Justiça (STJ) entende que a convenção de um condomínio residencial pode proibir o aluguel de curta temporada por aplicativo. Um dos casos que firmaram esse entendimento veio justamente de um condomínio do RS.
+
+→ Em maio de 2026, o STJ foi além: se a convenção define o prédio como exclusivamente residencial, o uso para hospedagem de curta temporada depende de autorização da assembleia, com aprovação de 2/3 dos condôminos.
+
+→ O tema ainda vai ser definido de vez pelo STJ em um julgamento repetitivo (Tema 1.443), que vai dizer se a cláusula "residencial" basta para impedir esse tipo de aluguel. Até lá, os processos sobre o assunto estão suspensos no país.
+
+Na prática: se a convenção do seu condomínio não autoriza expressamente, o caminho mais seguro é não alugar por aplicativo e levar o assunto à assembleia.
+
+Essas informações têm caráter geral e não substituem a análise da convenção e a orientação jurídica de cada caso.
+
+Ficou com dúvida sobre o seu condomínio? Comente SÍNDICO. Nossa equipe vai te atender pelo direct. Se preferir, acesse o link da bio.`,
+ note:'Foto provisória: a ideia é usar a equipe da Strategia na frente de um condomínio (foto a caminho). Antes de publicar, confirmar se o STJ já julgou o Tema 1.443; se sim, ajustamos o texto.'},
+
+{date:'28/01',dow:'Qui',fmt:'Estático',trig:'',tag:'Data comemorativa',theme:'Dia Internacional da Proteção de Dados',
+ slides:[{t:'photo',img:'dados.jpg',tall:true,k:'Hoje, 28/01 · Proteção de Dados',h:'Os dados do seu condomínio\n*estão mesmo seguros?*',b:'Continua na legenda.'}],
+ caption:`Hoje, 28 de janeiro, é o Dia Internacional da Proteção de Dados. E a pergunta é: você sente que os dados do seu condomínio estão, de fato, seguros?
+
+Todo condomínio lida com dados pessoais: nome, CPF, telefone, placa do carro, cadastro de visitantes, imagens das câmeras e, em muitos prédios, biometria ou reconhecimento facial. Tudo isso está protegido pela LGPD, a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).
+
+Até onde o condomínio pode ir:
+✅ Coletar os dados necessários para a segurança e a gestão do prédio.
+✅ Informar aos moradores e visitantes para que os dados são usados.
+✅ Guardar as informações com segurança e com acesso restrito a quem precisa.
+
+O que não pode:
+❌ Expor a lista de inadimplentes em mural, elevador ou grupo de WhatsApp.
+❌ Divulgar imagens das câmeras em grupos ou redes sociais.
+❌ Instalar câmera apontada para a porta de outro morador.
+❌ Compartilhar dados de moradores com terceiros sem necessidade.
+
+Biometria e reconhecimento facial são dados sensíveis pela LGPD e pedem cuidado redobrado.
+
+E no seu condomínio, como funciona? Tem alguma dúvida sobre o que pode e o que não pode? Deixe nos comentários ou chame a gente no direct. Nossa equipe responde. 💙`,
+ note:'Publicação na quinta-feira, 28/01, fora do dia habitual, para coincidir com a data comemorativa.'},
+
+{date:'29/01',dow:'Sex',fmt:'Estático',trig:'SÍNDICO',theme:'O seu condomínio está mesmo economizando?',
+ slides:[{t:'photo',img:'contrato.jpg',tall:true,h:'O seu condomínio está\n*mesmo economizando?*',b:'Dicas de onde economizar na legenda.'}],
+ caption:`Será que a gestão do seu condomínio está, de fato, buscando economia? Algumas dicas de onde o condomínio pode economizar:
+
+→ Orçamentos: fazer pelo menos três cotações antes de contratar qualquer serviço ou compra.
+
+→ Contratos: revisar contratos antigos, como limpeza, portaria, manutenção de elevadores e seguro. Muitos são renovados ano após ano sem nenhuma negociação.
+
+→ Água e energia: acompanhar o consumo da área comum e investigar quando a conta foge do padrão. Vazamentos escondidos custam caro.
+
+→ Manutenção preventiva: sai muito mais barata do que consertar depois que o problema aparece.
+
+→ Inadimplência: acompanhar de perto evita que a dívida cresça e pese no bolso de quem paga em dia.
+
+Atenção: economizar não é contratar o mais barato. Serviço mal feito, como uma piscina mal tratada ou uma manutenção malfeita, costuma sair caro depois.
+
+Se você sente que a gestão do seu condomínio não é tão clara, ou que não está tendo economia, e acha que chegou a hora de trocar a gestão, faça um orçamento conosco.
+
+Comente SÍNDICO e receba todas as informações no seu direct. Se preferir, acesse o link da bio.`}
+];
+const OLD=[
+ {date:'30/12',img:'dez_30-12.jpg'},{date:'25/12',img:'dez_25-12.jpg'},{date:'23/12',img:'dez_23-12.jpg'},
+ {date:'18/12',img:'dez_18-12.jpg'},{date:'16/12',img:'dez_16-12_card01.jpg',car:true},{date:'11/12',img:'dez_11-12_capa-reels.jpg',reel:true},
+ {date:'09/12',img:'dez_09-12_card01.jpg',car:true},{date:'04/12',img:'dez_04-12.jpg'},{date:'02/12',img:'dez_02-12_card01.jpg',car:true}
+];
+
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const mk=s=>esc(s).replace(/\*(.+?)\*/g,'<span class="dest">$1</span>').replace(/\n/g,'<br>');
+const LOGO='<img class="logo" src="logo.png" alt="">';
+function pic(s){return s.img?`<img class="pic${s.full?' full':''}" src="${s.img}" alt="">`:`<div class="pic ph"><span>📷 ${esc(s.ph||'Imagem em produção')}</span></div>`}
+function card(s,r,live){
+  const cls=r?' r916':'';
+  if(s.t==='vid') return live?`<div class="card r916"><video class="vd" data-src="${s.src}" poster="${s.poster}" controls playsinline muted loop style="border-radius:0;height:100%"></video></div>`:`<div class="card r916"><img class="pic" src="${s.poster}" style="height:100%;object-position:center 40%" alt=""></div>`;
+  if(s.t==='reel') return `<div class="card rv${cls}">${pic(s)}<div class="fade"></div>${s.img?'':'<div class="play"></div>'}<div class="stack"><span class="o">${esc(s.o)}</span><span class="n">${esc(s.n)}</span><span class="s">${esc(s.s)}</span></div><img class="rvlogo2" src="logo_azul.png" alt=""></div>`;
+  if(s.t==='natal') return `<div class="card nat${cls}">${pic(s)}<div class="natfade"></div><div class="tx"><p class="nb"><span class="nf">${esc(s.sm1)}</span> ${esc(s.big)}</p><span class="nl"></span><p class="b">${mk(s.b)}</p></div>${LOGO}</div>`;
+  if(s.t==='cel') return `<div class="card cel${cls}${s.band?' band':''}">${pic(s)}<div class="bluefade"></div><div class="tx"><p class="sm1">${esc(s.sm1)}</p><p class="big${s.big.length>6?' long':''}">${esc(s.big)}<span class="spk s1">✦</span><span class="spk s2">✦</span><span class="spk s3">✦</span><span class="spk s4">✦</span></p><svg class="flo" viewBox="0 0 240 24" fill="none" stroke="currentColor" stroke-width="1.1" stroke-linecap="round"><path d="M120 6 L127 12 L120 18 L113 12 Z" fill="currentColor"/><path d="M109 12 H70 C58 12 52 4 44 6 C36 8 38 18 46 17 C52 16 51 10 46 10"/><path d="M131 12 H170 C182 12 188 4 196 6 C204 8 202 18 194 17 C188 16 189 10 194 10"/><path d="M70 12 C60 13 30 14 6 12"/><path d="M170 12 C180 13 210 14 234 12"/><circle cx="100" cy="12" r="1.3" fill="currentColor"/><circle cx="140" cy="12" r="1.3" fill="currentColor"/></svg><p class="b">${mk(s.b)}</p></div>${LOGO}</div>`;
+  const body=`${s.k?`<p class="k">${esc(s.k)}</p>`:''}${s.n?`<div class="numb"><i>${esc(s.n)}</i></div>`:''}<p class="h${s.xl?' xl':''}${s.split?' split':''}"${s.fs?` style="font-size:${s.fs}cqw"`:''}>${mk(s.h)}</p>${s.b?`<p class="b${s.sm?' sm':''}">${mk(s.b)}</p>`:''}${s.alert?`<div class="alert"><b>Sinal de alerta</b><p>${esc(s.alert)}</p></div>`:''}${s.ctaline?`<p class="ctaline">${esc(s.ctaline).replace(/\*(.+?)\*/g,'<span>$1</span>')}</p>`:''}${s.b2?`<p class="b">${mk(s.b2)}</p>`:''}`;
+  if(s.t==='photo') return `<div class="card${cls}${s.tall?' tall':''}${s.band?' band':''}${s.low?' low':''}${s.fit?' fit':''}">${pic(s)}<div class="fade"></div><div class="tx">${body}</div>${LOGO}${s.arrow?'<span class="arrow">›</span>':''}</div>`;
+  return `<div class="card t${cls}"><div class="tx">${body}</div>${LOGO}</div>`;
+}
+const ICON_REEL='<svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1zm6 5v8l6-4z"/></svg>';
+const ICON_CAR='<svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M7 3h13a1 1 0 0 1 1 1v13h-2V5H7z"/><rect x="3" y="7" width="14" height="14" rx="1"/></svg>';
+
+const ORDER=[...POSTS].reverse();
+const grid=document.getElementById('grid');
+ORDER.forEach(p=>{
+  const b=document.createElement('button');
+  b.className='tile'+(p.sug?' sug':'');b.dataset.id=p.date.replace('/','-');
+  b.setAttribute('aria-label',`${p.dow} ${p.date}: ${p.fmt} · ${p.theme}`);
+  const flag=p.sug?'<span class="flag">Sugestão de vídeo</span>':'';
+  const ic=(p.sug||p.reel)?ICON_REEL:(p.slides.length>1?ICON_CAR:'');
+  b.innerHTML=card(p.slides[0])+flag+ic+`<span class="date">${p.dow} ${p.date}</span>`;
+  b.onclick=()=>open(POSTS.indexOf(p));
+  grid.appendChild(b);
+});
+OLD.forEach(o=>{const d=document.createElement('div');d.className='tile old';d.innerHTML=`<img class="pv" src="${o.img}" alt="Post de dezembro, ${o.date}">`+(o.reel?ICON_REEL:(o.car?ICON_CAR:''))+`<span class="date">${o.date} · dezembro</span>`;grid.appendChild(d)});
+function fitAll(){fitCard(document.getElementById('grid'));if(!lb.hidden)fitCard(media)}
+(document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(()=>requestAnimationFrame(()=>fitCard(document.getElementById('grid'))));
+let _rt;addEventListener('resize',()=>{clearTimeout(_rt);_rt=setTimeout(()=>{fitCard(document.getElementById('grid'));if(typeof media!=='undefined')fitCard(media)},150)});
+
+const lb=document.getElementById('lb'),media=document.getElementById('media'),info=document.getElementById('info'),meta=document.getElementById('meta');
+let cur=0,idx=0,mode='main',lastFocus=null;
+function blocks(p,alt){
+  let h=`<div class="tags"><span class="tag a">${p.dow} ${p.date}</span><span class="tag">${esc(alt?'Plano B · '+p.planB.fmt:p.fmt)}</span>${p.trig?`<span class="tag w">Gatilho: ${p.trig}</span>`:`<span class="tag">${p.tag||'Sem CTA de venda'}</span>`}</div>`;
+  if(!alt&&p.video){const v=p.video;h+=`<div class="box w"><span class="lab">Sugestão de vídeo para a equipe da Strategia gravar</span>Se não for possível gravar, seguimos com o plano B (botão acima da imagem).\n\n<b>Quem e onde:</b> ${esc(v.who)}\n<b>Duração:</b> ${esc(v.dur)}\n${esc(v.screen)}</div><div><span class="lab">Roteiro</span><ol class="scr">${v.script.map(s=>`<li>${esc(s)}</li>`).join('')}</ol></div>`;}
+  h+=`<div><span class="lab">Legenda</span><p class="cap">${esc(alt?p.planB.caption:p.caption)}</p></div>`;
+  h+=`<div class="fb" id="fb"><span class="lab">Aprovação</span><div id="fbstatus"></div><div id="fbform"></div></div>`;
+  if(p.note)h+=`<div class="box w"><span class="lab">Observação</span>${esc(p.note)}</div>`;
+  return h;
+}
+
+function fitCard(root){
+  (root||document).querySelectorAll('.card .h').forEach(el=>{
+    if(el.classList.contains('split')||!el.querySelector('.dest'))return;
+    const card=el.closest('.card');const box=el.parentElement;if(!card||!box)return;
+    const cw=card.clientWidth;if(!cw)return;
+    if(el.dataset.base===undefined)el.dataset.base=el.style.fontSize||'';el.style.fontSize=el.dataset.base;let fs=parseFloat(getComputedStyle(el).fontSize);const max=box.clientWidth;let g=0;
+    const over=()=>[...el.querySelectorAll('.dest')].some(d=>d.getBoundingClientRect().width>max+0.5)||el.scrollWidth>max+0.5;
+    while(over()&&g<40){fs*=0.96;el.style.fontSize=(fs/cw*100)+'cqw';g++}
+  });
+}
+function render(){
+  const p=POSTS[cur],alt=mode==='b'&&!!p.planB,sl=alt?p.planB.slides:p.slides,reel=!alt&&(p.sug||p.reel);
+  idx=Math.min(idx,sl.length-1);
+  let m='';
+  if(p.planB)m+=`<div class="mode" role="group" aria-label="Versão"><button data-m="main" aria-pressed="${!alt}">Vídeo sugerido</button><button data-m="b" aria-pressed="${alt}">Plano B: ${esc(p.planB.fmt)}</button></div>`;
+  m+=`<div class="stage${reel?' reel':''}"><div class="vp"><div class="track" style="transform:translateX(-${idx*100}%)">${sl.map(s=>card(s,reel,true)).join('')}</div></div>${sl.length>1?'<button class="nav prev" aria-label="Anterior">‹</button><button class="nav next" aria-label="Próxima">›</button>':''}</div>`;
+  if(sl.length>1)m+=`<div class="pd">${sl.map((_,i)=>`<i class="${i===idx?'on':''}"></i>`).join('')}</div>`;
+  media.innerHTML=m;
+  media.querySelectorAll('.mode button').forEach(b=>b.onclick=()=>{mode=b.dataset.m;idx=0;render()});
+  const pv=media.querySelector('.prev'),nx=media.querySelector('.next');
+  if(pv){pv.onclick=()=>{idx=(idx-1+sl.length)%sl.length;render()};nx.onclick=()=>{idx=(idx+1)%sl.length;render()}}
+  let sx=null;const vp=media.querySelector('.vp');
+  if(vp&&sl.length>1){vp.addEventListener('touchstart',e=>{sx=e.touches[0].clientX},{passive:true});vp.addEventListener('touchend',e=>{if(sx===null)return;const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)(dx<0?nx:pv).click();sx=null})}
+  meta.textContent=`${p.dow} ${p.date} · ${alt?'Plano B · '+p.planB.fmt:p.fmt}${sl.length>1?' · '+(idx+1)+'/'+sl.length:''}`;
+  info.innerHTML=blocks(p,alt);
+  requestAnimationFrame(()=>fitCard(media));
+  media.querySelectorAll('video[data-src]').forEach(async v=>{try{const r=await fetch(v.dataset.src);const b=await r.blob();v.src=URL.createObjectURL(b)}catch(e){v.src=v.dataset.src}});
+  fbRender(p);
+}
+function open(i){lastFocus=document.activeElement;cur=i;idx=0;mode='main';fbMode=null;render();lb.hidden=false;document.getElementById('close').focus()}
+function close(){lb.hidden=true;lastFocus&&lastFocus.focus()}
+document.getElementById('close').onclick=close;
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')media.querySelector('.next')?.click();if(e.key==='ArrowLeft')media.querySelector('.prev')?.click()});
+
+/* ===== Aprovação por post (db: feedback/<dd-mm>) ===== */
+const FB={};let DB=null,USER=null,fbSlow=false,fbMode=null;
+const fbId=p=>p.date.replace('/','-');
+function fbStatusHTML(p){
+  const f=FB[fbId(p)];
+  if(fbSlow&&!f)return '<p class="fbs muted">Não foi possível carregar as aprovações agora.</p>';
+  if(!f)return '';
+  const when=f.at?new Date(f.at).toLocaleDateString('pt-BR',{day:'2-digit',month:'2-digit'}):'';
+  return f.status==='aprovado'
+    ?`<p class="fbs ok">✓ Aprovado${when?' em '+when:''}</p>`
+    :`<p class="fbs adj">✎ Ajuste solicitado${when?' em '+when:''}:</p><p class="fbn">${esc(f.note||'')}</p>`;
+}
+function fbFormHTML(p){
+  if(fbMode==='adj')return `<label class="lab" for="fbtxt">O que você quer ajustar?</label><textarea id="fbtxt" rows="4" placeholder="Ex.: trocar a foto da capa, mudar o texto do card 3…"></textarea><div class="fbbtns"><button class="fbbtn ok" id="fbsend">Enviar ajuste</button><button class="fbbtn ghost" id="fbcancel">Cancelar</button></div>`;
+  return `<div class="fbbtns"><button class="fbbtn ok" id="fbok">Aprovado</button><button class="fbbtn adj" id="fbadj">Ajuste</button></div>`;
+}
+function fbFallback(p,status,note){
+  const msg=`Post ${p.date} (${p.theme}): ${status==='aprovado'?'aprovado.':'ajuste: '+note}`;
+  document.getElementById('fbform').innerHTML=`<p class="fbs muted">Não foi possível registrar por aqui. Copie a mensagem abaixo e envie para a Amanda pelo WhatsApp.</p><textarea id="fbcopy" rows="3" readonly>${esc(msg)}</textarea><div class="fbbtns"><button class="fbbtn ok" id="fbcp">Copiar mensagem</button></div>`;
+  document.getElementById('fbcp').onclick=async()=>{const t=document.getElementById('fbcopy');try{await navigator.clipboard.writeText(msg);document.getElementById('fbcp').textContent='Copiado'}catch(e){t.select()}};
+}
+async function fbSave(p,status,note){
+  if(!DB){fbFallback(p,status,note);return}
+  const btns=document.querySelectorAll('#fbform button');btns.forEach(b=>b.disabled=true);
+  try{
+    const by=USER?await USER.id():null;
+    await DB.collection('feedback').doc(fbId(p)).set({status,note:note||'',at:new Date().toISOString(),by:by||'',post:p.date});
+    FB[fbId(p)]={status,note,at:new Date().toISOString()};fbMode=null;fbRender(p);markTiles();
+  }catch(e){fbFallback(p,status,note)}
+}
+function fbRender(p){
+  const box=document.getElementById('fb');if(!box)return;
+  document.getElementById('fbstatus').innerHTML=fbStatusHTML(p);
+  const form=document.getElementById('fbform');form.innerHTML=fbFormHTML(p);
+  const q=id=>document.getElementById(id);
+  if(q('fbok'))q('fbok').onclick=()=>fbSave(p,'aprovado','');
+  if(q('fbadj'))q('fbadj').onclick=()=>{fbMode='adj';fbRender(p);q('fbtxt').focus()};
+  if(q('fbcancel'))q('fbcancel').onclick=()=>{fbMode=null;fbRender(p)};
+  if(q('fbsend'))q('fbsend').onclick=()=>{const v=q('fbtxt').value.trim();if(!v){q('fbtxt').focus();return}fbSave(p,'ajuste',v)};
+}
+function markTiles(){
+  document.querySelectorAll('#grid .tile[data-id]').forEach(t=>{
+    const f=FB[t.dataset.id];let b=t.querySelector('.fbb');
+    if(!f){if(b)b.remove();return}
+    if(!b){b=document.createElement('span');b.className='fbb';t.appendChild(b)}
+    b.className='fbb '+(f.status==='aprovado'?'ok':'adj');b.textContent=f.status==='aprovado'?'✓ Aprovado':'✎ Ajuste';
+  });
+}
+(async()=>{
+  try{
+    if(!window.claude||!window.claude.use)return;
+    USER=await claude.use('user');DB=await claude.use('db');if(!DB)return;
+    const timer=setTimeout(()=>{fbSlow=true;if(!lb.hidden)document.getElementById('fbstatus').innerHTML=fbStatusHTML(POSTS[cur])},10000);
+    DB.collection('feedback').onSnapshot(s=>{
+      if(!s.metadata.fromCache){clearTimeout(timer);fbSlow=false}
+      Object.keys(FB).forEach(k=>delete FB[k]);s.docs.forEach(d=>{FB[d.id]=d.data()});
+      markTiles();if(!lb.hidden&&document.getElementById('fbstatus'))document.getElementById('fbstatus').innerHTML=fbStatusHTML(POSTS[cur]);
+    },()=>{clearTimeout(timer);DB=null});
+  }catch(e){DB=null}
+})();
+
+</script>
