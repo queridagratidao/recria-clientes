@@ -17,7 +17,8 @@ Vídeos (já convertidos no HandBrake, Fast 1080p30, na pasta D:\QGY\fotos AY\fi
 
 Mesma edição de sempre: limpar a TV, suavizar a janela, espelho branco no buraco da parede rosa,
 limpar a parede branca em volta da tomada sem deformar a tomada, título digitando aos 0:30
-com o som de teclado, ficando 1 minuto. Devolva em Full HD.
+com o som de teclado, ficando 1 minuto. Cortar 1 a 2 s antes do "Namastê" e 1 s depois do tchau.
+Devolva em Full HD, arquivo leve.
 ```
 
 ## O que a edição faz
@@ -30,7 +31,8 @@ com o som de teclado, ficando 1 minuto. Devolva em Full HD.
 | Parede branca | Descascado em volta da tomada e pontinhos escuros removidos; a tomada continua inteira |
 | Título | Duas linhas brancas centralizadas na parede rosa (Open Sans), digitando letra por letra em 3 s a partir de 0:30, ficam 60 s e somem em 0,5 s |
 | Som | Teclado (`recursos-compartilhados/sons/som-digitacao-teclado.mp3`) tocando junto com a digitação |
-| Saída | MP4 Full HD 1080p, áudio original + som de teclado, mesma duração |
+| Corte | Começa 1 a 2 s antes do "Namastê" (início da fala) e termina 1 s depois do tchau final; o resto (ir e sair do tapete) sai |
+| Saída | MP4 Full HD 1080p, áudio original + som de teclado, arquivo leve (~100 a 130 MB) |
 
 ## Preparação dos vídeos (Amanda)
 
@@ -57,6 +59,12 @@ N=$(ffprobe -v error -select_streams v -show_entries stream=nb_frames -of csv=p=
 python3 $S/process_enquadramento_sala.py render 0 $(python3 -c "print($N/30)") c1.mp4
 bash $S/mux_title.sh "$PWD" Aula_final.mp4 30    # junta c*.mp4, mistura o som de teclado em 0:30
 ```
+
+Corte (depois do mux): achar o início e o fim da fala com
+`ffmpeg -i in.mp4 -vn -af "highpass=f=120,lowpass=f=4000,silencedetect=n=-38dB:d=1.5" -f null -`
+(primeiro `silence_end` = começo da fala; último `silence_start` = fim). Conferir com 2 ou 3 quadros, porque um barulho antes da fala pode enganar.
+Cortar com `ffmpeg -ss (início - 1.5) -to (fim + 1.0) -i Aula_final.mp4 -c:v libx264 -preset veryfast -crf 23 -c:a aac -b:a 160k -movflags +faststart Aula_final_cortada.mp4`.
+O título continua aos 0:30 do vídeo original (uns 20 s depois do começo da aula cortada).
 
 Para vídeos longos, dividir em 2 partes em paralelo: parte 1 `render 0 (N/2)/30`, parte 2 `render (N/2)*1001/30000 (N/2)/30`, saídas `c1.mp4` e `c2.mp4`.
 
