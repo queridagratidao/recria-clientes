@@ -161,7 +161,7 @@ td.d{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
 .card .fade{position:absolute;left:0;right:0;top:38%;bottom:0;background:linear-gradient(180deg,rgba(14,23,40,0) 0%,rgba(14,23,40,.55) 30%,rgba(14,23,40,.92) 52%,#0E1728 66%)}
 .card .bluefade{position:absolute;left:0;right:0;top:30%;bottom:0;background:linear-gradient(180deg,rgba(11,31,94,0) 0%,rgba(10,30,90,.6) 35%,rgba(9,26,78,.94) 58%,#091A4E 72%)}
 .card .tx{position:absolute;left:5.5cqw;right:6cqw;bottom:17cqw;display:flex;flex-direction:column;gap:2.6cqw;z-index:2}
-.card .k{font:700 3cqw/1 var(--ui);letter-spacing:.12em;text-transform:uppercase;color:#8FB0FF}
+.card .k{font:800 2.9cqw/1 var(--ui);letter-spacing:.1em;text-transform:uppercase;color:#fff;background:#EA2F06;align-self:flex-start;padding:1.3cqw 2.2cqw 1cqw;border-radius:.8cqw}
 .card .h{font-weight:800;font-size:6.4cqw;line-height:1.42;letter-spacing:-.005em;text-wrap:balance}
 .card .h.xl{font-size:8.6cqw}
 .card .b{font-weight:500;font-size:3.9cqw;line-height:1.36;color:#E6ECFA}
@@ -275,7 +275,7 @@ html{-webkit-text-size-adjust:100%!important;text-size-adjust:100%!important}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="lm" viewBox="0 0 40 40"><path d="M10 18a10 10 0 0 1 20 0h-5a5 5 0 0 0-10 0z" fill="#E8521A"/><rect x="11" y="21" width="18" height="4" fill="#3E7BFF"/><rect x="9" y="27" width="22" height="4" fill="#3E7BFF"/><rect x="7" y="33" width="26" height="4" fill="#3E7BFF"/></symbol></svg>
 
 <div class="wrap">
-  <p class="note"><b>Janeiro da Strategia em formato de feed.</b> São 9 posts (8 estáticos e 1 vídeo curto), de 01/01 a 29/01, às quartas e sextas (o de 28/01 sai na quinta, por ser data comemorativa). Toque em cada post para ver a arte e a legenda. Abaixo de cada legenda, marque <b>Aprovado</b> ou <b>Ajuste</b> e descreva o que quer mudar. As fileiras de baixo mostram os posts de dezembro.</p>
+  <p class="note"><b>Janeiro da Strategia em formato de feed.</b> São 9 posts estáticos, de 01/01 a 29/01, às quartas e sextas (o de 28/01 sai na quinta, por ser data comemorativa). Toque em cada post para ver a arte e a legenda. Abaixo de cada legenda, marque <b>Aprovado</b> ou <b>Ajuste</b> e descreva o que quer mudar. As fileiras de baixo mostram os posts de dezembro.</p>
   <section class="profile" aria-label="Perfil">
     <div class="ring"><div class="av"><svg class="lm"><use href="#lm"/></svg><small>strategia</small></div></div>
     <div>
@@ -410,10 +410,10 @@ Combine com os pequenos onde é o lugar de brincar. E, motorista, redobre a aten
 
 Compartilhe com os vizinhos. Segurança é responsabilidade de todos. 💙`},
 
-{date:'20/01',dow:'Qua',fmt:'Reels',reel:true,trig:'SÍNDICO',theme:'Pode ou não pode: trabalhar dentro de casa',
- slides:[{t:'vid',src:'reel_20-01.mp4',poster:'reel_20-01_capa.jpg'}],
- note:'Vídeo curto (12s) montado com os takes da Mari no escritório: gancho na tela e resposta completa na legenda. Falta só a música de fundo.',
- caption:`Pode trabalhar em casa no condomínio? Depende de como.
+{date:'20/01',dow:'Qua',fmt:'Estático',trig:'SÍNDICO',theme:'Pode ou não pode: trabalhar dentro de casa',
+ slides:[{t:'photo',img:'mari_notebook.jpg',tall:true,h:'Pode ou não pode:\n*trabalhar dentro de casa?*',b:'Explicação na legenda.'}],
+ note:'Foto provisória. A ideia é trocar por uma imagem de alguém trabalhando no notebook dentro de casa.',
+ caption:`Trabalhar no apartamento é permitido? Depende de como.
 
 ✅ Home office: pode.
 Trabalhar no computador, fazer reuniões online e atender clientes por telefone ou internet não muda o uso residencial do imóvel.
@@ -474,7 +474,7 @@ E no seu condomínio, como funciona? Tem alguma dúvida sobre o que pode e o que
  note:'Publicação na quinta-feira, 28/01, fora do dia habitual, para coincidir com a data comemorativa.'},
 
 {date:'29/01',dow:'Sex',fmt:'Estático',trig:'SÍNDICO',theme:'O seu condomínio está mesmo economizando?',
- slides:[{t:'photo',img:'contrato.jpg',tall:true,h:'O seu condomínio está\n*mesmo economizando?*',b:'Dicas de onde economizar na legenda.'}],
+ slides:[{t:'photo',ph:'Foto da equipe Strategia a caminho',tall:true,h:'O seu condomínio está\n*mesmo economizando?*',b:'Dicas de onde economizar na legenda.'}],
  caption:`Será que a gestão do seu condomínio está, de fato, buscando economia? Algumas dicas de onde o condomínio pode economizar:
 
 → Orçamentos: fazer pelo menos três cotações antes de contratar qualquer serviço ou compra.
