@@ -1,0 +1,10 @@
+LOGO ACESSÍVEL YOGA
+
+SVG_vetor: arquivos em vetor (não perdem qualidade). Use para camiseta, gráfica e impressão. O Canva aceita SVG.
+PNG_fundo_transparente: para Canva, anúncios, posts e capas.
+
+Versões: vertical (símbolo em cima), horizontal (símbolo ao lado), simbolo (só o desenho), perfil_lilas (foto de perfil 1080x1080).
+Cores: lilas, verde-dourado, preto e branco (para fundos escuros ou coloridos).
+
+Cores da marca (códigos para o Canva):
+Lilás #B794D4 · Verde-menta #D9FBE9 · Verde-oliva #4A6741 · Dourado #C8A96E · Creme #FAF8F4
