@@ -15,7 +15,7 @@ LEG = '<div class="legal">Material de uso pessoal e exclusivo de alunos do Acess
 out = [head, capa, autora]
 for i, (body, style) in enumerate(C.PAGINAS):
     n = i + 3
-    out.append(f'<section class="page" {style}>\n{body}\n<div class="foot"><b>Acessível Yoga</b><span>{C.ROD}</span><span>{n}</span></div>\n{LEG}\n</section>\n')
+    out.append(f'<section class="page" {style}>\n{body}\n<div class="foot"><b style="display:flex;align-items:center;gap:2mm"><img src="../logo_foot.svg" style="height:6mm">Acessível Yoga</b><span>{C.ROD}</span><span>{n}</span></div>\n{LEG}\n</section>\n')
 out.append('</body></html>')
 html = '\n'.join(out)
 open(f'{d}/apostila.html', 'w').write(html)
