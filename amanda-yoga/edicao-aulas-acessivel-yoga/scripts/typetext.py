@@ -1,9 +1,8 @@
 """Typewriter title on the wall, in the style of Amanda's Canva edits."""
-import os
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-FONT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'fonts', 'OpenSans-Regular.ttf')
+FONT = '/home/claude/fonts/OpenSans-Regular.ttf'
 
 
 class Title:
