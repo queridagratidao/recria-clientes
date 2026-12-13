@@ -6,6 +6,8 @@ spec = importlib.util.spec_from_file_location('c', f'{d}/conteudo.py'); C = impo
 B = '/home/claude/teoria/'
 head = open(B + 'apostila_head.html').read()
 capa = open(B + 'capa_block.html').read()
+cv = getattr(C, 'COVER', None)
+if cv: capa = capa.replace('<section class="page cover">', f'<section class="page cover" style="background:linear-gradient(160deg,{cv[0]} 0%,{cv[1]} 100%)">')
 capa = re.sub(r'MATERIAL DE APOIO · AULA \d', f'MATERIAL DE APOIO · AULA {C.NUM}', capa)
 capa = re.sub(r'<h1>.*?</h1>', f'<h1>{C.TITULO_CAPA}</h1>', capa, flags=re.S)
 capa = re.sub(r'<div class="sub">.*?</div>', f'<div class="sub">{C.SUB}</div>', capa, flags=re.S)

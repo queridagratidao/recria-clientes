@@ -85,3 +85,5 @@ P.append(('''
   <p style="font-size:8pt;color:var(--tx2);text-align:center">Referências: Desai, K. Yoga Nidra: A Arte do Sono Transformacional (2017) · Menezes, C. B.; Dell'Aglio, D. D. Os efeitos da meditação à luz da investigação científica em Psicologia. Psicol. cienc. prof., 2009</p>
 ''', ''))
 PAGINAS = P
+
+COVER = ('#3B3D70', '#6F70A8')

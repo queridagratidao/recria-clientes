@@ -87,3 +87,5 @@ P.append(('''
   <p style="font-size:8.5pt;color:var(--tx2);text-align:center">Referência: yogateria.com.br/yoga</p>
 ''', ''))
 PAGINAS = P
+
+COVER = ('#7E5AA6', '#B794D4')

@@ -89,3 +89,5 @@ P.append(('''
   <p style="font-size:8pt;color:var(--tx2);text-align:center">Referências: Patañjali, Yoga Sutra II.29 e II.46 · Feuerstein, G. The Shambhala Guide to Yoga (1996) · Kupfer, P. Haṭhayoga Pradīpikā (yoga.pro.br)</p>
 ''', ''))
 PAGINAS = P
+
+COVER = ('#2F5D6B', '#5E8E99')
