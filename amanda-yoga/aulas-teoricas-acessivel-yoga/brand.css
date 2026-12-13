@@ -1,0 +1,8 @@
+@font-face{font-family:'Playfair';src:url('fonts/fontsource-playfair-display-5.3.1/files/playfair-display-latin-400-normal.woff2');font-weight:400}
+@font-face{font-family:'Playfair';src:url('fonts/fontsource-playfair-display-5.3.1/files/playfair-display-latin-700-normal.woff2');font-weight:700}
+@font-face{font-family:'Playfair';src:url('fonts/fontsource-playfair-display-5.3.1/files/playfair-display-latin-400-italic.woff2');font-style:italic}
+@font-face{font-family:'Lato';src:url('fonts/fontsource-lato-5.3.1/files/lato-latin-300-normal.woff2');font-weight:300}
+@font-face{font-family:'Lato';src:url('fonts/fontsource-lato-5.3.1/files/lato-latin-400-normal.woff2');font-weight:400}
+@font-face{font-family:'Lato';src:url('fonts/fontsource-lato-5.3.1/files/lato-latin-400-italic.woff2');font-style:italic}
+@font-face{font-family:'Lato';src:url('fonts/fontsource-lato-5.3.1/files/lato-latin-700-normal.woff2');font-weight:700}
+:root{--ve:#4A6741;--vm:#7A9E72;--vc:#EEF3EC;--do:#C8A96E;--dos:#F5E6CC;--doe:#A8833A;--cr:#FAF8F4;--tx:#2C2C2C;--tx2:#5A5A5A}

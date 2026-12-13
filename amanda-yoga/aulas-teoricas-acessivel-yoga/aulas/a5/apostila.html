@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../brand.css">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Lato';color:var(--tx);background:#ddd}
+.page{width:210mm;height:297mm;background:var(--cr);position:relative;overflow:hidden;page-break-after:always;padding:22mm 20mm 20mm}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:'Playfair';color:var(--ve);font-weight:700}
+h2{font-size:27pt;line-height:1.15;margin-bottom:4mm}
+h3{font-size:15pt;margin:5mm 0 2mm}
+p{font-size:11.2pt;line-height:1.65;margin-bottom:3.2mm;color:var(--tx)}
+.kicker{font-size:9pt;letter-spacing:.25em;text-transform:uppercase;color:var(--doe);font-weight:700;margin-bottom:3mm}
+.rule{width:28mm;height:2px;background:var(--do);margin:2mm 0 7mm}
+.foot{position:absolute;bottom:15mm;left:20mm;right:20mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--tx2);letter-spacing:.08em;border-top:1px solid var(--dos);padding-top:3mm}
+.legal{position:absolute;bottom:7mm;left:20mm;right:20mm;font-size:6.8pt;color:#8a8a8a;text-align:center;letter-spacing:.02em}
+.foot b{color:var(--ve);font-family:'Playfair';font-weight:400;font-style:italic;letter-spacing:0;font-size:9pt}
+.box{background:var(--vc);border-radius:4mm;padding:6mm 7mm;margin:5mm 0}
+.gold{background:var(--dos)}
+.quote{font-family:'Playfair';font-style:italic;font-size:15pt;line-height:1.5;color:var(--ve);border-left:3px solid var(--do);padding:2mm 0 2mm 7mm;margin:7mm 0}
+.quote small{display:block;font-family:'Lato';font-style:normal;font-size:9.5pt;color:var(--doe);margin-top:3mm;letter-spacing:.05em}
+.sk{font-family:'Playfair';font-style:italic;color:var(--doe)}
+ul.clean{list-style:none;margin:2mm 0 4mm}
+ul.clean li{font-size:11pt;line-height:1.6;padding-left:6mm;position:relative;margin-bottom:1.8mm}
+ul.clean li:before{content:'✦';position:absolute;left:0;color:var(--do);font-size:8pt;top:1mm}
+/* capa */
+.cover{background:linear-gradient(160deg,#4A6741 0%,#5d7f54 55%,#7A9E72 100%);color:#fff;padding:0}
+.cover .inner{position:absolute;inset:0;padding:26mm 22mm;display:flex;flex-direction:column}
+.cover .brand{font-family:'Playfair';font-style:italic;font-size:15pt;color:var(--dos)}
+.cover .brand b{font-style:normal;font-family:'Lato';font-weight:700;font-size:9pt;letter-spacing:.3em;display:block;color:#fff;margin-top:1mm}
+.cover .num{margin-top:auto;font-size:10pt;letter-spacing:.35em;color:var(--do);font-weight:700}
+.cover h1{color:#fff;font-size:44pt;line-height:1.08;margin:4mm 0 6mm}
+.cover .sub{font-size:13pt;font-weight:300;color:#EEF3EC;max-width:130mm;line-height:1.5}
+.cover .by{margin-top:14mm;font-size:9.5pt;letter-spacing:.12em;color:var(--dos)}
+.cover svg.art{position:absolute;right:-18mm;top:38mm;width:150mm;opacity:.95}
+/* sumário */
+.toc{margin-top:8mm}
+.toc div{display:flex;align-items:baseline;font-size:12.5pt;padding:3.2mm 0;border-bottom:1px dashed var(--dos)}
+.toc span.n{font-family:'Playfair';color:var(--do);font-size:16pt;width:13mm}
+.toc span.t{flex:1}
+.toc span.p{color:var(--tx2);font-size:10pt}
+/* 8 passos */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:5mm}
+.card{background:#fff;border:1px solid var(--dos);border-radius:3.5mm;padding:4.5mm 5mm;position:relative}
+.card .n{position:absolute;top:4mm;right:5mm;font-family:'Playfair';font-size:22pt;color:var(--dos);font-weight:700}
+.card h4{font-family:'Playfair';font-size:14.5pt;color:var(--ve)}
+.card .tr{font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--doe);font-weight:700;margin:1mm 0 2mm}
+.card p{font-size:9.8pt;line-height:1.55;margin:0}
+.card .pr{margin-top:2.5mm;font-size:9.2pt;color:var(--ve);font-style:italic}
+.tag{display:inline-block;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:1mm 3mm;border-radius:10mm;margin-bottom:3mm}
+.t-ext{background:var(--dos);color:var(--doe)}.t-int{background:var(--vc);color:var(--ve)}
+.lines div{border-bottom:1px solid var(--dos);height:10mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+</style></head><body>
+
+
+<!-- 1 CAPA -->
+<section class="page cover"><div class="inner">
+  <div class="brand">Querida Gratidão<b>ACESSÍVEL YOGA</b></div>
+  <div class="num">MATERIAL DE APOIO · AULA 5</div>
+  <h1>Meditação e<br>Yoga Nidra</h1>
+  <div class="sub">O que é meditar, como começar, e o Yoga Nidra: o sono yóguico, entre a vigília e o sono.</div>
+  <div class="by">Professora e yogini Amanda Moraes</div>
+</div></section>
+
+
+<!-- AUTORA -->
+<section class="page">
+  <div class="kicker">Sua professora</div>
+  <h2>Namastê, eu sou a Amanda Moraes</h2><div class="rule"></div>
+  <div style="display:flex;gap:8mm;align-items:flex-start;margin-top:2mm">
+    <img src="../foto_autora.jpg" style="width:72mm;height:96mm;object-fit:cover;border-radius:5mm;flex:none">
+    <div>
+      <p>Pratico Yoga desde 2015 e ensino essa filosofia milenar desde 2020. Nessa caminhada, já acompanhei mais de 700 alunos no Brasil e na Europa.</p>
+      <p>Ao longo desses anos, percebi que a maioria das pessoas não precisa de horas de prática por dia: precisa de método. Foi assim que nasceu o Acessível Yoga, com práticas a partir de 10 minutos por dia, passo a passo e sem complexidade.</p>
+    </div>
+  </div>
+  <div class="quote" style="margin-top:12mm">Meu propósito é tornar o Yoga acessível, no bolso e no conhecimento, para todo mundo, no Brasil e no mundo. Eu acredito que tudo começa e termina na respiração, e o Yoga vai te acompanhar nesse processo de autoconhecimento e transformação.<br><br>Seja muito bem-vinda, seja muito bem-vindo. Vamos para a nossa aula?</div>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 5 · MEDITAÇÃO E YOGA NIDRA</span><span>2</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+
+<section class="page" >
+
+  <div class="kicker">Boas-vindas</div>
+  <h2>Nesta aula</h2><div class="rule"></div>
+  <p>Este material acompanha a <b>Aula 5</b> do Acessível Yoga, que fecha a parte teórica do curso.</p>
+  <div class="toc">
+    <div><span class="n">01</span><span class="t">O que é meditação</span><span class="p">p. 4</span></div>
+    <div><span class="n">02</span><span class="t">Como meditar</span><span class="p">p. 5</span></div>
+    <div><span class="n">03</span><span class="t">Yoga Nidra, o sono yóguico</span><span class="p">p. 6</span></div>
+    <div><span class="n">04</span><span class="t">Meditação × Yoga Nidra</span><span class="p">p. 7</span></div>
+    <div><span class="n">05</span><span class="t">Fechando a teoria</span><span class="p">p. 8</span></div>
+  </div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 5 · MEDITAÇÃO E YOGA NIDRA</span><span>3</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">01 · Meditação</div>
+  <h2>O que é meditação</h2><div class="rule"></div>
+  <p>A meditação é uma prática em que usamos técnicas para <b>focar a mente</b> em um objeto, pensamento ou atividade, buscando <b>clareza mental e emocional</b>.</p>
+  <p>Sua origem é muito antiga, nas tradições orientais e no Yoga, e ela também está presente em outros caminhos espirituais.</p>
+  <h3>Dois tipos de meditação</h3>
+  <div class="two">
+    <div class="box" style="margin:0"><span class="tag t-int">Atenção focada</span><p style="margin:0">Concentrar a mente em um único ponto: a respiração, uma imagem ou palavras.</p></div>
+    <div class="box gold" style="margin:0"><span class="tag t-ext">Atenção aberta</span><p style="margin:0">Observar o que acontece no momento, sem reagir e sem julgar.</p></div>
+  </div>
+  <p style="margin-top:7mm">Quem medita relata <b>mais concentração, consciência, autodisciplina e equilíbrio emocional</b>.</p>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 5 · MEDITAÇÃO E YOGA NIDRA</span><span>4</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">02 · Na prática</div>
+  <h2>Como meditar</h2><div class="rule"></div>
+  <h3>Postura</h3>
+  <p>A meditação pode ser feita sentada, em pé ou até caminhando. A posição sentada é a mais comum, porque o corpo fica em repouso, mas alerta.</p>
+  <p>A postura de lótus ficou famosa, mas <b>não é obrigatória</b>. Se trouxer desconforto, escolha outra:</p>
+  <div><span class="tag t-int">pernas cruzadas</span> <span class="tag t-ext">de joelhos (seiza)</span> <span class="tag t-int">meio-lótus</span> <span class="tag t-ext">sentada na cadeira</span></div>
+  <h3>Duração</h3>
+  <p>Não existe tempo mínimo. Comece com poucos minutos e vá aumentando. <b>A frequência faz mais diferença do que a duração</b>: um pouco todos os dias.</p>
+  <div class="box gold"><p style="margin:0"><b>Para começar hoje:</b> sente-se confortável, feche os olhos e acompanhe 10 respirações. Quando a mente se distrair, apenas volte para a respiração, com gentileza.</p></div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 5 · MEDITAÇÃO E YOGA NIDRA</span><span>5</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">03 · Yoga Nidra</div>
+  <h2>Yoga Nidra, o sono yóguico</h2><div class="rule"></div>
+  <p><b>Yoga Nidra</b> é um estado de consciência <b>entre a vigília e o sono</b>, como aquele momento de começar a dormir. É conduzido por uma meditação guiada.</p>
+  <svg viewBox="0 0 520 110" style="width:100%;margin:5mm 0">
+    <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#F5E6CC"/><stop offset="1" stop-color="#4A6741"/></linearGradient></defs>
+    <rect x="10" y="35" width="500" height="26" rx="13" fill="url(#g)"/>
+    <circle cx="260" cy="48" r="18" fill="#fff" stroke="#C8A96E" stroke-width="3"/>
+    <g font-family="Lato" font-size="13" text-anchor="middle" font-weight="700"><text x="40" y="90" fill="#A8833A">vigília</text><text x="260" y="95" fill="#4A6741">Yoga Nidra</text><text x="480" y="90" fill="#4A6741">sono</text></g>
+  </svg>
+  <ul class="clean">
+    <li>O corpo fica <b>completamente relaxado</b>.</li>
+    <li>Você fica cada vez mais consciente do seu <b>mundo interior</b>, seguindo a voz que conduz.</li>
+    <li>Os sentidos se recolhem (pratyahara) e <b>só a audição</b> continua conectada às instruções.</li>
+    <li>Estudos indicam que o Yoga Nidra <b>ajuda a aliviar o estresse</b>.</li>
+  </ul>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 5 · MEDITAÇÃO E YOGA NIDRA</span><span>6</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">04 · Comparando</div>
+  <h2>Meditação × Yoga Nidra</h2><div class="rule"></div>
+  <div class="two">
+    <div class="card"><h4>Meditação</h4><div class="tr">concentração</div><p>Exige foco, muitas vezes em um único ponto. Feita sentada ou em movimento, com o corpo alerta.</p></div>
+    <div class="card"><h4>Yoga Nidra</h4><div class="tr">relaxamento guiado</div><p>Basta seguir a voz e relaxar, deitada. Não é preciso se concentrar em um único ponto.</p></div>
+  </div>
+  <div style="background:var(--ve);border-radius:5mm;padding:9mm;text-align:center;margin-top:8mm">
+    <div style="color:var(--dos);font-size:10pt;letter-spacing:.2em">O MESMO DESTINO</div>
+    <div style="font-family:Playfair;font-size:22pt;color:#fff;margin-top:2mm">um estado meditativo profundo, o <i style="color:var(--do)">samadhi</i></div>
+  </div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 5 · MEDITAÇÃO E YOGA NIDRA</span><span>7</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">05 · Fechando a teoria</div>
+  <h2>Agora é hora de praticar</h2><div class="rule"></div>
+  <p>Com esta aula, você conclui a parte teórica do Acessível Yoga. Você já sabe:</p>
+  <ul class="clean">
+    <li>o que é o Yoga e de onde ele vem;</li>
+    <li>os tipos de Yoga e as linhas que praticamos;</li>
+    <li>como é uma aula e os seus benefícios;</li>
+    <li>o que são pranayamas e asanas;</li>
+    <li>o que são a meditação e o Yoga Nidra.</li>
+  </ul>
+  <p style="margin-top:6mm"><b>Minha intenção para a prática:</b></p><div class="lines"><div></div><div></div></div>
+  <p style="text-align:center;font-family:'Playfair';font-style:italic;font-size:20pt;color:var(--ve);margin-top:10mm">Namastê ✦</p>
+  <p style="font-size:8pt;color:var(--tx2);text-align:center">Referências: Desai, K. Yoga Nidra: A Arte do Sono Transformacional (2017) · Menezes, C. B.; Dell'Aglio, D. D. Os efeitos da meditação à luz da investigação científica em Psicologia. Psicol. cienc. prof., 2009</p>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 5 · MEDITAÇÃO E YOGA NIDRA</span><span>8</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+</body></html>

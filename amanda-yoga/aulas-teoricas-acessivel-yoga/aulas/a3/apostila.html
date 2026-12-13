@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../brand.css">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Lato';color:var(--tx);background:#ddd}
+.page{width:210mm;height:297mm;background:var(--cr);position:relative;overflow:hidden;page-break-after:always;padding:22mm 20mm 20mm}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:'Playfair';color:var(--ve);font-weight:700}
+h2{font-size:27pt;line-height:1.15;margin-bottom:4mm}
+h3{font-size:15pt;margin:5mm 0 2mm}
+p{font-size:11.2pt;line-height:1.65;margin-bottom:3.2mm;color:var(--tx)}
+.kicker{font-size:9pt;letter-spacing:.25em;text-transform:uppercase;color:var(--doe);font-weight:700;margin-bottom:3mm}
+.rule{width:28mm;height:2px;background:var(--do);margin:2mm 0 7mm}
+.foot{position:absolute;bottom:15mm;left:20mm;right:20mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--tx2);letter-spacing:.08em;border-top:1px solid var(--dos);padding-top:3mm}
+.legal{position:absolute;bottom:7mm;left:20mm;right:20mm;font-size:6.8pt;color:#8a8a8a;text-align:center;letter-spacing:.02em}
+.foot b{color:var(--ve);font-family:'Playfair';font-weight:400;font-style:italic;letter-spacing:0;font-size:9pt}
+.box{background:var(--vc);border-radius:4mm;padding:6mm 7mm;margin:5mm 0}
+.gold{background:var(--dos)}
+.quote{font-family:'Playfair';font-style:italic;font-size:15pt;line-height:1.5;color:var(--ve);border-left:3px solid var(--do);padding:2mm 0 2mm 7mm;margin:7mm 0}
+.quote small{display:block;font-family:'Lato';font-style:normal;font-size:9.5pt;color:var(--doe);margin-top:3mm;letter-spacing:.05em}
+.sk{font-family:'Playfair';font-style:italic;color:var(--doe)}
+ul.clean{list-style:none;margin:2mm 0 4mm}
+ul.clean li{font-size:11pt;line-height:1.6;padding-left:6mm;position:relative;margin-bottom:1.8mm}
+ul.clean li:before{content:'✦';position:absolute;left:0;color:var(--do);font-size:8pt;top:1mm}
+/* capa */
+.cover{background:linear-gradient(160deg,#4A6741 0%,#5d7f54 55%,#7A9E72 100%);color:#fff;padding:0}
+.cover .inner{position:absolute;inset:0;padding:26mm 22mm;display:flex;flex-direction:column}
+.cover .brand{font-family:'Playfair';font-style:italic;font-size:15pt;color:var(--dos)}
+.cover .brand b{font-style:normal;font-family:'Lato';font-weight:700;font-size:9pt;letter-spacing:.3em;display:block;color:#fff;margin-top:1mm}
+.cover .num{margin-top:auto;font-size:10pt;letter-spacing:.35em;color:var(--do);font-weight:700}
+.cover h1{color:#fff;font-size:44pt;line-height:1.08;margin:4mm 0 6mm}
+.cover .sub{font-size:13pt;font-weight:300;color:#EEF3EC;max-width:130mm;line-height:1.5}
+.cover .by{margin-top:14mm;font-size:9.5pt;letter-spacing:.12em;color:var(--dos)}
+.cover svg.art{position:absolute;right:-18mm;top:38mm;width:150mm;opacity:.95}
+/* sumário */
+.toc{margin-top:8mm}
+.toc div{display:flex;align-items:baseline;font-size:12.5pt;padding:3.2mm 0;border-bottom:1px dashed var(--dos)}
+.toc span.n{font-family:'Playfair';color:var(--do);font-size:16pt;width:13mm}
+.toc span.t{flex:1}
+.toc span.p{color:var(--tx2);font-size:10pt}
+/* 8 passos */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:5mm}
+.card{background:#fff;border:1px solid var(--dos);border-radius:3.5mm;padding:4.5mm 5mm;position:relative}
+.card .n{position:absolute;top:4mm;right:5mm;font-family:'Playfair';font-size:22pt;color:var(--dos);font-weight:700}
+.card h4{font-family:'Playfair';font-size:14.5pt;color:var(--ve)}
+.card .tr{font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--doe);font-weight:700;margin:1mm 0 2mm}
+.card p{font-size:9.8pt;line-height:1.55;margin:0}
+.card .pr{margin-top:2.5mm;font-size:9.2pt;color:var(--ve);font-style:italic}
+.tag{display:inline-block;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:1mm 3mm;border-radius:10mm;margin-bottom:3mm}
+.t-ext{background:var(--dos);color:var(--doe)}.t-int{background:var(--vc);color:var(--ve)}
+.lines div{border-bottom:1px solid var(--dos);height:10mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+</style></head><body>
+
+
+<!-- 1 CAPA -->
+<section class="page cover"><div class="inner">
+  <div class="brand">Querida Gratidão<b>ACESSÍVEL YOGA</b></div>
+  <div class="num">MATERIAL DE APOIO · AULA 3</div>
+  <h1>Como é uma aula<br>de Yoga e seus<br>benefícios</h1>
+  <div class="sub">Como começar com leveza, como a aula é dividida, os benefícios para o corpo e a mente, e como praticar em casa.</div>
+  <div class="by">Professora e yogini Amanda Moraes</div>
+</div></section>
+
+
+<!-- AUTORA -->
+<section class="page">
+  <div class="kicker">Sua professora</div>
+  <h2>Namastê, eu sou a Amanda Moraes</h2><div class="rule"></div>
+  <div style="display:flex;gap:8mm;align-items:flex-start;margin-top:2mm">
+    <img src="../foto_autora.jpg" style="width:72mm;height:96mm;object-fit:cover;border-radius:5mm;flex:none">
+    <div>
+      <p>Pratico Yoga desde 2015 e ensino essa filosofia milenar desde 2020. Nessa caminhada, já acompanhei mais de 700 alunos no Brasil e na Europa.</p>
+      <p>Ao longo desses anos, percebi que a maioria das pessoas não precisa de horas de prática por dia: precisa de método. Foi assim que nasceu o Acessível Yoga, com práticas a partir de 10 minutos por dia, passo a passo e sem complexidade.</p>
+    </div>
+  </div>
+  <div class="quote" style="margin-top:12mm">Meu propósito é tornar o Yoga acessível, no bolso e no conhecimento, para todo mundo, no Brasil e no mundo. Eu acredito que tudo começa e termina na respiração, e o Yoga vai te acompanhar nesse processo de autoconhecimento e transformação.<br><br>Seja muito bem-vinda, seja muito bem-vindo. Vamos para a nossa aula?</div>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 3 · COMO É UMA AULA DE YOGA</span><span>2</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+
+<section class="page" >
+
+  <div class="kicker">Boas-vindas</div>
+  <h2>Nesta aula</h2><div class="rule"></div>
+  <p>Este material acompanha a <b>Aula 3</b> do Acessível Yoga: tudo o que você precisa para começar a praticar com segurança, leveza e constância.</p>
+  <div class="toc">
+    <div><span class="n">01</span><span class="t">O Yoga já está em você</span><span class="p">p. 4</span></div>
+    <div><span class="n">02</span><span class="t">5 dicas para começar</span><span class="p">p. 5</span></div>
+    <div><span class="n">03</span><span class="t">Como é dividida a aula</span><span class="p">p. 6</span></div>
+    <div><span class="n">04</span><span class="t">Os benefícios do Yoga</span><span class="p">p. 7</span></div>
+    <div><span class="n">05</span><span class="t">Yoga em casa e o tapete</span><span class="p">p. 8</span></div>
+    <div><span class="n">06</span><span class="t">Seu ritual de prática</span><span class="p">p. 9</span></div>
+  </div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 3 · COMO É UMA AULA DE YOGA</span><span>3</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">01 · O começo</div>
+  <h2>O Yoga já está em você</h2><div class="rule"></div>
+  <p>Os princípios do Yoga fazem parte da nossa vida desde que nascemos. Bebês e crianças fazem posturas de Yoga o tempo todo e vivem muitos dos princípios dessa filosofia <b>sem nenhum esforço</b>. Só precisamos nos reconectar com esse caminho.</p>
+  <div class="quote">O Yoga é leve. É para conhecer melhor o seu corpo, entender e aceitar os seus limites, ou até superá-los.</div>
+  <p>Acima de tudo, o Yoga abre um novo mundo de possibilidades na sua vida e na relação com você mesma, com você mesmo.</p>
+  <div style="background:var(--ve);border-radius:5mm;padding:10mm;text-align:center;margin-top:8mm">
+    <div style="font-family:Playfair;font-size:30pt;color:#fff;font-weight:700">O Yoga é para todos.</div>
+  </div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 3 · COMO É UMA AULA DE YOGA</span><span>4</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" style="padding-top:18mm">
+
+  <div class="kicker">02 · Para começar</div>
+  <h2>5 dicas para começar</h2><div class="rule"></div>
+  <div class="steps" style="grid-template-columns:1fr">
+    <div class="card"><span class="n">1</span><h4>Crie um ritual</h4><p>Escolha um horário do dia e mantenha a prática nele. Compromisso e disciplina já são passos importantes do Yoga.</p></div>
+    <div class="card"><span class="n">2</span><h4>Prepare o seu espaço</h4><p>Um lugar confortável e longe de distrações, como celular e internet. Roupas confortáveis, água por perto e evite comer logo antes.</p></div>
+    <div class="card"><span class="n">3</span><h4>Tenha orientação</h4><p>Uma professora ou um professor mostra como fazer os movimentos com segurança e ajuda você a ter os melhores resultados.</p></div>
+    <div class="card"><span class="n">4</span><h4>Respeite os seus limites</h4><p>Não se preocupe com movimentos complexos. Fique atenta, atento ao corpo, à mente e à respiração.</p></div>
+    <div class="card"><span class="n">5</span><h4>Esteja presente</h4><p>Perceba cada movimento, cada músculo e a respiração. O ponto-chave é estar cem por cento na prática.</p></div>
+  </div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 3 · COMO É UMA AULA DE YOGA</span><span>5</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">03 · A aula</div>
+  <h2>Como é dividida a aula</h2><div class="rule"></div>
+  <p>Uma aula de Hatha Yoga acontece em <b>três momentos</b>, que preparam o corpo e a mente um passo de cada vez:</p>
+  <svg viewBox="0 0 520 210" style="width:100%;margin:8mm 0">
+    <g font-family="Lato" text-anchor="middle">
+      <rect x="10" y="20" width="150" height="150" rx="75" fill="#EEF3EC"/><text x="85" y="88" font-family="Playfair" font-weight="700" font-size="20" fill="#4A6741">Pranayama</text><text x="85" y="112" font-size="12" fill="#5A5A5A">respiração</text>
+      <rect x="185" y="20" width="150" height="150" rx="75" fill="#F5E6CC"/><text x="260" y="88" font-family="Playfair" font-weight="700" font-size="20" fill="#A8833A">Asanas</text><text x="260" y="112" font-size="12" fill="#5A5A5A">posturas</text>
+      <rect x="360" y="20" width="150" height="150" rx="75" fill="#4A6741"/><text x="435" y="88" font-family="Playfair" font-weight="700" font-size="20" fill="#fff">Relaxamento</text><text x="435" y="112" font-size="12" fill="#F5E6CC">Yoga Nidra ou meditação</text>
+      <text x="172" y="100" font-size="22" fill="#C8A96E">→</text><text x="347" y="100" font-size="22" fill="#C8A96E">→</text>
+      <text x="85" y="198" font-size="11" fill="#A8833A" letter-spacing="2">1º MOMENTO</text><text x="260" y="198" font-size="11" fill="#A8833A" letter-spacing="2">2º MOMENTO</text><text x="435" y="198" font-size="11" fill="#A8833A" letter-spacing="2">3º MOMENTO</text>
+    </g>
+  </svg>
+  <div class="box"><p style="margin:0"><b>Por que nessa ordem?</b> A respiração acalma a mente e prepara o corpo. As posturas trabalham o corpo com consciência. E o relaxamento integra tudo o que foi praticado.</p></div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 3 · COMO É UMA AULA DE YOGA</span><span>6</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">04 · Benefícios</div>
+  <h2>Os benefícios do Yoga</h2><div class="rule"></div>
+  <p>O Yoga melhora o corpo físico, mas vai muito além: ele permite descobrir um universo de conhecimento dentro de cada um de nós.</p>
+  <div class="quote" style="font-size:13pt">“Paz é a nossa verdadeira natureza, e o Yoga leva paz interior. Quanto mais harmonioso você é com a natureza, maior é a condição de desfrutar de boa saúde e longevidade.”<small>— SRI SRI RAVI SHANKAR</small></div>
+  <div class="two">
+    <div class="box" style="margin:0"><span class="tag t-int">Corpo</span><ul class="clean"><li>Flexibilidade e força</li><li>Ajuda a reduzir a frequência cardíaca e a pressão arterial</li><li>Melhora a qualidade do sono</li></ul></div>
+    <div class="box gold" style="margin:0"><span class="tag t-ext">Mente</span><ul class="clean"><li>Calma e foco</li><li>Emoções mais equilibradas pela respiração</li><li>Menos cortisol, o hormônio do estresse</li><li>Menos ansiedade e apoio no cuidado com a depressão*</li></ul></div>
+  </div>
+  <p style="margin-top:5mm"><b>Esses benefícios vêm com a prática regular.</b> Um pouco a cada dia, e em pouco tempo você já sente a diferença.</p>
+  <p style="font-size:8.5pt;color:var(--tx2)">* O Yoga é um complemento e não substitui o acompanhamento de profissionais de saúde.</p>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 3 · COMO É UMA AULA DE YOGA</span><span>7</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">05 · Na sua casa</div>
+  <h2>Yoga em casa e o tapete</h2><div class="rule"></div>
+  <p>O Yoga pode ser praticado em qualquer lugar. O ideal é ter um <b>cantinho do Yoga</b> em casa, mas, se não for possível, tudo bem: o importante é manter a rotina de preparação, estar confortável e presente.</p>
+  <p>Se você gosta de praticar em grupo, convide as pessoas da sua casa ou participe do grupo da turma.</p>
+  <h3>Preciso de um tapete?</h3>
+  <p>O tapete de Yoga é como um <b>templo</b>: a energia que você cultiva na prática fica ali, e ele se torna o seu espaço sagrado e um aliado da disciplina.</p>
+  <div class="box gold"><p style="margin:0">Mas não deixe a mente criar obstáculos. <b>Com tapete ou sem ele, o Yoga traz os mesmos benefícios.</b> Basta respirar, trazer a mente para o presente e começar.</p></div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 3 · COMO É UMA AULA DE YOGA</span><span>8</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">06 · Seu espaço</div>
+  <h2>Seu ritual de prática</h2><div class="rule"></div>
+  <p>Monte o seu ritual e deixe esta página por perto:</p>
+  <p style="margin-top:5mm"><b>Meu horário de prática:</b></p><div class="lines"><div></div></div>
+  <p style="margin-top:5mm"><b>Meu cantinho do Yoga vai ser:</b></p><div class="lines"><div></div></div>
+  <p style="margin-top:5mm"><b>O que vou deixar longe durante a prática:</b></p><div class="lines"><div></div></div>
+  <p style="margin-top:5mm"><b>O benefício que mais quero sentir:</b></p><div class="lines"><div></div><div></div></div>
+  <p style="margin-top:8mm">Na <b>Aula 4</b>, vamos aprofundar dois pilares da prática: os pranayamas e os asanas.</p>
+  <p style="text-align:center;font-family:'Playfair';font-style:italic;font-size:18pt;color:var(--ve);margin-top:6mm">Namastê ✦</p>
+  <p style="font-size:8.5pt;color:var(--tx2);text-align:center">Referência: yogateria.com.br/yoga</p>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 3 · COMO É UMA AULA DE YOGA</span><span>9</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+</body></html>

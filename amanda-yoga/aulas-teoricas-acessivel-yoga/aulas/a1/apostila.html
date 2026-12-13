@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../brand.css">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Lato';color:var(--tx);background:#ddd}
+.page{width:210mm;height:297mm;background:var(--cr);position:relative;overflow:hidden;page-break-after:always;padding:22mm 20mm 20mm}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:'Playfair';color:var(--ve);font-weight:700}
+h2{font-size:27pt;line-height:1.15;margin-bottom:4mm}
+h3{font-size:15pt;margin:5mm 0 2mm}
+p{font-size:11.2pt;line-height:1.65;margin-bottom:3.2mm;color:var(--tx)}
+.kicker{font-size:9pt;letter-spacing:.25em;text-transform:uppercase;color:var(--doe);font-weight:700;margin-bottom:3mm}
+.rule{width:28mm;height:2px;background:var(--do);margin:2mm 0 7mm}
+.foot{position:absolute;bottom:15mm;left:20mm;right:20mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--tx2);letter-spacing:.08em;border-top:1px solid var(--dos);padding-top:3mm}
+.legal{position:absolute;bottom:7mm;left:20mm;right:20mm;font-size:6.8pt;color:#8a8a8a;text-align:center;letter-spacing:.02em}
+.foot b{color:var(--ve);font-family:'Playfair';font-weight:400;font-style:italic;letter-spacing:0;font-size:9pt}
+.box{background:var(--vc);border-radius:4mm;padding:6mm 7mm;margin:5mm 0}
+.gold{background:var(--dos)}
+.quote{font-family:'Playfair';font-style:italic;font-size:15pt;line-height:1.5;color:var(--ve);border-left:3px solid var(--do);padding:2mm 0 2mm 7mm;margin:7mm 0}
+.quote small{display:block;font-family:'Lato';font-style:normal;font-size:9.5pt;color:var(--doe);margin-top:3mm;letter-spacing:.05em}
+.sk{font-family:'Playfair';font-style:italic;color:var(--doe)}
+ul.clean{list-style:none;margin:2mm 0 4mm}
+ul.clean li{font-size:11pt;line-height:1.6;padding-left:6mm;position:relative;margin-bottom:1.8mm}
+ul.clean li:before{content:'✦';position:absolute;left:0;color:var(--do);font-size:8pt;top:1mm}
+/* capa */
+.cover{background:linear-gradient(160deg,#4A6741 0%,#5d7f54 55%,#7A9E72 100%);color:#fff;padding:0}
+.cover .inner{position:absolute;inset:0;padding:26mm 22mm;display:flex;flex-direction:column}
+.cover .brand{font-family:'Playfair';font-style:italic;font-size:15pt;color:var(--dos)}
+.cover .brand b{font-style:normal;font-family:'Lato';font-weight:700;font-size:9pt;letter-spacing:.3em;display:block;color:#fff;margin-top:1mm}
+.cover .num{margin-top:auto;font-size:10pt;letter-spacing:.35em;color:var(--do);font-weight:700}
+.cover h1{color:#fff;font-size:44pt;line-height:1.08;margin:4mm 0 6mm}
+.cover .sub{font-size:13pt;font-weight:300;color:#EEF3EC;max-width:130mm;line-height:1.5}
+.cover .by{margin-top:14mm;font-size:9.5pt;letter-spacing:.12em;color:var(--dos)}
+.cover svg.art{position:absolute;right:-18mm;top:38mm;width:150mm;opacity:.95}
+/* sumário */
+.toc{margin-top:8mm}
+.toc div{display:flex;align-items:baseline;font-size:12.5pt;padding:3.2mm 0;border-bottom:1px dashed var(--dos)}
+.toc span.n{font-family:'Playfair';color:var(--do);font-size:16pt;width:13mm}
+.toc span.t{flex:1}
+.toc span.p{color:var(--tx2);font-size:10pt}
+/* 8 passos */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:5mm}
+.card{background:#fff;border:1px solid var(--dos);border-radius:3.5mm;padding:4.5mm 5mm;position:relative}
+.card .n{position:absolute;top:4mm;right:5mm;font-family:'Playfair';font-size:22pt;color:var(--dos);font-weight:700}
+.card h4{font-family:'Playfair';font-size:14.5pt;color:var(--ve)}
+.card .tr{font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--doe);font-weight:700;margin:1mm 0 2mm}
+.card p{font-size:9.8pt;line-height:1.55;margin:0}
+.card .pr{margin-top:2.5mm;font-size:9.2pt;color:var(--ve);font-style:italic}
+.tag{display:inline-block;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:1mm 3mm;border-radius:10mm;margin-bottom:3mm}
+.t-ext{background:var(--dos);color:var(--doe)}.t-int{background:var(--vc);color:var(--ve)}
+.lines div{border-bottom:1px solid var(--dos);height:10mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+</style></head><body>
+
+<!-- 1 CAPA -->
+<section class="page cover"><div class="inner">
+  <div class="brand">Querida Gratidão<b>ACESSÍVEL YOGA</b></div>
+  <div class="num">MATERIAL DE APOIO · AULA 1</div>
+  <h1>Definição e<br>história do Yoga</h1>
+  <div class="sub">O que é Yoga, de onde ele vem, quem foi Patañjali e os 8 passos que guiam a prática há milhares de anos.</div>
+  <div class="by">Professora e yogini Amanda Moraes</div>
+</div></section>
+
+<!-- AUTORA -->
+<section class="page">
+  <div class="kicker">Sua professora</div>
+  <h2>Namastê, eu sou a Amanda Moraes</h2><div class="rule"></div>
+  <div style="display:flex;gap:8mm;align-items:flex-start;margin-top:2mm">
+    <img src="foto_autora.jpg" style="width:72mm;height:96mm;object-fit:cover;border-radius:5mm;flex:none">
+    <div>
+      <p>Pratico Yoga desde 2015 e ensino essa filosofia milenar desde 2020. Nessa caminhada, já acompanhei mais de 700 alunos no Brasil e na Europa.</p>
+      <p>Ao longo desses anos, percebi que a maioria das pessoas não precisa de horas de prática por dia: precisa de método. Foi assim que nasceu o Acessível Yoga, com práticas a partir de 10 minutos por dia, passo a passo e sem complexidade.</p>
+    </div>
+  </div>
+  <div class="quote" style="margin-top:12mm">Meu propósito é tornar o Yoga acessível, no bolso e no conhecimento, para todo mundo, no Brasil e no mundo. Eu acredito que tudo começa e termina na respiração, e o Yoga vai te acompanhar nesse processo de autoconhecimento e transformação.<br><br>Seja muito bem-vinda, seja muito bem-vindo. Vamos para a nossa aula?</div>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 1 · DEFINIÇÃO E HISTÓRIA</span><span>2</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<!-- 2 SUMÁRIO -->
+<section class="page">
+  <div class="kicker">Boas-vindas</div>
+  <h2>Que bom ter você aqui</h2><div class="rule"></div>
+  <p>Este material acompanha a <b>Aula 1</b> do Acessível Yoga. Ele reúne tudo o que conversamos na aula, com esquemas e resumos para você revisitar sempre que quiser, no seu ritmo.</p>
+  <p>Leia com calma, de preferência depois de assistir à aula. No final, há um espaço para você refletir e anotar o que fez sentido para você.</p>
+  <div class="toc">
+    <div><span class="n">01</span><span class="t">O que é Yoga?</span><span class="p">p. 4</span></div>
+    <div><span class="n">02</span><span class="t">Uma filosofia de mais de 5 mil anos</span><span class="p">p. 5</span></div>
+    <div><span class="n">03</span><span class="t">Quem foi Patañjali?</span><span class="p">p. 6</span></div>
+    <div><span class="n">04</span><span class="t">Os 8 passos do Yoga</span><span class="p">p. 7</span></div>
+    <div><span class="n">05</span><span class="t">Resumo da aula</span><span class="p">p. 9</span></div>
+    <div><span class="n">06</span><span class="t">Para refletir e praticar</span><span class="p">p. 10</span></div>
+  </div>
+  <div class="box gold" style="margin-top:12mm"><p style="margin:0"><b>Dica:</b> o Yoga não é sobre fazer posturas perfeitas. É sobre se conhecer um pouco mais a cada prática. Comece por onde você está.</p></div>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 1 · DEFINIÇÃO E HISTÓRIA</span><span>3</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<!-- 3 O QUE É YOGA -->
+<section class="page">
+  <div class="kicker">01 · Definição</div>
+  <h2>O que é Yoga?</h2><div class="rule"></div>
+  <p>A palavra <b>Yoga</b> vem do <b>sânscrito</b>, língua antiga da Índia e do Nepal. Sua raiz é <span class="sk">“yuj”</span>, que significa <b>unir</b> ou <b>integrar</b>.</p>
+  <p>Mas o real significado do Yoga vai muito além da tradução da palavra. Ele traz a ideia de <b>união e reintegração do corpo com a mente</b>, levando ao equilíbrio do ser. E também é o caminho pelo qual se pode alcançar o estado mais elevado da existência.</p>
+  <svg viewBox="0 0 520 330" style="width:100%;margin:6mm 0 2mm">
+    <g font-family="Playfair" font-size="22" text-anchor="middle">
+      <circle cx="190" cy="125" r="95" fill="#7A9E72" fill-opacity=".22" stroke="#7A9E72" stroke-width="2"/>
+      <circle cx="330" cy="125" r="95" fill="#C8A96E" fill-opacity=".22" stroke="#C8A96E" stroke-width="2"/>
+      <circle cx="260" cy="225" r="95" fill="#4A6741" fill-opacity=".14" stroke="#4A6741" stroke-width="2"/>
+      <text x="150" y="110" fill="#4A6741">Corpo</text>
+      <text x="370" y="110" fill="#A8833A">Mente</text>
+      <text x="260" y="280" fill="#4A6741">Espírito</text>
+      <text x="260" y="165" font-size="26" font-style="italic" fill="#2C2C2C">yuj</text>
+      <text x="260" y="188" font-family="Lato" font-size="13" fill="#5A5A5A" letter-spacing="2">UNIÃO</text>
+    </g>
+  </svg>
+  <div class="box"><p style="margin:0"><b>Em uma frase:</b> Yoga é o caminho de integração entre corpo, mente e espírito, que nos leva ao equilíbrio e de volta à nossa verdadeira essência.</p></div>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 1 · DEFINIÇÃO E HISTÓRIA</span><span>4</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<!-- 4 FILOSOFIA -->
+<section class="page">
+  <div class="kicker">02 · História</div>
+  <h2>Uma filosofia de mais de 5 mil anos</h2><div class="rule"></div>
+  <p>O Yoga é uma <b>filosofia antiga</b>, com mais de 5 mil anos, cujo objetivo é <b>unir corpo, mente e espírito</b>. Assim, ele possibilita que as pessoas se reconectem com a sua verdadeira essência.</p>
+  <div class="quote">“O yoga te dá o poder de se sentir do jeito que você quer se sentir, a qualquer momento, sem ser vítima dos seus próprios sentimentos. Yoga te faz uma pessoa independente.”<small>— SRI SRI RAVI SHANKAR, MESTRE ESPIRITUAL</small></div>
+  <p>Diante da rotina acelerada dos dias de hoje, dá para dizer que a prática de Yoga se tornou <b>indispensável</b>: ela é um espaço de pausa, respiração e presença no meio do dia.</p>
+  <h3>O Yoga hoje, na sua vida</h3>
+  <ul class="clean">
+    <li>Um momento só seu para desacelerar a mente</li>
+    <li>Mais consciência do corpo, da respiração e das emoções</li>
+    <li>Ferramentas simples para usar em qualquer lugar: respirar, alongar, meditar</li>
+    <li>Uma prática que cabe na sua rotina, a partir de 10 minutos por dia</li>
+  </ul>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 1 · DEFINIÇÃO E HISTÓRIA</span><span>5</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<!-- 5 PATANJALI -->
+<section class="page">
+  <div class="kicker">03 · O codificador</div>
+  <h2>Quem foi Patañjali?</h2><div class="rule"></div>
+  <p>Patañjali é o lendário codificador do <b>Yoga Clássico</b> e autor do <b>Yoga Sutra</b>, um texto curto, escrito em forma de aforismos (frases breves), que organiza o caminho do Yoga.</p>
+  <p>Quase tudo sobre ele é um mistério. Não se sabe com certeza nem quando ele viveu:</p>
+  <svg viewBox="0 0 520 120" style="width:100%;margin:3mm 0 6mm">
+    <line x1="20" y1="60" x2="500" y2="60" stroke="#C8A96E" stroke-width="2"/>
+    <g font-family="Lato" font-size="13" text-anchor="middle" fill="#2C2C2C">
+      <circle cx="110" cy="60" r="9" fill="#4A6741"/><text x="110" y="35" font-weight="700" fill="#4A6741">séc. IV a.C.</text><text x="110" y="95">para alguns autores</text>
+      <circle cx="260" cy="60" r="5" fill="#C8A96E"/><text x="260" y="95" fill="#5A5A5A">ano 0</text>
+      <rect x="330" y="51" width="140" height="18" rx="9" fill="#7A9E72"/><text x="400" y="35" font-weight="700" fill="#4A6741">séc. II a VI d.C.</text><text x="400" y="95">para outros</text>
+    </g>
+  </svg>
+  <p>O que sabemos é que <b>todas as formas de Yoga praticadas hoje têm Patañjali como referência obrigatória</b>. Há quem pergunte se ele foi mesmo o autor do Yoga Sutra. Se fez alguma contribuição original, não sabemos; mas é certo que reuniu e citou fontes anteriores a ele, que infelizmente hoje estão perdidas.</p>
+  <div class="box"><p style="margin:0"><b>Guarde isto:</b> foi no Yoga Sutra que Patañjali organizou os <b>8 passos do Yoga</b>, que você vai conhecer nas próximas páginas.</p></div>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 1 · DEFINIÇÃO E HISTÓRIA</span><span>6</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<!-- 6 OITO PASSOS VISÃO GERAL -->
+<section class="page">
+  <div class="kicker">04 · O caminho</div>
+  <h2>Os 8 passos do Yoga</h2><div class="rule"></div>
+  <p>Segundo Patañjali, o Yoga tem <b>8 passos</b> (em sânscrito, <span class="sk">Ashtanga</span>: “oito membros”). Ao se aprofundar em cada um, a pessoa se aproxima cada vez mais de um estado de <b>paz e tranquilidade interna</b>, reconectando-se com a sua verdadeira natureza.</p>
+  <svg viewBox="0 0 520 560" style="width:92%;display:block;margin:4mm auto 0">
+    <g font-family="Lato">
+    <!-- escada -->
+    <g id="st">
+      <rect x="20"  y="470" width="300" height="56" rx="10" fill="#F5E6CC"/>
+      <rect x="45"  y="408" width="300" height="56" rx="10" fill="#F5E6CC"/>
+      <rect x="70"  y="346" width="300" height="56" rx="10" fill="#EEF3EC"/>
+      <rect x="95"  y="284" width="300" height="56" rx="10" fill="#EEF3EC"/>
+      <rect x="120" y="222" width="300" height="56" rx="10" fill="#dfe9dc"/>
+      <rect x="145" y="160" width="300" height="56" rx="10" fill="#cfdfca"/>
+      <rect x="170" y="98"  width="300" height="56" rx="10" fill="#b8cfb1"/>
+      <rect x="195" y="36"  width="300" height="56" rx="10" fill="#4A6741"/>
+    </g>
+    <g font-size="21" font-family="Playfair" font-weight="700">
+      <text x="40" y="505" fill="#A8833A">1</text><text x="70" y="505" fill="#2C2C2C">Yama</text><text x="300" y="505" font-family="Lato" font-weight="400" font-size="12" fill="#5A5A5A" text-anchor="end">ética com o mundo</text>
+      <text x="65" y="443" fill="#A8833A">2</text><text x="95" y="443" fill="#2C2C2C">Niyama</text><text x="325" y="443" font-family="Lato" font-weight="400" font-size="12" fill="#5A5A5A" text-anchor="end">cuidado consigo</text>
+      <text x="90" y="381" fill="#4A6741">3</text><text x="120" y="381" fill="#2C2C2C">Asana</text><text x="350" y="381" font-family="Lato" font-weight="400" font-size="12" fill="#5A5A5A" text-anchor="end">posturas</text>
+      <text x="115" y="319" fill="#4A6741">4</text><text x="145" y="319" fill="#2C2C2C">Pranayama</text><text x="375" y="319" font-family="Lato" font-weight="400" font-size="12" fill="#5A5A5A" text-anchor="end">respiração</text>
+      <text x="140" y="257" fill="#4A6741">5</text><text x="170" y="257" fill="#2C2C2C">Pratyahara</text><text x="400" y="257" font-family="Lato" font-weight="400" font-size="12" fill="#5A5A5A" text-anchor="end">recolher os sentidos</text>
+      <text x="165" y="195" fill="#4A6741">6</text><text x="195" y="195" fill="#2C2C2C">Dharana</text><text x="425" y="195" font-family="Lato" font-weight="400" font-size="12" fill="#5A5A5A" text-anchor="end">concentração</text>
+      <text x="190" y="133" fill="#4A6741">7</text><text x="220" y="133" fill="#2C2C2C">Dhyana</text><text x="450" y="133" font-family="Lato" font-weight="400" font-size="12" fill="#2C2C2C" text-anchor="end">meditação</text>
+      <text x="215" y="71" fill="#F5E6CC">8</text><text x="245" y="71" fill="#fff">Samadhi</text><text x="475" y="71" font-family="Lato" font-weight="400" font-size="12" fill="#F5E6CC" text-anchor="end">estado mais elevado</text>
+    </g>
+    <g font-size="11" letter-spacing="2" font-weight="700">
+      <text x="20" y="555" fill="#A8833A">PASSOS EXTERNOS: COMO ME RELACIONO E CUIDO DO CORPO</text>
+      <text x="300" y="20" fill="#4A6741" text-anchor="middle">PASSOS INTERNOS: A MENTE SE AQUIETA</text>
+    </g>
+    </g>
+  </svg>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 1 · DEFINIÇÃO E HISTÓRIA</span><span>7</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<!-- 7 CARDS -->
+<section class="page" style="padding-top:16mm">
+  <div class="kicker">04 · Os 8 passos, um a um</div>
+  <div class="steps">
+    <div class="card"><span class="n">1</span><h4>Yama</h4><div class="tr">Valores éticos</div><p>Valores que, adotados na rotina, levam a um estado de consciência virtuoso. Exemplos: não violência (<i>ahimsa</i>), compromisso com a verdade (<i>satya</i>), ética e compaixão.</p><div class="pr">Na prática: ser gentil também consigo mesma(o).</div></div>
+    <div class="card"><span class="n">2</span><h4>Niyama</h4><div class="tr">O que cultivar</div><p>Orienta o que cultivar na relação com o mundo, por meio da purificação e do estudo: contentamento (<i>santosha</i>), autoconhecimento (<i>svadhyaya</i>) e a entrega.</p><div class="pr">Na prática: perceber o que já é bom hoje.</div></div>
+    <div class="card"><span class="n">3</span><h4>Asana</h4><div class="tr">Posturas</div><p>É como o Yoga é mais conhecido no Ocidente. Para Patañjali, as posturas levam a um estado de contemplação: agem no corpo, mas também na mente e na energia do dia.</p><div class="pr">Na prática: suas aulas de posturas do curso.</div></div>
+    <div class="card"><span class="n">4</span><h4>Pranayama</h4><div class="tr">Respiração</div><p>A chave que conecta o corpo à mente. Técnicas de respiração que elevam a energia vital (<i>prana</i>), reduzem a agitação mental e trazem calma e relaxamento profundo.</p><div class="pr">Na prática: as aulas de respiração do curso.</div></div>
+    <div class="card"><span class="n">5</span><h4>Pratyahara</h4><div class="tr">Controle dos sentidos</div><p>Os sentidos estão sempre voltados para fora. Em Pratyahara, a(o) praticante traz a consciência para o seu mundo interior.</p><div class="pr">Na prática: fechar os olhos e sentir o corpo por dentro.</div></div>
+    <div class="card"><span class="n">6</span><h4>Dharana</h4><div class="tr">Concentração</div><p>Estado de concentração mental em que a atenção é levada para um único ponto, preparando a meditação.</p><div class="pr">Na prática: contar as respirações.</div></div>
+    <div class="card"><span class="n">7</span><h4>Dhyana</h4><div class="tr">Meditação</div><p>A(o) praticante tem consciência do ato de contemplar e do objeto de meditação, e consegue manter a mente nele por algum tempo.</p><div class="pr">Na prática: as meditações guiadas do curso.</div></div>
+    <div class="card" style="background:var(--ve);border-color:var(--ve)"><span class="n" style="color:#6d8a65">8</span><h4 style="color:#fff">Samadhi</h4><div class="tr" style="color:var(--do)">Estado mais elevado</div><p style="color:#EEF3EC">O estado mais profundo de meditação, em que a(o) praticante se torna o próprio objeto de contemplação. É o estado mais elevado de um yogi.</p></div>
+  </div>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 1 · DEFINIÇÃO E HISTÓRIA</span><span>8</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<!-- 8 RESUMO -->
+<section class="page">
+  <div class="kicker">05 · Para lembrar</div>
+  <h2>Resumo da aula</h2><div class="rule"></div>
+  <div class="two">
+    <div class="box"><span class="tag t-int">Definição</span><p style="margin:0">Yoga vem do sânscrito <span class="sk">yuj</span>: <b>unir</b>. É a integração de corpo, mente e espírito.</p></div>
+    <div class="box gold"><span class="tag t-ext">História</span><p style="margin:0">Filosofia com <b>mais de 5 mil anos</b>, nascida na Índia, para reconectar a pessoa à sua essência.</p></div>
+    <div class="box gold"><span class="tag t-ext">Patañjali</span><p style="margin:0">Codificador do Yoga Clássico e autor do <b>Yoga Sutra</b>. Referência para todos os estilos de hoje.</p></div>
+    <div class="box"><span class="tag t-int">8 passos</span><p style="margin:0">Yama, Niyama, Asana, Pranayama, Pratyahara, Dharana, Dhyana e Samadhi.</p></div>
+  </div>
+  <div class="quote" style="margin-top:12mm">Cada aula de posturas, de respiração e de meditação deste curso é um degrau desse mesmo caminho.</div>
+  <p>Na <b>Aula 2</b>, você vai conhecer os principais tipos de Yoga e entender qual deles vamos praticar juntos.</p>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 1 · DEFINIÇÃO E HISTÓRIA</span><span>9</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<!-- 9 REFLEXÃO -->
+<section class="page">
+  <div class="kicker">06 · Seu espaço</div>
+  <h2>Para refletir e praticar</h2><div class="rule"></div>
+  <p><b>1.</b> O que a palavra “união” significa para você hoje? O que você gostaria de integrar mais na sua vida?</p>
+  <div class="lines"><div></div><div></div><div></div></div>
+  <p style="margin-top:6mm"><b>2.</b> Dos 8 passos, qual chamou mais a sua atenção? Por quê?</p>
+  <div class="lines"><div></div><div></div><div></div></div>
+  <p style="margin-top:6mm"><b>3.</b> Escolha um pequeno gesto para esta semana (ex.: 3 respirações profundas antes de dormir).</p>
+  <div class="lines"><div></div><div></div></div>
+  <div class="box gold" style="margin-top:9mm">
+    <p style="margin:0"><b>Referências:</b> yogateria.com.br/yoga · yoga.pro.br/quem-foi-patanjali</p>
+  </div>
+  <p style="text-align:center;font-family:'Playfair';font-style:italic;font-size:18pt;color:var(--ve);margin-top:8mm">Namastê ✦</p>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 1 · DEFINIÇÃO E HISTÓRIA</span><span>10</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+</body></html>

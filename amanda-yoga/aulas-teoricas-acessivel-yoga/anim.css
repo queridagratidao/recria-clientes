@@ -1,0 +1,25 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:var(--cr);font-family:'Lato';color:var(--tx)}
+#bg{position:absolute;inset:0}
+.sc{position:absolute;inset:0;padding:110px 150px;opacity:0}
+.k{font-size:24px;letter-spacing:.32em;text-transform:uppercase;color:var(--doe);font-weight:700;margin-bottom:22px}
+h1{font-family:'Playfair';font-weight:700;color:var(--ve);font-size:96px;line-height:1.08}
+h2{font-family:'Playfair';font-weight:700;color:var(--ve);font-size:76px;line-height:1.12;margin-bottom:26px}
+.rule{height:4px;background:var(--do);width:140px;margin:10px 0 44px;transform-origin:left}
+.big{font-size:44px;line-height:1.45;font-weight:300}
+.big b{font-weight:700;color:var(--ve)}
+.sk{font-family:'Playfair';font-style:italic;color:var(--doe)}
+.chip{display:inline-block;font-size:40px;padding:20px 40px;border-radius:60px;background:var(--vc);color:var(--ve);margin:0 22px 22px 0;font-weight:700}
+.chip.g{background:var(--dos);color:var(--doe)}
+.li{font-size:44px;line-height:1.35;margin:0 0 26px;padding-left:60px;position:relative;font-weight:300}
+.li:before{content:'✦';position:absolute;left:0;top:4px;color:var(--do);font-size:30px}
+.li b{font-weight:700;color:var(--ve)}
+.card{background:#fff;border-radius:28px;padding:46px 56px;box-shadow:0 18px 50px rgba(74,103,65,.12)}
+.quote{font-family:'Playfair';font-style:italic;font-size:58px;line-height:1.4;color:var(--ve)}
+.who{font-size:26px;letter-spacing:.2em;color:var(--doe);margin-top:34px;font-weight:700}
+.brand{position:absolute;left:150px;bottom:60px;font-family:'Playfair';font-style:italic;font-size:26px;color:var(--vm)}
+.brand b{font-family:'Lato';font-style:normal;font-size:16px;letter-spacing:.3em;color:var(--doe);margin-left:14px}
+#track{position:absolute;left:150px;right:150px;bottom:110px;display:flex;gap:12px;opacity:0}
+#track div{flex:1;text-align:center;font-size:21px;padding:12px 8px;border-radius:30px;background:#fff;border:1px solid var(--dos);color:var(--vm);font-weight:700;letter-spacing:.04em}
+#track div.on{background:var(--ve);color:#fff}
+#track div.done{color:var(--ve)}

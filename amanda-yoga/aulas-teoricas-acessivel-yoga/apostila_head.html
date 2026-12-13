@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../brand.css">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Lato';color:var(--tx);background:#ddd}
+.page{width:210mm;height:297mm;background:var(--cr);position:relative;overflow:hidden;page-break-after:always;padding:22mm 20mm 20mm}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:'Playfair';color:var(--ve);font-weight:700}
+h2{font-size:27pt;line-height:1.15;margin-bottom:4mm}
+h3{font-size:15pt;margin:5mm 0 2mm}
+p{font-size:11.2pt;line-height:1.65;margin-bottom:3.2mm;color:var(--tx)}
+.kicker{font-size:9pt;letter-spacing:.25em;text-transform:uppercase;color:var(--doe);font-weight:700;margin-bottom:3mm}
+.rule{width:28mm;height:2px;background:var(--do);margin:2mm 0 7mm}
+.foot{position:absolute;bottom:15mm;left:20mm;right:20mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--tx2);letter-spacing:.08em;border-top:1px solid var(--dos);padding-top:3mm}
+.legal{position:absolute;bottom:7mm;left:20mm;right:20mm;font-size:6.8pt;color:#8a8a8a;text-align:center;letter-spacing:.02em}
+.foot b{color:var(--ve);font-family:'Playfair';font-weight:400;font-style:italic;letter-spacing:0;font-size:9pt}
+.box{background:var(--vc);border-radius:4mm;padding:6mm 7mm;margin:5mm 0}
+.gold{background:var(--dos)}
+.quote{font-family:'Playfair';font-style:italic;font-size:15pt;line-height:1.5;color:var(--ve);border-left:3px solid var(--do);padding:2mm 0 2mm 7mm;margin:7mm 0}
+.quote small{display:block;font-family:'Lato';font-style:normal;font-size:9.5pt;color:var(--doe);margin-top:3mm;letter-spacing:.05em}
+.sk{font-family:'Playfair';font-style:italic;color:var(--doe)}
+ul.clean{list-style:none;margin:2mm 0 4mm}
+ul.clean li{font-size:11pt;line-height:1.6;padding-left:6mm;position:relative;margin-bottom:1.8mm}
+ul.clean li:before{content:'✦';position:absolute;left:0;color:var(--do);font-size:8pt;top:1mm}
+/* capa */
+.cover{background:linear-gradient(160deg,#4A6741 0%,#5d7f54 55%,#7A9E72 100%);color:#fff;padding:0}
+.cover .inner{position:absolute;inset:0;padding:26mm 22mm;display:flex;flex-direction:column}
+.cover .brand{font-family:'Playfair';font-style:italic;font-size:15pt;color:var(--dos)}
+.cover .brand b{font-style:normal;font-family:'Lato';font-weight:700;font-size:9pt;letter-spacing:.3em;display:block;color:#fff;margin-top:1mm}
+.cover .num{margin-top:auto;font-size:10pt;letter-spacing:.35em;color:var(--do);font-weight:700}
+.cover h1{color:#fff;font-size:44pt;line-height:1.08;margin:4mm 0 6mm}
+.cover .sub{font-size:13pt;font-weight:300;color:#EEF3EC;max-width:130mm;line-height:1.5}
+.cover .by{margin-top:14mm;font-size:9.5pt;letter-spacing:.12em;color:var(--dos)}
+.cover svg.art{position:absolute;right:-18mm;top:38mm;width:150mm;opacity:.95}
+/* sumário */
+.toc{margin-top:8mm}
+.toc div{display:flex;align-items:baseline;font-size:12.5pt;padding:3.2mm 0;border-bottom:1px dashed var(--dos)}
+.toc span.n{font-family:'Playfair';color:var(--do);font-size:16pt;width:13mm}
+.toc span.t{flex:1}
+.toc span.p{color:var(--tx2);font-size:10pt}
+/* 8 passos */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:5mm}
+.card{background:#fff;border:1px solid var(--dos);border-radius:3.5mm;padding:4.5mm 5mm;position:relative}
+.card .n{position:absolute;top:4mm;right:5mm;font-family:'Playfair';font-size:22pt;color:var(--dos);font-weight:700}
+.card h4{font-family:'Playfair';font-size:14.5pt;color:var(--ve)}
+.card .tr{font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--doe);font-weight:700;margin:1mm 0 2mm}
+.card p{font-size:9.8pt;line-height:1.55;margin:0}
+.card .pr{margin-top:2.5mm;font-size:9.2pt;color:var(--ve);font-style:italic}
+.tag{display:inline-block;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:1mm 3mm;border-radius:10mm;margin-bottom:3mm}
+.t-ext{background:var(--dos);color:var(--doe)}.t-int{background:var(--vc);color:var(--ve)}
+.lines div{border-bottom:1px solid var(--dos);height:10mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+</style></head><body>
+

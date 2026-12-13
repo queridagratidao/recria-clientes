@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../brand.css">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Lato';color:var(--tx);background:#ddd}
+.page{width:210mm;height:297mm;background:var(--cr);position:relative;overflow:hidden;page-break-after:always;padding:22mm 20mm 20mm}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:'Playfair';color:var(--ve);font-weight:700}
+h2{font-size:27pt;line-height:1.15;margin-bottom:4mm}
+h3{font-size:15pt;margin:5mm 0 2mm}
+p{font-size:11.2pt;line-height:1.65;margin-bottom:3.2mm;color:var(--tx)}
+.kicker{font-size:9pt;letter-spacing:.25em;text-transform:uppercase;color:var(--doe);font-weight:700;margin-bottom:3mm}
+.rule{width:28mm;height:2px;background:var(--do);margin:2mm 0 7mm}
+.foot{position:absolute;bottom:15mm;left:20mm;right:20mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--tx2);letter-spacing:.08em;border-top:1px solid var(--dos);padding-top:3mm}
+.legal{position:absolute;bottom:7mm;left:20mm;right:20mm;font-size:6.8pt;color:#8a8a8a;text-align:center;letter-spacing:.02em}
+.foot b{color:var(--ve);font-family:'Playfair';font-weight:400;font-style:italic;letter-spacing:0;font-size:9pt}
+.box{background:var(--vc);border-radius:4mm;padding:6mm 7mm;margin:5mm 0}
+.gold{background:var(--dos)}
+.quote{font-family:'Playfair';font-style:italic;font-size:15pt;line-height:1.5;color:var(--ve);border-left:3px solid var(--do);padding:2mm 0 2mm 7mm;margin:7mm 0}
+.quote small{display:block;font-family:'Lato';font-style:normal;font-size:9.5pt;color:var(--doe);margin-top:3mm;letter-spacing:.05em}
+.sk{font-family:'Playfair';font-style:italic;color:var(--doe)}
+ul.clean{list-style:none;margin:2mm 0 4mm}
+ul.clean li{font-size:11pt;line-height:1.6;padding-left:6mm;position:relative;margin-bottom:1.8mm}
+ul.clean li:before{content:'✦';position:absolute;left:0;color:var(--do);font-size:8pt;top:1mm}
+/* capa */
+.cover{background:linear-gradient(160deg,#4A6741 0%,#5d7f54 55%,#7A9E72 100%);color:#fff;padding:0}
+.cover .inner{position:absolute;inset:0;padding:26mm 22mm;display:flex;flex-direction:column}
+.cover .brand{font-family:'Playfair';font-style:italic;font-size:15pt;color:var(--dos)}
+.cover .brand b{font-style:normal;font-family:'Lato';font-weight:700;font-size:9pt;letter-spacing:.3em;display:block;color:#fff;margin-top:1mm}
+.cover .num{margin-top:auto;font-size:10pt;letter-spacing:.35em;color:var(--do);font-weight:700}
+.cover h1{color:#fff;font-size:44pt;line-height:1.08;margin:4mm 0 6mm}
+.cover .sub{font-size:13pt;font-weight:300;color:#EEF3EC;max-width:130mm;line-height:1.5}
+.cover .by{margin-top:14mm;font-size:9.5pt;letter-spacing:.12em;color:var(--dos)}
+.cover svg.art{position:absolute;right:-18mm;top:38mm;width:150mm;opacity:.95}
+/* sumário */
+.toc{margin-top:8mm}
+.toc div{display:flex;align-items:baseline;font-size:12.5pt;padding:3.2mm 0;border-bottom:1px dashed var(--dos)}
+.toc span.n{font-family:'Playfair';color:var(--do);font-size:16pt;width:13mm}
+.toc span.t{flex:1}
+.toc span.p{color:var(--tx2);font-size:10pt}
+/* 8 passos */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:5mm}
+.card{background:#fff;border:1px solid var(--dos);border-radius:3.5mm;padding:4.5mm 5mm;position:relative}
+.card .n{position:absolute;top:4mm;right:5mm;font-family:'Playfair';font-size:22pt;color:var(--dos);font-weight:700}
+.card h4{font-family:'Playfair';font-size:14.5pt;color:var(--ve)}
+.card .tr{font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--doe);font-weight:700;margin:1mm 0 2mm}
+.card p{font-size:9.8pt;line-height:1.55;margin:0}
+.card .pr{margin-top:2.5mm;font-size:9.2pt;color:var(--ve);font-style:italic}
+.tag{display:inline-block;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:1mm 3mm;border-radius:10mm;margin-bottom:3mm}
+.t-ext{background:var(--dos);color:var(--doe)}.t-int{background:var(--vc);color:var(--ve)}
+.lines div{border-bottom:1px solid var(--dos);height:10mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+</style></head><body>
+
+
+<!-- 1 CAPA -->
+<section class="page cover"><div class="inner">
+  <div class="brand">Querida Gratidão<b>ACESSÍVEL YOGA</b></div>
+  <div class="num">MATERIAL DE APOIO · AULA 2</div>
+  <h1>Tipos de Yoga e<br>qual vamos praticar</h1>
+  <div class="sub">Os cinco grandes caminhos do Yoga, as linhas mais praticadas no Ocidente e as linhas que vamos praticar juntos no curso.</div>
+  <div class="by">Professora e yogini Amanda Moraes</div>
+</div></section>
+
+
+<!-- AUTORA -->
+<section class="page">
+  <div class="kicker">Sua professora</div>
+  <h2>Namastê, eu sou a Amanda Moraes</h2><div class="rule"></div>
+  <div style="display:flex;gap:8mm;align-items:flex-start;margin-top:2mm">
+    <img src="../foto_autora.jpg" style="width:72mm;height:96mm;object-fit:cover;border-radius:5mm;flex:none">
+    <div>
+      <p>Pratico Yoga desde 2015 e ensino essa filosofia milenar desde 2020. Nessa caminhada, já acompanhei mais de 700 alunos no Brasil e na Europa.</p>
+      <p>Ao longo desses anos, percebi que a maioria das pessoas não precisa de horas de prática por dia: precisa de método. Foi assim que nasceu o Acessível Yoga, com práticas a partir de 10 minutos por dia, passo a passo e sem complexidade.</p>
+    </div>
+  </div>
+  <div class="quote" style="margin-top:12mm">Meu propósito é tornar o Yoga acessível, no bolso e no conhecimento, para todo mundo, no Brasil e no mundo. Eu acredito que tudo começa e termina na respiração, e o Yoga vai te acompanhar nesse processo de autoconhecimento e transformação.<br><br>Seja muito bem-vinda, seja muito bem-vindo. Vamos para a nossa aula?</div>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 2 · TIPOS DE YOGA</span><span>2</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+
+<section class="page" >
+
+  <div class="kicker">Boas-vindas</div>
+  <h2>Nesta aula</h2><div class="rule"></div>
+  <p>Este material acompanha a <b>Aula 2</b> do Acessível Yoga. Aqui você encontra os caminhos do Yoga, as principais linhas praticadas hoje e as linhas que seguimos no curso: Hatha e Vinyasa.</p>
+  <div class="toc">
+    <div><span class="n">01</span><span class="t">Vários caminhos, um só objetivo</span><span class="p">p. 4</span></div>
+    <div><span class="n">02</span><span class="t">Os 5 caminhos do Yoga</span><span class="p">p. 5</span></div>
+    <div><span class="n">03</span><span class="t">O Yoga no Ocidente</span><span class="p">p. 6</span></div>
+    <div><span class="n">04</span><span class="t">As linhas mais praticadas</span><span class="p">p. 7</span></div>
+    <div><span class="n">05</span><span class="t">Qual Yoga vamos praticar</span><span class="p">p. 8</span></div>
+    <div><span class="n">06</span><span class="t">Resumo e reflexão</span><span class="p">p. 9</span></div>
+  </div>
+  <div class="box gold" style="margin-top:12mm"><p style="margin:0"><b>Dica:</b> não existe um tipo de Yoga “melhor”. Existe o que combina com você e com o seu momento.</p></div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 2 · TIPOS DE YOGA</span><span>3</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">01 · Os caminhos</div>
+  <h2>Vários caminhos, um só objetivo</h2><div class="rule"></div>
+  <p>Existem vários caminhos no Yoga, e todos levam ao mesmo objetivo: a <b>união e a integração do corpo com a mente</b>.</p>
+  <p>Esses caminhos não competem entre si. Eles se <b>completam</b>, para trazer os benefícios dessa filosofia da forma mais completa possível.</p>
+  <svg viewBox="0 0 520 300" style="width:100%;margin:8mm 0 0">
+    <g font-family="Playfair" font-weight="700" font-size="17" text-anchor="middle">
+      <circle cx="260" cy="150" r="58" fill="#4A6741"/><text x="260" y="146" fill="#fff">União</text><text x="260" y="167" font-family="Lato" font-weight="400" font-size="11" fill="#F5E6CC">corpo e mente</text>
+      <g stroke="#C8A96E" stroke-width="2" stroke-dasharray="3 5"><line x1="260" y1="92" x2="260" y2="58"/><line x1="315" y1="132" x2="400" y2="105"/><line x1="296" y1="196" x2="350" y2="245"/><line x1="224" y1="196" x2="170" y2="245"/><line x1="205" y1="132" x2="120" y2="105"/></g>
+      <circle cx="260" cy="38" r="30" fill="#EEF3EC"/><text x="260" y="44" fill="#4A6741" font-size="14">Hatha</text>
+      <circle cx="425" cy="98" r="30" fill="#F5E6CC"/><text x="425" y="104" fill="#A8833A" font-size="14">Karma</text>
+      <circle cx="365" cy="262" r="30" fill="#EEF3EC"/><text x="365" y="268" fill="#4A6741" font-size="14">Bhakti</text>
+      <circle cx="155" cy="262" r="30" fill="#F5E6CC"/><text x="155" y="268" fill="#A8833A" font-size="14">Jnana</text>
+      <circle cx="95" cy="98" r="30" fill="#EEF3EC"/><text x="95" y="104" fill="#4A6741" font-size="14">Raja</text>
+    </g>
+  </svg>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 2 · TIPOS DE YOGA</span><span>4</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" style="padding-top:18mm">
+
+  <div class="kicker">02 · Os 5 caminhos</div>
+  <h2>Os 5 caminhos do Yoga</h2><div class="rule"></div>
+  <div class="steps" style="grid-template-columns:1fr">
+    <div class="card"><span class="n">1</span><h4>Hatha Yoga</h4><div class="tr">O caminho das posturas</div><p>O caminho mais clássico das posturas físicas, os asanas. Seu propósito é purificar e preparar o corpo para chegar ao estado de meditação.</p></div>
+    <div class="card"><span class="n">2</span><h4>Karma Yoga</h4><div class="tr">O caminho do serviço</div><p>Colocar-se a serviço de tudo e de todos que precisam, sem esperar nada em troca. É ser como a natureza, que oferece tudo o que tem e está sempre disponível.</p></div>
+    <div class="card"><span class="n">3</span><h4>Bhakti Yoga</h4><div class="tr">O caminho da devoção</div><p>Um estado de entrega total e de amor puro, que permite enxergar o divino em tudo e em todos.</p></div>
+    <div class="card"><span class="n">4</span><h4>Jnana Yoga <span style="font-size:10pt;color:var(--tx2)">(ou Gyana)</span></h4><div class="tr">O caminho do conhecimento</div><p>Investigar a própria natureza e perceber que nada nos separa do divino: todos nós também somos divinos.</p></div>
+    <div class="card" style="background:var(--ve);border-color:var(--ve)"><span class="n" style="color:#6d8a65">5</span><h4 style="color:#fff">Raja Yoga</h4><div class="tr" style="color:var(--do)">O caminho da mente</div><p style="color:#EEF3EC">Considerado o caminho mais elevado: conhecer a realidade, a harmonia total e o domínio da mente. Podemos dizer que é o caminho da iluminação.</p></div>
+  </div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 2 · TIPOS DE YOGA</span><span>5</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">03 · Hoje</div>
+  <h2>O Yoga no Ocidente</h2><div class="rule"></div>
+  <p>Aqui no Ocidente, o Yoga ficou conhecido principalmente pela <b>prática física</b>, os asanas. Existem várias linhagens que trabalham essas posturas de formas diferentes, mas que, no fim, trazem os <b>mesmos benefícios</b>.</p>
+  <div class="quote">As linhas mudam o ritmo, o foco e o jeito de praticar. O destino é o mesmo: corpo e mente em união.</div>
+  <h3>O que muda de uma linha para outra</h3>
+  <ul class="clean">
+    <li><b>Ritmo:</b> mais calmo e sustentado, ou mais dinâmico e fluido</li>
+    <li><b>Foco:</b> respiração, força, flexibilidade ou alinhamento</li>
+    <li><b>Recursos:</b> só o tapete, ou apoios como blocos, cintos e cordas</li>
+  </ul>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 2 · TIPOS DE YOGA</span><span>6</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">04 · As linhas</div>
+  <h2>As linhas mais praticadas</h2><div class="rule"></div>
+  <div class="steps">
+    <div class="card"><h4>Hatha Yoga</h4><div class="tr">Clássico · ideal para começar</div><p>Combina respiração e posturas que ajudam no condicionamento físico, na flexibilidade e no fortalecimento. É o mais difundido no Ocidente.</p></div>
+    <div class="card"><h4>Ashtanga Yoga</h4><div class="tr">Ritmo acelerado</div><p>Sequências de posturas e respiração em ritmo mais intenso. O objetivo é ativar o fogo interno, ajudando a purificar e desintoxicar o corpo.</p></div>
+    <div class="card"><h4>Vinyasa Yoga</h4><div class="tr">Fluxo dinâmico</div><p>Sequências de posturas em fluxo contínuo, sempre acompanhando a respiração. Um estilo mais dinâmico.</p></div>
+    <div class="card"><h4>Iyengar Yoga</h4><div class="tr">Foco no alinhamento</div><p>Prioriza o alinhamento correto e usa apoios, como blocos, elásticos, cintos e cordas, para adaptar a prática aos limites de cada pessoa.</p></div>
+  </div>
+  <div class="box gold" style="margin-top:7mm"><p style="margin:0"><b>O mais importante:</b> sentir-se à vontade para começar e encontrar a linha que combina com o seu ritmo. Todas trazem benefícios, desde que você mantenha a regularidade.</p></div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 2 · TIPOS DE YOGA</span><span>7</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">05 · No Acessível Yoga</div>
+  <h2>Qual Yoga vamos praticar?</h2><div class="rule"></div>
+  <div style="background:var(--ve);border-radius:5mm;padding:14mm 12mm;text-align:center;margin:6mm 0 8mm">
+    <div style="font-family:Playfair;font-size:34pt;color:#fff;font-weight:700">Hatha Yoga <span style="color:var(--do);font-weight:400">&amp;</span> Vinyasa Yoga</div>
+    <div style="color:var(--dos);font-size:12pt;letter-spacing:.2em;margin-top:3mm">A BASE CLÁSSICA, COM MOVIMENTO E FLUIDEZ</div>
+  </div>
+  <p>No Acessível Yoga, praticamos duas linhas: o <b>Hatha Yoga</b> e o <b>Vinyasa Yoga</b>. Juntas, formam uma base clássica que une <b>posturas, respiração e meditação</b>, perfeita para quem está começando e quer praticar no seu ritmo, a partir de 10 minutos por dia.</p>
+  <div class="two" style="margin-top:6mm">
+    <div class="box" style="margin:0"><p style="margin:0">✦ Posturas (asanas)</p><p style="margin:0">✦ Respiração (pranayama)</p></div>
+    <div class="box gold" style="margin:0"><p style="margin:0">✦ Meditação e relaxamento</p><p style="margin:0">✦ A partir de 10 minutos por dia</p></div>
+  </div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 2 · TIPOS DE YOGA</span><span>8</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">06 · Para lembrar</div>
+  <h2>Resumo e reflexão</h2><div class="rule"></div>
+  <div class="two">
+    <div class="box"><span class="tag t-int">5 caminhos</span><p style="margin:0">Hatha, Karma, Bhakti, Jnana e Raja: caminhos diferentes para a mesma união.</p></div>
+    <div class="box gold"><span class="tag t-ext">4 linhas</span><p style="margin:0">Hatha, Ashtanga, Vinyasa e Iyengar: as mais praticadas no Ocidente.</p></div>
+  </div>
+  <p style="margin-top:8mm"><b>1.</b> Qual dos 5 caminhos mais conversa com o seu momento de vida? Por quê?</p>
+  <div class="lines"><div></div><div></div><div></div></div>
+  <p style="margin-top:6mm"><b>2.</b> Que ritmo de prática você imagina para a sua rotina?</p>
+  <div class="lines"><div></div><div></div></div>
+  <p style="margin-top:8mm">Na <b>Aula 3</b>, você vai ver como é uma aula de Yoga e quais são os seus benefícios.</p>
+  <p style="text-align:center;font-family:'Playfair';font-style:italic;font-size:18pt;color:var(--ve);margin-top:6mm">Namastê ✦</p>
+  <p style="font-size:8.5pt;color:var(--tx2);text-align:center">Referência: yogateria.com.br/yoga</p>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 2 · TIPOS DE YOGA</span><span>9</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+</body></html>

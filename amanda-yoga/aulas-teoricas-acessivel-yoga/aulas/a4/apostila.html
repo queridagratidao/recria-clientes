@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../brand.css">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Lato';color:var(--tx);background:#ddd}
+.page{width:210mm;height:297mm;background:var(--cr);position:relative;overflow:hidden;page-break-after:always;padding:22mm 20mm 20mm}
+.page:last-child{page-break-after:auto}
+h1,h2,h3{font-family:'Playfair';color:var(--ve);font-weight:700}
+h2{font-size:27pt;line-height:1.15;margin-bottom:4mm}
+h3{font-size:15pt;margin:5mm 0 2mm}
+p{font-size:11.2pt;line-height:1.65;margin-bottom:3.2mm;color:var(--tx)}
+.kicker{font-size:9pt;letter-spacing:.25em;text-transform:uppercase;color:var(--doe);font-weight:700;margin-bottom:3mm}
+.rule{width:28mm;height:2px;background:var(--do);margin:2mm 0 7mm}
+.foot{position:absolute;bottom:15mm;left:20mm;right:20mm;display:flex;justify-content:space-between;font-size:8pt;color:var(--tx2);letter-spacing:.08em;border-top:1px solid var(--dos);padding-top:3mm}
+.legal{position:absolute;bottom:7mm;left:20mm;right:20mm;font-size:6.8pt;color:#8a8a8a;text-align:center;letter-spacing:.02em}
+.foot b{color:var(--ve);font-family:'Playfair';font-weight:400;font-style:italic;letter-spacing:0;font-size:9pt}
+.box{background:var(--vc);border-radius:4mm;padding:6mm 7mm;margin:5mm 0}
+.gold{background:var(--dos)}
+.quote{font-family:'Playfair';font-style:italic;font-size:15pt;line-height:1.5;color:var(--ve);border-left:3px solid var(--do);padding:2mm 0 2mm 7mm;margin:7mm 0}
+.quote small{display:block;font-family:'Lato';font-style:normal;font-size:9.5pt;color:var(--doe);margin-top:3mm;letter-spacing:.05em}
+.sk{font-family:'Playfair';font-style:italic;color:var(--doe)}
+ul.clean{list-style:none;margin:2mm 0 4mm}
+ul.clean li{font-size:11pt;line-height:1.6;padding-left:6mm;position:relative;margin-bottom:1.8mm}
+ul.clean li:before{content:'✦';position:absolute;left:0;color:var(--do);font-size:8pt;top:1mm}
+/* capa */
+.cover{background:linear-gradient(160deg,#4A6741 0%,#5d7f54 55%,#7A9E72 100%);color:#fff;padding:0}
+.cover .inner{position:absolute;inset:0;padding:26mm 22mm;display:flex;flex-direction:column}
+.cover .brand{font-family:'Playfair';font-style:italic;font-size:15pt;color:var(--dos)}
+.cover .brand b{font-style:normal;font-family:'Lato';font-weight:700;font-size:9pt;letter-spacing:.3em;display:block;color:#fff;margin-top:1mm}
+.cover .num{margin-top:auto;font-size:10pt;letter-spacing:.35em;color:var(--do);font-weight:700}
+.cover h1{color:#fff;font-size:44pt;line-height:1.08;margin:4mm 0 6mm}
+.cover .sub{font-size:13pt;font-weight:300;color:#EEF3EC;max-width:130mm;line-height:1.5}
+.cover .by{margin-top:14mm;font-size:9.5pt;letter-spacing:.12em;color:var(--dos)}
+.cover svg.art{position:absolute;right:-18mm;top:38mm;width:150mm;opacity:.95}
+/* sumário */
+.toc{margin-top:8mm}
+.toc div{display:flex;align-items:baseline;font-size:12.5pt;padding:3.2mm 0;border-bottom:1px dashed var(--dos)}
+.toc span.n{font-family:'Playfair';color:var(--do);font-size:16pt;width:13mm}
+.toc span.t{flex:1}
+.toc span.p{color:var(--tx2);font-size:10pt}
+/* 8 passos */
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:4mm;margin-top:5mm}
+.card{background:#fff;border:1px solid var(--dos);border-radius:3.5mm;padding:4.5mm 5mm;position:relative}
+.card .n{position:absolute;top:4mm;right:5mm;font-family:'Playfair';font-size:22pt;color:var(--dos);font-weight:700}
+.card h4{font-family:'Playfair';font-size:14.5pt;color:var(--ve)}
+.card .tr{font-size:8.5pt;letter-spacing:.14em;text-transform:uppercase;color:var(--doe);font-weight:700;margin:1mm 0 2mm}
+.card p{font-size:9.8pt;line-height:1.55;margin:0}
+.card .pr{margin-top:2.5mm;font-size:9.2pt;color:var(--ve);font-style:italic}
+.tag{display:inline-block;font-size:8pt;letter-spacing:.12em;text-transform:uppercase;font-weight:700;padding:1mm 3mm;border-radius:10mm;margin-bottom:3mm}
+.t-ext{background:var(--dos);color:var(--doe)}.t-int{background:var(--vc);color:var(--ve)}
+.lines div{border-bottom:1px solid var(--dos);height:10mm}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:6mm}
+</style></head><body>
+
+
+<!-- 1 CAPA -->
+<section class="page cover"><div class="inner">
+  <div class="brand">Querida Gratidão<b>ACESSÍVEL YOGA</b></div>
+  <div class="num">MATERIAL DE APOIO · AULA 4</div>
+  <h1>Pranayamas<br>e asanas</h1>
+  <div class="sub">A respiração que expande a energia vital e as posturas firmes e confortáveis: os dois pilares da prática.</div>
+  <div class="by">Professora e yogini Amanda Moraes</div>
+</div></section>
+
+
+<!-- AUTORA -->
+<section class="page">
+  <div class="kicker">Sua professora</div>
+  <h2>Namastê, eu sou a Amanda Moraes</h2><div class="rule"></div>
+  <div style="display:flex;gap:8mm;align-items:flex-start;margin-top:2mm">
+    <img src="../foto_autora.jpg" style="width:72mm;height:96mm;object-fit:cover;border-radius:5mm;flex:none">
+    <div>
+      <p>Pratico Yoga desde 2015 e ensino essa filosofia milenar desde 2020. Nessa caminhada, já acompanhei mais de 700 alunos no Brasil e na Europa.</p>
+      <p>Ao longo desses anos, percebi que a maioria das pessoas não precisa de horas de prática por dia: precisa de método. Foi assim que nasceu o Acessível Yoga, com práticas a partir de 10 minutos por dia, passo a passo e sem complexidade.</p>
+    </div>
+  </div>
+  <div class="quote" style="margin-top:12mm">Meu propósito é tornar o Yoga acessível, no bolso e no conhecimento, para todo mundo, no Brasil e no mundo. Eu acredito que tudo começa e termina na respiração, e o Yoga vai te acompanhar nesse processo de autoconhecimento e transformação.<br><br>Seja muito bem-vinda, seja muito bem-vindo. Vamos para a nossa aula?</div>
+  <div class="foot"><b>Acessível Yoga</b><span>AULA 4 · PRANAYAMAS E ASANAS</span><span>2</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+
+<section class="page" >
+
+  <div class="kicker">Boas-vindas</div>
+  <h2>Nesta aula</h2><div class="rule"></div>
+  <p>Este material acompanha a <b>Aula 4</b> do Acessível Yoga. Vamos entender o que são os pranayamas e os asanas, e por que eles caminham juntos.</p>
+  <div class="toc">
+    <div><span class="n">01</span><span class="t">Prana e pranayama</span><span class="p">p. 4</span></div>
+    <div><span class="n">02</span><span class="t">Respiração e mente</span><span class="p">p. 5</span></div>
+    <div><span class="n">03</span><span class="t">O que é asana</span><span class="p">p. 6</span></div>
+    <div><span class="n">04</span><span class="t">Firme e confortável</span><span class="p">p. 7</span></div>
+    <div><span class="n">05</span><span class="t">Benefícios e resumo</span><span class="p">p. 8</span></div>
+  </div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 4 · PRANAYAMAS E ASANAS</span><span>3</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">01 · Pranayama</div>
+  <h2>Prana e pranayama</h2><div class="rule"></div>
+  <p>O pranayama é o <b>quarto dos 8 passos</b> do Yoga descritos por Patañjali no Yoga Sutra.</p>
+  <div class="two" style="margin:7mm 0">
+    <div class="box" style="margin:0;text-align:center"><div style="font-family:Playfair;font-size:30pt;color:var(--ve);font-weight:700">Prana</div><p style="margin:0">a energia vital, presente em todo ser vivo</p></div>
+    <div class="box gold" style="margin:0;text-align:center"><div style="font-family:Playfair;font-size:30pt;color:var(--doe);font-weight:700">Ayama</div><p style="margin:0">expansão</p></div>
+  </div>
+  <div style="background:var(--ve);border-radius:5mm;padding:9mm;text-align:center">
+    <div style="font-family:Playfair;font-size:22pt;color:#fff">Pranayama = <i style="color:var(--do)">expansão da energia vital</i></div>
+    <div style="color:var(--dos);font-size:11pt;margin-top:3mm">através de movimentos respiratórios conscientes</div>
+  </div>
+  <p style="margin-top:7mm">É o conhecimento e o controle do prana por meio da respiração. A ciência ocidental ainda busca entender e mapear essa energia tão sutil.</p>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 4 · PRANAYAMAS E ASANAS</span><span>4</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">02 · Respiração e mente</div>
+  <h2>Respiração e mente andam juntas</h2><div class="rule"></div>
+  <div class="two" style="margin-bottom:6mm">
+    <div class="box gold" style="margin:0"><p style="margin:0"><b>Respiração acelerada</b><br>→ mente acelerada</p></div>
+    <div class="box" style="margin:0"><p style="margin:0"><b>Respiração calma</b><br>→ mente calma</p></div>
+  </div>
+  <p>Observar a <b>inspiração</b>, a <b>expiração</b> e a <b>pausa</b> entre elas pode transformar o nosso estado por completo.</p>
+  <svg viewBox="0 0 520 120" style="width:100%;margin:4mm 0 6mm">
+    <path d="M10 90 C 80 10, 150 10, 200 40 L 260 40 C 320 70, 400 110, 510 90" fill="none" stroke="#4A6741" stroke-width="3"/>
+    <g font-family="Lato" font-size="13" text-anchor="middle"><text x="100" y="15" fill="#4A6741" font-weight="700">inspiração</text><text x="230" y="30" fill="#A8833A" font-weight="700">pausa</text><text x="400" y="120" fill="#4A6741" font-weight="700">expiração</text></g>
+  </svg>
+  <h3>Para que serve</h3>
+  <ul class="clean">
+    <li><b>No Yoga clássico:</b> prepara para recolher os sentidos (pratyahara) e voltar a atenção para dentro.</li>
+    <li><b>No Hatha Yoga:</b> amplia a energia vital e limpa os canais de energia do corpo, as <i>nadis</i>.</li>
+  </ul>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 4 · PRANAYAMAS E ASANAS</span><span>5</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">03 · Asana</div>
+  <h2>O que é asana</h2><div class="rule"></div>
+  <p><b>Asana</b> é uma palavra do sânscrito que significa <span class="sk">“assento”</span>. São as posturas do Yoga, e são o <b>terceiro dos 8 passos</b> de Patañjali.</p>
+  <h3>Alguns exemplos</h3>
+  <div class="steps" style="grid-template-columns:1fr 1fr 1fr">
+    <div class="card"><h4>Padmasana</h4><div class="tr">Lótus</div><p>Postura sentada clássica de meditação.</p></div>
+    <div class="card"><h4>Vajrasana</h4><div class="tr">Diamante</div><p>Sentada sobre os calcanhares.</p></div>
+    <div class="card"><h4>Shavasana</h4><div class="tr">Relaxamento</div><p>Deitada, em repouso total.</p></div>
+  </div>
+  <div class="box" style="margin-top:8mm"><p style="margin:0">Durante as posturas, a respiração é <b>tranquila e ritmada</b>, pelo nariz, levando o ar até o abdômen. Respiração e movimento caminham juntos.</p></div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 4 · PRANAYAMAS E ASANAS</span><span>6</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">04 · A regra de ouro</div>
+  <h2>Firme e confortável</h2><div class="rule"></div>
+  <div class="quote">Patañjali descreve o asana como uma postura firme e confortável.</div>
+  <ul class="clean">
+    <li>A postura <b>não deve causar desconforto</b>.</li>
+    <li>Percebeu tensão? <b>Relaxe conscientemente</b> aquela região.</li>
+    <li>Sentir-se <b>estável e confortável</b> é sinal de um asana bem feito.</li>
+    <li>Corpo e mente trabalham juntos em cada postura.</li>
+  </ul>
+  <div class="box gold" style="margin-top:8mm"><p style="margin:0"><b>Além dos opostos:</b> para o Hatha Yoga, quando aprendemos a conduzir o próprio corpo, fica mais fácil lidar com os opostos da vida, como o calor e o frio, a alegria e a tristeza.</p></div>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 4 · PRANAYAMAS E ASANAS</span><span>7</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+<section class="page" >
+
+  <div class="kicker">05 · Para lembrar</div>
+  <h2>Benefícios e resumo</h2><div class="rule"></div>
+  <h3>Benefícios dos asanas</h3>
+  <ul class="clean">
+    <li>Musculatura mais flexível</li><li>Ossos e tendões mais resistentes</li><li>Massagem nos órgãos e mais equilíbrio no corpo</li><li>Segundo a tradição do Yoga, melhor fluxo do prana pelas <i>nadis</i></li>
+  </ul>
+  <div class="two" style="margin-top:6mm">
+    <div class="box" style="margin:0"><span class="tag t-int">Pranayama</span><p style="margin:0">Expandir a energia vital pela respiração consciente.</p></div>
+    <div class="box gold" style="margin:0"><span class="tag t-ext">Asana</span><p style="margin:0">Postura firme e confortável, com respiração tranquila.</p></div>
+  </div>
+  <p style="margin-top:7mm"><b>Para praticar hoje:</b> sente-se confortável, feche os olhos e faça 5 respirações lentas, percebendo a pausa entre inspirar e expirar.</p>
+  <p>Na <b>Aula 5</b>, vamos falar sobre meditação e Yoga Nidra.</p>
+  <p style="text-align:center;font-family:'Playfair';font-style:italic;font-size:18pt;color:var(--ve);margin-top:5mm">Namastê ✦</p>
+  <p style="font-size:8pt;color:var(--tx2);text-align:center">Referências: Patañjali, Yoga Sutra II.29 e II.46 · Feuerstein, G. The Shambhala Guide to Yoga (1996) · Kupfer, P. Haṭhayoga Pradīpikā (yoga.pro.br)</p>
+
+<div class="foot"><b>Acessível Yoga</b><span>AULA 4 · PRANAYAMAS E ASANAS</span><span>8</span></div>
+<div class="legal">Material de uso pessoal e exclusivo de alunos do Acessível Yoga. Proibida a reprodução, o compartilhamento e a comercialização. · Instagram @queridagratidaoyoga</div>
+</section>
+
+</body></html>
