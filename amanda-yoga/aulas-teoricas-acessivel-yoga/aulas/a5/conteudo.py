@@ -7,13 +7,13 @@ P = []
 P.append(('''
   <div class="kicker">Boas-vindas</div>
   <h2>Nesta aula</h2><div class="rule"></div>
-  <p>Este material acompanha a <b>Aula 5</b> do Acessível Yoga, que fecha a parte teórica do curso.</p>
+  <p>Este material acompanha a <b>Aula 5</b> do Acessível Yoga. Com ela, você já tem a base teórica para começar as aulas práticas.</p>
   <div class="toc">
     <div><span class="n">01</span><span class="t">O que é meditação</span><span class="p">p. 4</span></div>
     <div><span class="n">02</span><span class="t">Como meditar</span><span class="p">p. 5</span></div>
     <div><span class="n">03</span><span class="t">Yoga Nidra, o sono yóguico</span><span class="p">p. 6</span></div>
     <div><span class="n">04</span><span class="t">Meditação × Yoga Nidra</span><span class="p">p. 7</span></div>
-    <div><span class="n">05</span><span class="t">Fechando a teoria</span><span class="p">p. 8</span></div>
+    <div><span class="n">05</span><span class="t">Próximo passo</span><span class="p">p. 8</span></div>
   </div>
 ''', ''))
 P.append(('''
@@ -69,9 +69,9 @@ P.append(('''
   </div>
 ''', ''))
 P.append(('''
-  <div class="kicker">05 · Fechando a teoria</div>
-  <h2>Agora é hora de praticar</h2><div class="rule"></div>
-  <p>Com esta aula, você conclui a parte teórica do Acessível Yoga. Você já sabe:</p>
+  <div class="kicker">05 · Próximo passo</div>
+  <h2>Pronta, pronto para praticar</h2><div class="rule"></div>
+  <p>Até aqui, você já conhece:</p>
   <ul class="clean">
     <li>o que é o Yoga e de onde ele vem;</li>
     <li>os tipos de Yoga e as linhas que praticamos;</li>
@@ -79,6 +79,7 @@ P.append(('''
     <li>o que são pranayamas e asanas;</li>
     <li>o que são a meditação e o Yoga Nidra.</li>
   </ul>
+  <p>Teremos outras aulas teóricas ao longo do curso, mas com o que você já aprendeu, você está preparada e preparado para começar as <b>aulas práticas</b>. Desejo uma ótima prática! Deixe suas dúvidas nos comentários.</p>
   <p style="margin-top:6mm"><b>Minha intenção para a prática:</b></p><div class="lines"><div></div><div></div></div>
   <p style="text-align:center;font-family:'Playfair';font-style:italic;font-size:20pt;color:var(--ve);margin-top:10mm">Namastê ✦</p>
   <p style="font-size:8pt;color:var(--tx2);text-align:center">Referências: Desai, K. Yoga Nidra: A Arte do Sono Transformacional (2017) · Menezes, C. B.; Dell'Aglio, D. D. Os efeitos da meditação à luz da investigação científica em Psicologia. Psicol. cienc. prof., 2009</p>

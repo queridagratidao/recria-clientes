@@ -45,7 +45,7 @@ P.append(('''
   <h3>Para que serve</h3>
   <ul class="clean">
     <li><b>No Yoga clássico:</b> prepara para recolher os sentidos (pratyahara) e voltar a atenção para dentro.</li>
-    <li><b>No Hatha Yoga:</b> amplia a energia vital e limpa os canais de energia do corpo, as <i>nadis</i>.</li>
+    <li><b>No Hatha e no Vinyasa Yoga:</b> ampliam a energia vital e limpa os canais de energia do corpo, as <i>nadis</i>.</li>
   </ul>
 ''', ''))
 P.append(('''
@@ -70,7 +70,7 @@ P.append(('''
     <li>Sentir-se <b>estável e confortável</b> é sinal de um asana bem feito.</li>
     <li>Corpo e mente trabalham juntos em cada postura.</li>
   </ul>
-  <div class="box gold" style="margin-top:8mm"><p style="margin:0"><b>Além dos opostos:</b> para o Hatha Yoga, quando aprendemos a conduzir o próprio corpo, fica mais fácil lidar com os opostos da vida, como o calor e o frio, a alegria e a tristeza.</p></div>
+  <div class="box gold" style="margin-top:8mm"><p style="margin:0"><b>Além dos opostos:</b> para o Hatha e o Vinyasa Yoga, quando aprendemos a conduzir o próprio corpo, fica mais fácil lidar com os opostos da vida, como o calor e o frio, a alegria e a tristeza.</p></div>
 ''', ''))
 P.append(('''
   <div class="kicker">05 · Para lembrar</div>

@@ -41,7 +41,7 @@ P.append(('''
 P.append(('''
   <div class="kicker">03 · A aula</div>
   <h2>Como é dividida a aula</h2><div class="rule"></div>
-  <p>Uma aula de Hatha Yoga acontece em <b>três momentos</b>, que preparam o corpo e a mente um passo de cada vez:</p>
+  <p>Uma aula de Hatha Yoga e de Vinyasa Yoga acontece em <b>três momentos</b>, que preparam o corpo e a mente um passo de cada vez:</p>
   <svg viewBox="0 0 520 210" style="width:100%;margin:8mm 0">
     <g font-family="Lato" text-anchor="middle">
       <rect x="10" y="20" width="150" height="150" rx="75" fill="#EEF3EC"/><text x="85" y="88" font-family="Playfair" font-weight="700" font-size="20" fill="#4A6741">Pranayama</text><text x="85" y="112" font-size="12" fill="#5A5A5A">respiração</text>
