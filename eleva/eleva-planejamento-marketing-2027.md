@@ -95,8 +95,16 @@ Tripé com ring light e celular nesse ângulo, tanto para gravar vídeo e B-roll
 
 **Exemplos de vídeo:**
 
+Os exemplos abaixo são de outros nichos e em mais de um idioma. A ideia não é copiar o nicho, e sim mostrar o formato e a estratégia por trás de cada vídeo, que funciona independentemente do assunto. Em todos eles, o vídeo abre com um gancho forte logo nos primeiros segundos, que prende quem está assistindo, e os melhores exemplos ainda desenvolvem o raciocínio na legenda, terminando com uma chamada para ação, pedindo para seguir, comentar, compartilhar, se inscrever ou comprar.
+
 - Vídeo simples do dia a dia, para gravar sozinho e se conectar com quem acompanha: [ver exemplo](https://www.instagram.com/reel/DggUCrbhRNm/)
 - Vídeo B-roll, só aparecendo ele com a tag gravada: [ver exemplo](https://www.instagram.com/share/BCJVtK27Fa)
+- Outro exemplo de B-roll: [ver exemplo](https://www.instagram.com/share/EKInVyov0)
+- Vídeo apenas com música de fundo: [ver exemplo](https://www.instagram.com/share/EJuI-QS3P)
+- Vídeo com áudio de terceiro e música: [ver exemplo](https://www.instagram.com/share/FWHfCVWyz)
+- Vídeo mais próximo da postura profissional dele: [ver exemplo](https://www.instagram.com/share/D7zQobFKM)
+- Vídeo só com música: [ver exemplo](https://www.instagram.com/share/H0Twg60LQ)
+- Exemplo da própria Agência Recria, que já trouxe reunião de pessoas interessadas em consultoria de marketing e negócio: [ver exemplo](https://www.instagram.com/share/GtnQUb1Tr)
 
 **Esquema do dia a dia:**
 
