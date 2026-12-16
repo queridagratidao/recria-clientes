@@ -25,7 +25,7 @@ Já programados para esta semana, quarta e quinta (16 e 17 de dezembro):
 
 Vamos acompanhar o resultado desses disparos.
 
-Os vídeos editados estão sendo salvos no drive dele, organizados por pasta: [ver pasta no Drive](https://drive.google.com/drive/folders/15G8993rH6FFK8MLy7YjoK6wRKYF_iIyO?usp=drive_link)
+Os vídeos da captação que ocorreu no dia 04/12, no Eleva Hub de Negócios, no novo escritório da Eleva, estão sendo editados e salvos na pasta abaixo, dentro do drive dele: [ver pasta no Drive](https://drive.google.com/drive/folders/15G8993rH6FFK8MLy7YjoK6wRKYF_iIyO?usp=drive_link)
 
 ![Pastas de vídeos editados no Drive](assets/drive-videos-editados.png)
 
