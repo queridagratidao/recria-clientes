@@ -42,9 +42,11 @@ O cadastro pelo canal WhatsApp provavelmente veio logo após o disparo da semana
 
 A regravação só será possível depois das festas de final de ano. Fica postergada para janeiro, possivelmente na semana do dia 4 ou na semana do dia 11. Nessa oportunidade, aproveitamos para gravar o Beto, captar conteúdos da Strategia e já preparar material para o restante do ano e para a inauguração do escritório, prevista para o final do mês.
 
+Pedido: como está a agenda da equipe a partir do dia 4 de janeiro, para a Agência Recria já se organizar também com a Strategia e gravar todo mundo de uma vez só.
+
 ## 7. Sobre o Youze
 
-Giuliano perguntou se ainda faz sentido manter o Youze. Resposta: depende. Quando rodamos a automação como campanha de engajamento, a pessoa vem pelo perfil, gosta do conteúdo, comenta uma palavra específica e é direcionada para o direct com um link de venda, levando a algum outro lugar. Isso faz com que uma campanha de engajamento, que a Meta cobra bem mais barato, se torne também uma campanha de venda. Se ele não quiser mais manter essas palavras de automação na descrição dos vídeos, podemos pausar a automação, que custa R$ 50 por mês hoje, sendo a mais barata do mercado. Nesse caso, a pessoa passa a depender sempre de clicar no link da bio. Fica a critério dele. A Nextags aparentemente também faz esse papel de automação, então é possível configurar por lá e, depois, pausar o Youze.
+Giuliano perguntou se ainda faz sentido manter o Youze. Resposta: depende. Quando rodamos a automação como campanha de engajamento, a pessoa vem pelo perfil, gosta do conteúdo, comenta uma palavra específica e é direcionada para o direct com um link de venda, levando a algum outro lugar. Isso faz com que uma campanha de engajamento, que a Meta cobra bem mais barato, se torne também uma campanha de venda. Se ele não quiser mais manter essas palavras de automação na descrição dos vídeos, podemos pausar a automação, que custa R$ 50 por mês hoje, sendo a mais barata do mercado. Nesse caso, a pessoa passa a depender sempre de clicar no link da bio. Fica a critério dele. A Nextags aparentemente também faz esse papel de automação, então é possível configurar por lá e, depois, pausar o Youze. Ainda estamos verificando se a Nextags vai cobrar algum valor adicional para fazer essa automação no Instagram, ou se mantém o mesmo valor que ele já paga para o disparo de WhatsApp. Esse retorno será dado assim que confirmado, para avaliarmos se faz sentido fazer a troca.
 
 ## 8. Próximos passos
 
