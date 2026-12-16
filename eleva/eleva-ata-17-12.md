@@ -52,7 +52,7 @@ Giuliano perguntou se ainda faz sentido manter o Youze. Resposta: depende. Quand
 
 Captação realizada no dia 04/12, no novo escritório da Eleva, mais a edição dos conteúdos. Os vídeos estão sendo editados e estão sendo adicionados no drive do Giuliano, no link abaixo: [ver pasta no Drive](https://drive.google.com/drive/folders/15G8993rH6FFK8MLy7YjoK6wRKYF_iIyO?usp=drive_link)
 
-![Pastas de vídeos editados no Drive](assets/drive-videos-editados.png)
+<img src="assets/drive-videos-editados.png" alt="Pastas de vídeos editados no Drive" class="full-width">
 
 ## 9. Próximos passos
 
