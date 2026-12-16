@@ -87,6 +87,27 @@ Cronograma mais elaborado, com dia fixo por frente, só vem depois que a esteira
 
 Esteira semanal: grava e sobe o bruto, a agência edita com legenda simples, quarta entrega e aprova, quinta a sexta roda no Reels Teste para quem não segue, na outra sexta libera para todo mundo e começa lote novo.
 
+**Exemplo de ângulo de gravação:**
+
+![Exemplo de ângulo de gravação](assets/giuliano-exemplo-gravacao.jpg)
+
+Tripé com ring light e celular nesse ângulo, tanto para gravar vídeo e B-roll quanto para filmar pedaços de reuniões. Esse material vai direto para o drive, e desse drive a agência transforma em conteúdo.
+
+**Exemplos de vídeo:**
+
+- Vídeo simples do dia a dia, para gravar sozinho e se conectar com quem acompanha: [link a confirmar]
+- Vídeo B-roll, só aparecendo ele com a tag gravada: [link a confirmar]
+
+**Esquema do dia a dia:**
+
+<div class="flow">
+<div class="flow-step"><strong>Chegada</strong><br>10 a 15 min antes das reuniões, grava um ponto da lista</div>
+<div class="flow-step"><strong>Reuniões</strong><br>Tripé com celular, 10 a 30 min, avisa tema sensível</div>
+<div class="flow-step"><strong>Entre compromissos</strong><br>B-roll de 10 a 20 segundos</div>
+<div class="flow-step"><strong>No carro</strong><br>Celular no suporte, fala o insight do momento</div>
+<div class="flow-step"><strong>Sexta-feira</strong><br>1 a 2 horas, olhando para a câmera</div>
+</div>
+
 ## Anúncio pago por frente
 
 Meta apresenta a Eleva para quem ainda não conhece. Google captura quem já busca solução. Campanhas fortes a partir de 4 ou 5 de janeiro de 2027.
