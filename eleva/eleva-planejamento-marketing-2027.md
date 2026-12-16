@@ -96,7 +96,7 @@ Tripé com ring light e celular nesse ângulo, tanto para gravar vídeo e B-roll
 **Exemplos de vídeo:**
 
 - Vídeo simples do dia a dia, para gravar sozinho e se conectar com quem acompanha: [ver exemplo](https://www.instagram.com/reel/DggUCrbhRNm/)
-- Vídeo B-roll, só aparecendo ele com a tag gravada: [link a confirmar]
+- Vídeo B-roll, só aparecendo ele com a tag gravada: [ver exemplo](https://www.instagram.com/share/BCJVtK27Fa)
 
 **Esquema do dia a dia:**
 
