@@ -25,6 +25,10 @@ Já programados para esta semana, quarta e quinta (16 e 17 de dezembro):
 
 Vamos acompanhar o resultado desses disparos.
 
+Os vídeos editados estão sendo salvos no drive dele, organizados por pasta: [ver pasta no Drive](https://drive.google.com/drive/folders/15G8993rH6FFK8MLy7YjoK6wRKYF_iIyO?usp=drive_link)
+
+![Pastas de vídeos editados no Drive](assets/drive-videos-editados.png)
+
 ## 5. Inscrições no Área Comum
 
 Considerando o dia 06/12 até agora, foram 4 novos cadastros:
