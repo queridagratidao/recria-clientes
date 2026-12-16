@@ -162,7 +162,13 @@ Meta apresenta a Eleva para quem ainda não conhece. Google captura quem já bus
 
 No conservador, a previsão já fica na casa de oito mil seguidores. O cenário ideal se justifica porque, com verba separada por frente, há mais venda em todas as frentes ao mesmo tempo, não só mais seguidor. As taxas de conversão são hipóteses com base na análise feita no perfil; a análise mais detalhada está sendo finalizada e será enviada em outro documento.
 
-O cenário de conteúdo intenso é uma referência, não uma meta fechada: foi o caminho usado pelo perfil de Robert Rezende e de muitos outros criadores que alcançaram a casa de milhões de seguidores com conteúdo orgânico, postando muito conteúdo por dia. Perfil de referência: [instagram.com/eusouroberth](https://www.instagram.com/eusouroberth/). Giuliano já sinalizou que esse volume de gravação não é viável para ele. Por isso, o caminho real fica em um meio-termo entre produção de conteúdo e tráfego pago, e quanto mais atrativo for o conteúdo gravado para quem assiste, menos a Eleva depende de verba para crescer.
+O cenário de conteúdo intenso é uma referência, não uma meta fechada: foi o caminho usado pelo perfil de Robert Rezende e de muitos outros criadores que alcançaram a casa de milhões de seguidores com conteúdo orgânico, postando muito conteúdo por dia.
+
+<div class="callout">Para conferir: <a href="https://www.instagram.com/eusouroberth/">instagram.com/eusouroberth</a></div>
+
+Giuliano já sinalizou que esse volume de gravação não é viável para ele. Por isso, o caminho real fica em um meio-termo entre produção de conteúdo e tráfego pago.
+
+Quanto mais atrativo for o conteúdo gravado para quem assiste, menos a Eleva depende de verba para crescer.
 
 <div style="page-break-before: always;"></div>
 
