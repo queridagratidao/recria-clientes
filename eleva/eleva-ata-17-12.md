@@ -16,7 +16,7 @@ A Geórgia já enviou os horários disponíveis para o treinamento de janeiro: e
 
 O planejamento de marketing será enviado no WhatsApp e também salvo no drive.
 
-## 4. Vídeos editados e disparos Nextags
+## 4. Disparos Nextags
 
 Já programados para esta semana, quarta e quinta (16 e 17 de dezembro):
 
@@ -25,11 +25,13 @@ Já programados para esta semana, quarta e quinta (16 e 17 de dezembro):
 
 Vamos acompanhar o resultado desses disparos.
 
-Os vídeos da captação que ocorreu no dia 04/12, no Eleva Hub de Negócios, no novo escritório da Eleva, estão sendo editados e salvos na pasta abaixo, dentro do drive dele: [ver pasta no Drive](https://drive.google.com/drive/folders/15G8993rH6FFK8MLy7YjoK6wRKYF_iIyO?usp=drive_link)
+## 5. Captação do escritório da Eleva
+
+Captação realizada no dia 04/12, no novo escritório da Eleva, mais a edição dos conteúdos. Os vídeos estão sendo editados e estão sendo adicionados no drive do Giuliano, no link abaixo: [ver pasta no Drive](https://drive.google.com/drive/folders/15G8993rH6FFK8MLy7YjoK6wRKYF_iIyO?usp=drive_link)
 
 ![Pastas de vídeos editados no Drive](assets/drive-videos-editados.png)
 
-## 5. Inscrições no Área Comum
+## 6. Inscrições no Área Comum
 
 Considerando o dia 06/12 até agora, foram 4 novos cadastros:
 
@@ -42,16 +44,16 @@ Considerando o dia 06/12 até agora, foram 4 novos cadastros:
 
 O cadastro pelo canal WhatsApp provavelmente veio logo após o disparo da semana passada. Vamos acompanhar se o disparo desta semana também traz resultado.
 
-## 6. Regravação de conteúdo do Beto
+## 7. Regravação de conteúdo do Beto
 
 A regravação só será possível depois das festas de final de ano. Fica postergada para janeiro, possivelmente na semana do dia 4 ou na semana do dia 11. Nessa oportunidade, aproveitamos para gravar o Beto, captar conteúdos da Strategia e já preparar material para o restante do ano e para a inauguração do escritório, prevista para o final do mês.
 
 Pedido: como está a agenda da equipe a partir do dia 4 de janeiro, para a Agência Recria já se organizar também com a Strategia e gravar todo mundo de uma vez só.
 
-## 7. Sobre o Youze
+## 8. Sobre o Youze
 
 Giuliano perguntou se ainda faz sentido manter o Youze. Resposta: depende. Quando rodamos a automação como campanha de engajamento, a pessoa vem pelo perfil, gosta do conteúdo, comenta uma palavra específica e é direcionada para o direct com um link de venda, levando a algum outro lugar. Isso faz com que uma campanha de engajamento, que a Meta cobra bem mais barato, se torne também uma campanha de venda. Se ele não quiser mais manter essas palavras de automação na descrição dos vídeos, podemos pausar a automação, que custa R$ 50 por mês hoje, sendo a mais barata do mercado. Nesse caso, a pessoa passa a depender sempre de clicar no link da bio. Fica a critério dele. A Nextags aparentemente também faz esse papel de automação, então é possível configurar por lá e, depois, pausar o Youze. Ainda estamos verificando se a Nextags vai cobrar algum valor adicional para fazer essa automação no Instagram, ou se mantém o mesmo valor que ele já paga para o disparo de WhatsApp. Esse retorno será dado assim que confirmado, para avaliarmos se faz sentido fazer a troca.
 
-## 8. Próximos passos
+## 9. Próximos passos
 
 Com base na aprovação do planejamento de marketing por Giuliano, serão enviados os roteiros de vídeo para ele se organizar e gravar com o Beto, além da análise dos últimos 3 meses do Instagram, com insights e demais pontos.
