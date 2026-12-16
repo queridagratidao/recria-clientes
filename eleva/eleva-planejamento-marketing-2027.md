@@ -111,7 +111,21 @@ Importante: sempre deixar espaço livre em cima e embaixo de Giuliano no enquadr
 
 Os exemplos abaixo são de outros nichos e em mais de um idioma. A ideia não é copiar o nicho, e sim mostrar o formato e a estratégia por trás de cada vídeo, que funciona independentemente do assunto. Em todos eles, o vídeo abre com um gancho forte logo nos primeiros segundos, que prende quem está assistindo, e os melhores exemplos ainda desenvolvem o raciocínio na legenda, terminando com uma chamada para ação, pedindo para seguir, comentar, compartilhar, se inscrever ou comprar.
 
+**Exemplos de vídeo com pouca edição, que geram conexão com o público:**
+
 - Vídeo simples do dia a dia, para gravar sozinho e se conectar com quem acompanha: [ver exemplo](https://www.instagram.com/reel/DggUCrbhRNm/)
+- No escritório, com gancho "acabei de sair de uma reunião...": [ver exemplo](https://www.instagram.com/share/GwYelENcE)
+- Vídeo mais motivacional, enquanto se exercita: [ver exemplo](https://www.instagram.com/share/BAyJjJD_7V)
+- Vídeo no carro, com gancho forte de vendas: [ver exemplo](https://www.instagram.com/share/GNk1n32KX)
+- Vídeo, corte de reunião: [ver exemplo](https://www.instagram.com/reel/Df27zJBQ-0e/)
+- Vídeo gravado no escritório olhando para a câmera, com gancho forte do nicho: [ver exemplo](https://www.instagram.com/reel/DeaPWPojzwR/)
+- Vídeo gravado com gancho em evento: [ver exemplo](https://www.instagram.com/reel/DgiJAvwRaXY/)
+- Vídeo com 4 insights em evento, com casal, pode gerar identificação: [ver exemplo](https://www.instagram.com/reel/DggS5YCO1i9/)
+
+A depender do público, até faz sentido mostrar a família, gravando em casa.
+
+**Exemplos de vídeo B-roll, para entender a diferença:**
+
 - Vídeo B-roll, só com música de fundo: [ver exemplo](https://www.instagram.com/share/BCJVtK27Fa)
 - Outro exemplo de B-roll: [ver exemplo](https://www.instagram.com/share/EKInVyov0)
 - Vídeo apenas com música de fundo: [ver exemplo](https://www.instagram.com/share/EJuI-QS3P)
