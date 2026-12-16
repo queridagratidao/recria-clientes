@@ -84,6 +84,7 @@ Cronograma mais elaborado, com dia fixo por frente, só vem depois que a esteira
 | No carro | Celular no suporte, falando o insight do momento |
 | Sexta-feira | Momento maior, de 1 a 2 horas, para gravar olhando para a câmera |
 | Beto | Giuliano pergunta como a corretora resolve tal coisa e filma a resposta |
+| Giuliano responde ao Beto | Beto pergunta sobre outras frentes da Eleva, incluindo a corretora, e Giuliano filma a resposta |
 
 Esteira semanal: grava e sobe o bruto, a agência edita com legenda simples, quarta entrega e aprova, quinta a sexta roda no Reels Teste para quem não segue, na outra sexta libera para todo mundo e começa lote novo.
 
@@ -129,6 +130,8 @@ Os exemplos abaixo são de outros nichos e em mais de um idioma. A ideia não é
 <div class="flow-step"><strong>Sexta-feira</strong><br>1 a 2 horas, olhando para a câmera</div>
 </div>
 
+<div style="page-break-before: always;"></div>
+
 ## Anúncio pago por frente
 
 Meta apresenta a Eleva para quem ainda não conhece. Google captura quem já busca solução. Campanhas fortes a partir de 4 ou 5 de janeiro de 2027.
@@ -157,9 +160,9 @@ Meta apresenta a Eleva para quem ainda não conhece. Google captura quem já bus
 | Ideal | Esteira completa, 3 conteúdos por dia | R$ 10.000, com verba separada por frente, quiz e remarketing | Meta de 10 mil seguidores | Todas as frentes vendendo ao mesmo tempo |
 | Conteúdo intenso | 3 a 6 conteúdos por dia | Nenhum ou mínimo | Crescimento mais rápido só com conteúdo, sem depender de verba | Exige volume de gravação bem maior no dia a dia |
 
-No conservador, a previsão já fica na casa de oito mil seguidores. O cenário ideal se justifica porque, com verba separada por frente, há mais venda em todas as frentes ao mesmo tempo, não só mais seguidor. As taxas de conversão são hipóteses a validar em 30 a 60 dias; nenhum cenário é garantia.
+No conservador, a previsão já fica na casa de oito mil seguidores. O cenário ideal se justifica porque, com verba separada por frente, há mais venda em todas as frentes ao mesmo tempo, não só mais seguidor. As taxas de conversão são hipóteses com base na análise feita no perfil; a análise mais detalhada está sendo finalizada e será enviada em outro documento.
 
-O cenário de conteúdo intenso é uma referência, não uma meta fechada: foi o caminho usado pelo perfil de Robert Rezende para passar de 1 milhão de seguidores em 1 ano, postando uma média de 6 vídeos por dia. Giuliano já sinalizou que esse volume de gravação não é viável para ele. Por isso, o caminho real fica em um meio-termo entre produção de conteúdo e tráfego pago, e quanto mais atrativo for o conteúdo gravado para quem assiste, menos a Eleva depende de verba para crescer.
+O cenário de conteúdo intenso é uma referência, não uma meta fechada: foi o caminho usado pelo perfil de Robert Rezende e de muitos outros criadores que alcançaram a casa de milhões de seguidores com conteúdo orgânico, postando muito conteúdo por dia. Perfil de referência: [instagram.com/eusouroberth](https://www.instagram.com/eusouroberth/). Giuliano já sinalizou que esse volume de gravação não é viável para ele. Por isso, o caminho real fica em um meio-termo entre produção de conteúdo e tráfego pago, e quanto mais atrativo for o conteúdo gravado para quem assiste, menos a Eleva depende de verba para crescer.
 
 <div style="page-break-before: always;"></div>
 
@@ -175,7 +178,7 @@ Custos mensais conhecidos: Agência Recria (que presta serviço para a Eleva) en
 
 Lucro da corretora e do Hub ainda não entra nesta conta, porque faltam as médias de valor dessas frentes.
 
-**Observação**: pedimos que Giuliano compartilhe o valor médio de venda da corretora e do Hub. Com essa informação, conseguimos estimar melhor o esforço de marketing e comercial necessário para cada frente, e incluir as duas nas metas de 2027, tanto na meta de ponto de equilíbrio (empresa no zero a zero no mês) quanto na meta com lucro, que não foi alcançada neste ano. Isso também considera eventuais parcerias de patrocínio que Giuliano está buscando para a Eleva, que entram como lucro extra para reinvestir em outras frentes.
+**Observação**: pedimos que Giuliano compartilhe o valor médio de venda da corretora e do Hub. No caso da corretora, isso não é divulgado no site: precisamos entender como o valor é organizado (por tamanho de condomínio, por tipo de seguro ou outro critério) e uma média de valores propostos ou orçados, não só do que já foi vendido, para termos uma estimativa de quanto a corretora pode vender por mês. No caso do Hub, também não há nada divulgado sobre o que será cobrado nem sobre o lucro esperado; precisamos que Giuliano defina se o Hub terá lucro direto e como isso vai funcionar. Com essas informações, conseguimos estimar melhor o esforço de marketing e comercial necessário para cada frente, e incluir as duas nas metas de 2027, tanto na meta de ponto de equilíbrio (empresa no zero a zero no mês) quanto na meta com lucro, que não foi alcançada neste ano. Isso também considera eventuais parcerias de patrocínio que Giuliano está buscando para a Eleva, que entram como lucro extra para reinvestir em outras frentes.
 
 ## Metas de 2027
 
@@ -196,6 +199,7 @@ Para fechar essas metas, é preciso compartilhar a média de valores da corretor
 - Médias de valor da corretora e do Hub, para fechar metas de ponto de equilíbrio, lucro e lucro maior.
 - Confirmação se a Nextags configura automação via direct.
 - Confirmação de Giuliano se aprova este planejamento de marketing como está ou se quer algum ajuste, e qual ajuste.
+- Giuliano compartilhar o arquivo do fundo do ecossistema Eleva, pelo menos em PNG, para a edição da foto da Geórgia para o WhatsApp da Eleva, e comprar o eSIM dela.
 
 ---
 
