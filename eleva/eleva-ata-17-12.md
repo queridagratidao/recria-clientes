@@ -48,7 +48,7 @@ Pedido: como está a agenda da equipe a partir do dia 4 de janeiro, para a Agên
 
 Giuliano perguntou se ainda faz sentido manter o Youze. Resposta: depende. Quando rodamos a automação como campanha de engajamento, a pessoa vem pelo perfil, gosta do conteúdo, comenta uma palavra específica e é direcionada para o direct com um link de venda, levando a algum outro lugar. Isso faz com que uma campanha de engajamento, que a Meta cobra bem mais barato, se torne também uma campanha de venda. Se ele não quiser mais manter essas palavras de automação na descrição dos vídeos, podemos pausar a automação, que custa R$ 50 por mês hoje, sendo a mais barata do mercado. Nesse caso, a pessoa passa a depender sempre de clicar no link da bio. Fica a critério dele. A Nextags aparentemente também faz esse papel de automação, então é possível configurar por lá e, depois, pausar o Youze. Ainda estamos verificando se a Nextags vai cobrar algum valor adicional para fazer essa automação no Instagram, ou se mantém o mesmo valor que ele já paga para o disparo de WhatsApp. Esse retorno será dado assim que confirmado, para avaliarmos se faz sentido fazer a troca.
 
-## 8. Vídeos editados
+## 8. Captação e edição de fotos e vídeos - Escritório Eleva Hub de Negócios
 
 Captação realizada no dia 04/12, no novo escritório da Eleva, mais a edição dos conteúdos. Os vídeos estão sendo editados e estão sendo adicionados no drive do Giuliano, no link abaixo: [ver pasta no Drive](https://drive.google.com/drive/folders/15G8993rH6FFK8MLy7YjoK6wRKYF_iIyO?usp=drive_link)
 
