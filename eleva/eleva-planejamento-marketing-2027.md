@@ -87,11 +87,24 @@ Cronograma mais elaborado, com dia fixo por frente, só vem depois que a esteira
 
 Esteira semanal: grava e sobe o bruto, a agência edita com legenda simples, quarta entrega e aprova, quinta a sexta roda no Reels Teste para quem não segue, na outra sexta libera para todo mundo e começa lote novo.
 
+**Qual ritmo de gravação escolher:**
+
+<div class="flow">
+<div class="flow-step"><strong>Opção A: um pouco todo dia (sugestão da Agência Recria)</strong><br>Entre B-roll, corte de reunião e vídeo falando para a câmera, sobe tudo para o drive aos poucos, todo dia</div>
+<div class="flow-step"><strong>Opção B: um dia fixo na semana</strong><br>Separar de 1 a 2 horas em um dia só para gravar tudo de uma vez</div>
+</div>
+
+Em qualquer uma das opções, sempre se atentar a lugar bem iluminado e sem ruído, usando microfone e boa iluminação.
+
+<div class="callout">Lembre-se sempre na hora de gravar: para quem eu quero gravar, isso é atrativo? Conversa com as dores e desejos dessa pessoa? Se não, não faz sentido gravar, é perder tempo. Vale principalmente quando não há roteiro pronto e o vídeo vem de um insight do momento.</div>
+
 **Exemplo de ângulo de gravação:**
 
 ![Exemplo de ângulo de gravação](assets/giuliano-exemplo-gravacao.jpg)
 
 Tripé com ring light e celular nesse ângulo, tanto para gravar vídeo e B-roll quanto para filmar pedaços de reuniões. Esse material vai direto para o drive, e desse drive a agência transforma em conteúdo.
+
+Importante: sempre deixar espaço livre em cima e embaixo de Giuliano no enquadramento. Esse espaço é usado depois para inserir legenda, texto ou tag na edição, sem ficar em cima dele.
 
 **Exemplos de vídeo:**
 
@@ -102,7 +115,7 @@ Os exemplos abaixo são de outros nichos e em mais de um idioma. A ideia não é
 - Outro exemplo de B-roll: [ver exemplo](https://www.instagram.com/share/EKInVyov0)
 - Vídeo apenas com música de fundo: [ver exemplo](https://www.instagram.com/share/EJuI-QS3P)
 - Vídeo com áudio de terceiro e música: [ver exemplo](https://www.instagram.com/share/FWHfCVWyz)
-- Vídeo mais próximo da postura profissional dele: [ver exemplo](https://www.instagram.com/share/D7zQobFKM)
+- Vídeo mais próximo da postura profissional do Giu: [ver exemplo](https://www.instagram.com/share/D7zQobFKM)
 - Vídeo só com música: [ver exemplo](https://www.instagram.com/share/H0Twg60LQ)
 - Exemplo da própria Agência Recria, que já trouxe reunião de pessoas interessadas em consultoria de marketing e negócio: [ver exemplo](https://www.instagram.com/share/GtnQUb1Tr)
 
@@ -142,8 +155,11 @@ Meta apresenta a Eleva para quem ainda não conhece. Google captura quem já bus
 | Atual | Irregular, dominada por podcast, cerca de 1 conteúdo por dia | Cerca de R$ 3.500, concentrado no Área Comum | Cerca de 2.083 (faixa de 1.891 a 2.311) | Poucas frentes vendendo ao mesmo tempo |
 | Conservador | Esteira rodando, 2 conteúdos por dia | R$ 5.000, com R$ 1.500 de campanha contínua de perfil | Cerca de 8.827 (faixa de 6.175 a 12.691) | Área Comum, cursos e sessão vendendo juntos |
 | Ideal | Esteira completa, 3 conteúdos por dia | R$ 10.000, com verba separada por frente, quiz e remarketing | Meta de 10 mil seguidores | Todas as frentes vendendo ao mesmo tempo |
+| Conteúdo intenso | 3 a 6 conteúdos por dia | Nenhum ou mínimo | Crescimento mais rápido só com conteúdo, sem depender de verba | Exige volume de gravação bem maior no dia a dia |
 
 No conservador, a previsão já fica na casa de oito mil seguidores. O cenário ideal se justifica porque, com verba separada por frente, há mais venda em todas as frentes ao mesmo tempo, não só mais seguidor. As taxas de conversão são hipóteses a validar em 30 a 60 dias; nenhum cenário é garantia.
+
+O cenário de conteúdo intenso é uma referência, não uma meta fechada: foi o caminho usado pelo perfil de Robert Rezende para passar de 1 milhão de seguidores em 1 ano, postando uma média de 6 vídeos por dia. Giuliano já sinalizou que esse volume de gravação não é viável para ele. Por isso, o caminho real fica em um meio-termo entre produção de conteúdo e tráfego pago, e quanto mais atrativo for o conteúdo gravado para quem assiste, menos a Eleva depende de verba para crescer.
 
 <div style="page-break-before: always;"></div>
 
@@ -159,6 +175,8 @@ Custos mensais conhecidos: Agência Recria (que presta serviço para a Eleva) en
 
 Lucro da corretora e do Hub ainda não entra nesta conta, porque faltam as médias de valor dessas frentes.
 
+**Observação**: pedimos que Giuliano compartilhe o valor médio de venda da corretora e do Hub. Com essa informação, conseguimos estimar melhor o esforço de marketing e comercial necessário para cada frente, e incluir as duas nas metas de 2027, tanto na meta de ponto de equilíbrio (empresa no zero a zero no mês) quanto na meta com lucro, que não foi alcançada neste ano. Isso também considera eventuais parcerias de patrocínio que Giuliano está buscando para a Eleva, que entram como lucro extra para reinvestir em outras frentes.
+
 ## Metas de 2027
 
 1. **Meta de ponto de equilíbrio**: cobrir Agência Recria, Geórgia e investimento em tráfego pago do cenário escolhido.
@@ -169,13 +187,16 @@ Para fechar essas metas, é preciso compartilhar a média de valores da corretor
 
 **Acompanhamento**: toda semana, publicações, visualizações, seguidores novos, comentários e conversas. Todo mês, cadastros, leads, vendas com origem, janela de mentoria e custo por seguidor. Se em 60 dias a conversão de visita em seguidor não melhorar, corrigir conteúdo, bio e público antes de investir mais.
 
+**Ideia futura**: conforme mais campanhas forem ativadas em mais frentes, montar um dashboard interligando todas as marcas do ecossistema Eleva, para enxergar melhor em quais alavancas mexer. Com apenas o Área Comum rodando ainda não faz sentido; entra quando houver mais frentes com campanha ativa.
+
 ## Pendências
 
 - Confirmação da comissão da corretora ao síndico parceiro (na casa de 30% a confirmar).
 - Definição e monetização do Hub pelo Giuliano (objetivo, aplicação, seleção, retorno, dia a dia e monetização).
 - Médias de valor da corretora e do Hub, para fechar metas de ponto de equilíbrio, lucro e lucro maior.
 - Confirmação se a Nextags configura automação via direct.
+- Confirmação de Giuliano se aprova este planejamento de marketing como está ou se quer algum ajuste, e qual ajuste.
 
 ---
 
-Com base na aprovação deste planejamento, segue o planejamento atualizado e ajustado, e ainda esta semana os roteiros dos primeiros vídeos para Giuliano começar a gravar.
+Com base no retorno de Giuliano, enviamos a análise dos últimos 3 meses, que já está em finalização, e os roteiros dos primeiros vídeos para ele e para o Beto começarem a gravar. Os roteiros ainda não foram feitos: eles serão construídos a partir do que Giuliano decidir sobre este planejamento.
