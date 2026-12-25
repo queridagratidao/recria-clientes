@@ -42,10 +42,14 @@
 .c *{font-feature-settings:"lnum" 1!important}.l.o b{flex:none}
 .ph{filter:contrast(1.03) brightness(1.03)!important}.ph::after{background:#F6CBAE;opacity:.42}
 .rf .ph{top:216px}
-.c.nat{background:#5A0F31;--ink:#F9F2E6;--ac:#F0D08F}
-.nat .ar{position:absolute;left:205px;top:86px;width:670px;height:690px;border-radius:335px 335px 0 0;overflow:hidden;border:9px solid #E4C988;border-bottom:0}
-.nat .ar .ph{top:0}.nat svg{position:absolute;left:0;top:0;width:1080px;height:1350px}
-.nat .tx{position:absolute;left:80px;right:80px;top:884px;text-align:center}.nat .t1{font-size:46px;line-height:1.4;color:#F1DDE3}.nat .t2{font:italic 700 158px/1.1 PF;color:#F0D08F;margin:14px 0 0}
+.c.nat{background:#5A0F31;--ink:#F9F2E6;--ac:#F0D08F}.nat .st{position:absolute;inset:0}
+.nat .h{position:absolute;left:40px;right:40px;top:84px;text-align:center;font-size:84px}
+.fi{position:absolute;left:120px;right:120px;top:390px;background:#FBF4E6;color:#21170E;border-radius:22px;padding:40px 52px 34px;transform:rotate(-2deg);box-shadow:0 30px 70px #0007}
+.fh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:5px solid #7B1B45;padding-bottom:18px}.fh span{font:700 50px PF;color:#7B1B45}.fh small{font:400 30px LO;color:#6b5a45;margin-right:120px}
+.fi p{padding:17px 0;border-bottom:2px solid #21170e22;display:grid;grid-template-columns:300px 1fr;align-items:baseline}.fi p b{font:600 34px LO;color:#7B1B45}.fi p span{font-size:43px;line-height:1.25}.fi p:last-of-type{border:0}
+.ok{position:absolute;right:34px;top:150px;border:6px solid #C9304B;color:#C9304B;font:700 38px PF;padding:8px 22px;border-radius:12px;transform:rotate(11deg)}
+.hat{position:absolute;right:-74px;top:-118px;width:270px;transform:rotate(16deg)}
+.nat .t2{position:absolute;left:0;right:0;bottom:118px;text-align:center;font:italic 700 140px/1.1 PF;color:#F0D08F}
 .nat .sg{justify-content:center;bottom:58px}
 
 /* estáticos e novos cards */

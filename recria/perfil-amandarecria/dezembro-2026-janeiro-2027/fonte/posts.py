@@ -65,7 +65,7 @@ add(d='2027-01-20',dow='Qua',k=H,dur='10 segundos',pil='Humor',tema='"Quanto cus
  cena='Você sorrindo ao ler o celular. O sorriso vai sumindo devagar.',tela='"Oi, quanto custa?"\n\n*você responde com todo carinho*\n\nvisualizado ✓✓',
  cap='Se a pessoa só pergunta o preço, talvez ela ainda não tenha entendido o valor. E isso começa bem antes do direct.\n\nO que você responde quando perguntam só "quanto custa?" 👇🏼')
 add(d='2027-01-22',dow='Sex',k=F,dur='35 segundos',pil='Proximidade',tema='O que o yoga me ensinou sobre vendas',cta='Comentar',obs='Junta os seus dois mundos: marketing e yoga.',
- slides=[dict(t='rfoto',f='b',h='O que o yoga me ensinou sobre *vendas*')],
+ slides=[dict(t='rtxt',bg='wine',s='E não é sobre postura',h='O que o yoga me ensinou sobre *vendas*')],
  fala='"Além do marketing, eu dou aula de yoga. E uma coisa vale para os dois.\n\nNinguém chega na primeira aula e já faz a postura mais difícil. Tem um caminho. Primeiro a pessoa respira, depois entende o próprio corpo, depois confia.\n\nCom cliente é igual. Só que muita gente quer a postura mais difícil no primeiro contato: \'oi, compra de mim\'.\n\nPrimeiro deixa a pessoa te conhecer. Depois, confiar. A venda vem com muito menos força."',
  cap='Vender com leveza não é vender menos. É parar de pular etapa. 🧘🏽‍♀️\n\nEm qual parte você costuma acelerar: na apresentação, na conversa ou na oferta?')
 add(d='2027-01-25',dow='Seg',k=C,pil='Autoridade',tema='O que eu não deixo na mão da IA',cta='Salvar',
@@ -93,8 +93,8 @@ CO,SE,CP,VE='Comentar','Seguir','Compartilhar','Comprar'
 def velho(d,obj,cta,cap,**x):
     a=A[d]; P.append(dict(a,pil=obj,cta=cta,cap=cap,**x))
 
-post('2026-12-25',E,CO,'Feliz Natal',[dict(t='natal',s='Sem gancho, sem gatilho e sem oferta.\nHoje é só um abraço meu para você.')],
-'Hoje eu não vou te ensinar nada. 🎄\n\nVou só te desejar um Natal com gente que você gosta por perto, comida boa e o celular um pouquinho longe.\n\nObrigada por estar aqui comigo. De verdade.\n\nMe conta: o que não pode faltar no seu Natal? 🤎','O que não pode faltar no seu Natal?',obs='Para postar hoje.')
+post('2026-12-25',E,CO,'Papai Noel tem o melhor CRM do mundo',[dict(t='natal',h='O Papai Noel tem o melhor *CRM* do mundo',l=[['Cliente','Você'],['Último contato','25 de dezembro'],['Frequência','Todo ano, sem falhar'],['Preferência','Está na cartinha'],['Comportamento','Melhor pular essa']])],
+'Pensa comigo: ele sabe o seu nome, lembra do que você pediu, volta todo ano e nunca mandou "oi, sumida" com cupom de 10%. 🎅🏼\n\nIsso é cuidar de cliente. O trenó é só a logística. 😂\n\nFeliz Natal! Que não falte gente querida, comida boa e um descanso do WhatsApp.\n\nAgora me conta: no campo "comportamento", o que o Papai Noel anotou sobre você este ano? 👇🏼','O que ele anotou sobre você?',obs='Para postar hoje. Sem foto, só ilustração.')
 post('2026-12-28',E,CP,'3 mensagens antes da virada',[dict(t='msgs',bg='cream',h='3 mensagens para mandar *antes da virada*',l=[['Para quem comprou','Obrigada por confiar em mim este ano.'],['Para quem te indicou','Você me ajudou mais do que imagina.'],['Para quem disse não','Espero que esteja tudo bem por aí. Feliz ano novo!']])],
 'Nenhuma delas tem oferta. E é por isso que funcionam tão bem para aproximar. 💛\n\nEscolha uma pessoa de cada grupo e mande hoje, com o nome dela e do seu jeito. Leva cinco minutos.\n\n📲 Envie este post para quem também vive de atender gente e ainda dá tempo de agradecer.','Enviar para alguém')
 post('2027-01-01',E,CO,'Feliz Ano Novo',[dict(t='ano',h='Que você venda sem precisar *virar outra pessoa*')],

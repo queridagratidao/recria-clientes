@@ -1,6 +1,6 @@
 const f=s=>(s||'').replace(/"([^"]+)"/g,'“$1”').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/\*(.+?)\*/g,'<em>$1</em>');
 const ps=s=>s?'<div class="b">'+f(s).split('\n\n').map(x=>'<p>'+x.replace(/\n/g,'<br>')+'</p>').join('')+'</div>':'';
-const PH={a:['amanda-a.jpg','1210px','50% 0'],a2:['amanda-a.jpg','1500px','49% 6%'],b:['amanda-b.jpg','1370px','48% 0']};
+const PH={a:['amanda-a.jpg','1210px','50% 0'],a2:['amanda-a.jpg','1500px','49% 6%']};
 const ph=(k,z)=>{const[p,w,o]=PH[k];return `<div class="ph" style="background-image:url(${p});background-size:${z||w} auto;background-position:${o}"></div>`};
 const sg=(a='<i>→</i>')=>`<div class="sg"><span>@amandarecria</span>${a}</div>`;
 const fade=(a,b)=>`<div class="ov" style="background:linear-gradient(180deg,rgba(23,17,11,0) ${a}%,rgba(23,17,11,.88) ${b}%,#17110B 100%)"></div>`;
@@ -19,10 +19,10 @@ case'est':return c('es '+bg,w(h+ps(s.b)+`<div class="f">${s.s}</div><div class="
 case'vs':return c('vs',`<div class="hh">${s.h}</div><div class="a"><b>${s.a[0]}</b><span>${s.a[1]}</span></div><div class="z"><b>${s.z[0]}</b><span>${s.z[1]}</span></div><div class="ou">ou</div>`+g);
 case'proib':return c('pr2 '+bg,w(h+ps(s.b)+'<div class="k">'+s.l.map(x=>`<span>${x}</span>`).join('')+'</div>')+g);
 case'cam':{const q=(k,x)=>`<div class="p ${k}"><b>${x[0]}</b>${x[1].map(y=>`<span>${y}</span>`).join('')}</div>`;return c('cam',`<div class="hh">${h}</div>${q('p1',s.a)}${q('p2',s.z)}<div class="ft"><span>@amandarecria</span><div class="pill">${s.b}</div></div>`)}
-case'natal':{const ramo=(x,y,r,sx)=>{let o='';for(let i=0;i<13;i++){const t=i*27,l=78-i*3.6;for(const d of[-1,1])o+=`<path d="M${t} 0Q${t+l*.45} ${d*l*.35} ${t+l*.75} ${d*l*.8}" stroke="${i%2?'#7FA07A':'#5F8566'}" stroke-width="9" stroke-linecap="round" fill="none"/>`}return `<g transform="translate(${x} ${y}) scale(${sx} 1) rotate(${r})"><path d="M0 0H350" stroke="#8B6A3E" stroke-width="8" stroke-linecap="round"/>${o}</g>`};
-const b=(x,y,r)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#C9304B"/><circle cx="${x-r*.35}" cy="${y-r*.35}" r="${r*.22}" fill="#fff" opacity=".7"/>`;
-return c('nat',`<div class="ar">${ph('b','900px')}</div><svg viewBox="0 0 1080 1350">${ramo(540,778,-6,1)}${ramo(540,778,-6,-1)}${b(505,778,27)}${b(566,770,31)}${b(540,812,25)}${[[90,150],[150,420],[960,210],[990,520],[80,640],[925,70],[1000,760],[60,300]].map(p=>`<path d="M${p[0]} ${p[1]-17}L${p[0]+4} ${p[1]-4}L${p[0]+17} ${p[1]}L${p[0]+4} ${p[1]+4}L${p[0]} ${p[1]+17}L${p[0]-4} ${p[1]+4}L${p[0]-17} ${p[1]}L${p[0]-4} ${p[1]-4}Z" fill="#E4C988"/>`).join('')}</svg><div class="tx"><div class="t1">${f(s.s).replace(/\n/g,"<br>")}</div><div class="t2">Feliz Natal</div></div>`+sg(''))}
-case'foto':return c('nx',ph('b'));
+case'natal':{const st=[[70,120],[1000,90],[1015,470],[52,560],[1030,900],[45,980],[960,1210],[110,1240]].map(p=>`<path d="M${p[0]} ${p[1]-17}L${p[0]+4} ${p[1]-4}L${p[0]+17} ${p[1]}L${p[0]+4} ${p[1]+4}L${p[0]} ${p[1]+17}L${p[0]-4} ${p[1]+4}L${p[0]-17} ${p[1]}L${p[0]-4} ${p[1]-4}Z" fill="#E4C988"/>`).join('');
+const hat=`<svg class="hat" viewBox="0 0 340 260"><path d="M40 205C50 90 130 20 215 28C275 34 318 84 316 150C296 118 268 104 246 108C268 140 280 172 284 205Z" fill="#C9304B"/><path d="M246 108C268 140 280 172 284 205H236C238 168 238 136 246 108Z" fill="#9E1F38"/><rect x="18" y="186" width="290" height="62" rx="31" fill="#FFF9EE"/><circle cx="314" cy="166" r="27" fill="#FFF9EE"/></svg>`;
+return c('nat',`<svg class="st" viewBox="0 0 1080 1350">${st}</svg>${h}<div class="fi"><div class="fh"><span>Ficha do cliente</span><small>nº 25.122.026</small></div>${s.l.map((x,i)=>`<p><b>${x[0]}</b><span>${x[1]}</span></p>`).join('')}<div class="ok">cliente fiel</div>${hat}</div><div class="t2">Feliz Natal</div>`+sg(''))}
+case'foto':return '';
 case'capa':return c('capa',ph(s.f)+fade(46,76)+w(h+`<div class="s">${f(s.s)}</div>`)+g);
 case'cta':return s.f?c('ctaf capa',ph(s.f)+fade(40,66)+w(h+ps(s.b)+`<div class="pill">${s.p}</div>`)+g):c(bg,w(h+ps(s.b)+`<div class="pill">${s.p}</div>`)+g);
 case'txt':return c(bg+(s.big?' big':'')+(s.cover?' cov':''),w(h+ps(s.b))+g);

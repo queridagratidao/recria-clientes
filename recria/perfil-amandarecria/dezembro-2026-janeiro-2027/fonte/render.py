@@ -14,7 +14,7 @@ with sync_playwright() as p:
             hh=1920 if q['pasta'].endswith('capa') else 1350
             g.set_viewport_size(dict(width=1080,height=hh))
             g.evaluate('([p,i])=>{document.body.innerHTML=card(p,i)}',[q,i])
-            g.evaluate("Promise.all([document.fonts.ready,...['a','b'].map(x=>{const m=new Image;m.src='amanda-'+x+'.jpg';return m.decode()})]).then(()=>1)")
+            g.evaluate("Promise.all([document.fonts.ready,...['a'].map(x=>{const m=new Image;m.src='amanda-'+x+'.jpg';return m.decode()})]).then(()=>1)")
             g.evaluate("Promise.all([...document.images].map(m=>m.decode()))").__class__;k=g.evaluate('fit()')
             f=f'{d}/card-{i+1:02d}.png';g.screenshot(path=f)
             if k<1:print(q['pasta'],i+1,'k',round(k,2))
